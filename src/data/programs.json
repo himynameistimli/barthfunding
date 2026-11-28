@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "August 28, 2026",
+  "lastUpdated": "November 28, 2026",
   "awardMaxUSD": {
     "BSF Research Grant Program (IDEA & DEVELOPMENT Grants)": 100000,
     "BSF Strategic Initiatives Program (SIP)": 140000,
@@ -4053,6 +4053,1741 @@
         }
       ],
       "bths": "Barth syndrome is not on SSA's Compassionate Allowances fast-track list, verified against the April 2026 list, so SSI applications go through standard childhood disability evaluation — typically documented through the cardiomyopathy and heart failure, growth failure, and recurrent-infection listings."
+    },
+    {
+      "name": "NICHD Newborn Screening Research — Natural History & Innovative Therapies (R01/R21)",
+      "sponsor": "NICHD, NIH (PAR-25-227 / PAR-25-265 / PAR-25-266)",
+      "cat": "government",
+      "amount": "R01 budgets not limited (up to 5 yrs); R21 up to $275,000 direct over 2 yrs",
+      "deadline": "Standard NIH dates — R01 new: Feb 5, Jun 5, Oct 5, 2027; R21: Feb 16, Jun 16, Oct 16, 2027",
+      "desc": "Three linked NICHD announcements for conditions that are, or could become, part of newborn screening. PAR-25-227 funds natural history studies; PAR-25-265 (R01) and PAR-25-266 (R21) fund new screening approaches and therapies. R01 budgets are not capped but must reflect the actual needs of the project; the R21 allows $275,000 in direct costs over two years, with no more than $200,000 in any one year. PAR-25-227 expires January 8, 2028; the other two expire November 17, 2027.",
+      "eligibility": "Universities, nonprofits, for-profits, and government bodies. Foreign organizations are eligible on the two R01 announcements.",
+      "apply": "Standard NIH submission through Grants.gov / eRA Commons via the applicant institution. Requests of $500,000 or more in direct costs in any year need prior contact with NICHD program staff.",
+      "tags": [
+        "NIH",
+        "natural history",
+        "pediatric",
+        "mitochondrial",
+        "therapeutic",
+        "biomarker"
+      ],
+      "links": [
+        {
+          "label": "PAR-25-227 — Natural history (R01)",
+          "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-227.html"
+        },
+        {
+          "label": "PAR-25-265 — Screening & therapies (R01)",
+          "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-265.html"
+        },
+        {
+          "label": "PAR-25-266 — Screening & therapies (R21)",
+          "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-266.html"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "natural-history",
+        "clinical",
+        "preclinical"
+      ],
+      "dates": [
+        {
+          "on": "2027-02-05",
+          "label": "R01 new applications due (PAR-25-227, PAR-25-265)",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-227.html"
+        },
+        {
+          "on": "2027-02-16",
+          "label": "R21 applications due (PAR-25-266)",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-266.html"
+        },
+        {
+          "on": "2027-06-07",
+          "label": "R01 new applications due (PAR-25-227, PAR-25-265)",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "Published as June 5, 2027, a Saturday; NIH moves weekend due dates to the next business day.",
+          "source": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-227.html"
+        },
+        {
+          "on": "2027-10-05",
+          "label": "R01 new applications due — last date before PAR-25-265 expires",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "PAR-25-265 and PAR-25-266 expire November 17, 2027; PAR-25-227 expires January 8, 2028.",
+          "source": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-265.html"
+        }
+      ],
+      "bths": "PAR-25-227 names mitochondrial disorders among the conditions it will consider, and covers disorders that could benefit from newborn screening in future. Barth syndrome is not on the federal screening panel, so an application has to argue that natural history data or a bloodspot cardiolipin assay builds the case for screening."
+    },
+    {
+      "name": "NIGMS Maximizing Investigators' Research Award (MIRA, R35)",
+      "sponsor": "NIGMS, NIH (PAR-26-121 / PAR-27-032)",
+      "cat": "government",
+      "amount": "Up to $750,000 direct/yr (established & new investigators); up to $275,000 direct/yr (early stage); 5 years",
+      "deadline": "Established/new: Jan 27 and May 27, 2027; early stage: Feb 3 and Oct 4, 2027",
+      "desc": "Funds an investigator's whole NIGMS-relevant research program in one award rather than project by project, with freedom to change direction. PAR-26-121 covers established and new investigators and runs to May 2028. PAR-27-032 covers early stage investigators and expires February 7, 2029.",
+      "eligibility": "PAR-26-121: PIs who hold an NIGMS R01-equivalent or MIRA, and new investigators. PIs whose only NIGMS grant is a multi-PI award are not eligible. Early stage investigators apply under PAR-27-032.",
+      "apply": "Through the applicant institution via Grants.gov / eRA Commons. Contacts: NIGMS_EINIMIRA@nigms.nih.gov (established/new) and NIGMS-ESIMIRA@nigms.nih.gov (early stage).",
+      "tags": [
+        "NIH",
+        "basic science",
+        "cardiolipin",
+        "mitochondrial",
+        "early career",
+        "marginal fit"
+      ],
+      "links": [
+        {
+          "label": "NIGMS MIRA overview",
+          "url": "https://www.nigms.nih.gov/Research/mechanisms/MIRA"
+        },
+        {
+          "label": "PAR-26-121 — established & new investigators",
+          "url": "https://files.simpler.grants.gov/opportunities/59c3ea57-ba49-4e96-9706-0528937de746/attachments/d73209e3-c228-418e-8c76-83c4e57a3357/PAR-26-121-Full-Announcement.html"
+        },
+        {
+          "label": "PAR-27-032 — early stage investigators (PDF)",
+          "url": "https://files.simpler.grants.gov/opportunities/9a4aeb2f-d0ac-403b-ac67-9d1fd24d9556/attachments/2037e87d-aae5-4621-8e37-b3fb158c3c26/PAR-27-032-Full-Announcement.pdf"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic"
+      ],
+      "dates": [
+        {
+          "on": "2027-01-27",
+          "label": "MIRA application due — established & new investigators (PAR-26-121)",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://files.simpler.grants.gov/opportunities/59c3ea57-ba49-4e96-9706-0528937de746/attachments/d73209e3-c228-418e-8c76-83c4e57a3357/PAR-26-121-Full-Announcement.html"
+        },
+        {
+          "on": "2027-02-03",
+          "label": "MIRA application due — early stage investigators (PAR-27-032)",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "time": "17:00",
+          "tz": "local",
+          "source": "https://files.simpler.grants.gov/opportunities/9a4aeb2f-d0ac-403b-ac67-9d1fd24d9556/attachments/2037e87d-aae5-4621-8e37-b3fb158c3c26/PAR-27-032-Full-Announcement.pdf"
+        },
+        {
+          "on": "2027-05-27",
+          "label": "MIRA application due — established & new investigators (PAR-26-121)",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://files.simpler.grants.gov/opportunities/59c3ea57-ba49-4e96-9706-0528937de746/attachments/d73209e3-c228-418e-8c76-83c4e57a3357/PAR-26-121-Full-Announcement.html"
+        },
+        {
+          "on": "2027-10-04",
+          "label": "MIRA application due — early stage investigators (PAR-27-032)",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "time": "17:00",
+          "tz": "local",
+          "source": "https://files.simpler.grants.gov/opportunities/9a4aeb2f-d0ac-403b-ac67-9d1fd24d9556/attachments/2037e87d-aae5-4621-8e37-b3fb158c3c26/PAR-27-032-Full-Announcement.pdf"
+        }
+      ],
+      "bths": "A fit only for basic-mechanism work — cardiolipin remodelling, mitochondrial membrane biology — framed inside the NIGMS mission. NIGMS withdraws applications outside its mission before review, so disease-focused cardiomyopathy work belongs at NHLBI instead."
+    },
+    {
+      "name": "NIH R15 Research Enhancement Awards (AREA & REAP)",
+      "sponsor": "National Institutes of Health (PAR-25-134 / PAR-25-148 / PAR-27-078)",
+      "cat": "government",
+      "amount": "Up to $375,000 direct costs for the whole project (up to 3 years)",
+      "deadline": "Feb 25, Jun 25, Oct 25, 2027",
+      "desc": "Small research grants reserved for institutions that have not been major recipients of NIH funding. AREA serves undergraduate-focused institutions; REAP serves health professional and graduate schools. Participating institutes include NHLBI, NICHD, and NIGMS. The AREA announcements expire January 8, 2028; the REAP clinical-trial announcement (PAR-27-078) expires October 26, 2027.",
+      "eligibility": "The institution must not have received more than $6 million a year in NIH support in four of the last seven years. AREA: accredited public or nonprofit schools granting baccalaureate degrees in biomedical sciences; health professional schools use REAP. The PI may not hold another active NIH research grant.",
+      "apply": "Through the applicant institution via Grants.gov / eRA Commons, on the standard R15 dates.",
+      "tags": [
+        "NIH",
+        "R15",
+        "basic science",
+        "trainee",
+        "TAFAZZIN",
+        "cardiolipin"
+      ],
+      "links": [
+        {
+          "label": "PAR-25-134 — AREA, clinical trial not allowed",
+          "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-134.html"
+        },
+        {
+          "label": "PAR-25-148 — AREA, clinical trial required",
+          "url": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-148.html"
+        },
+        {
+          "label": "PAR-27-078 — REAP, clinical trial required",
+          "url": "https://files.simpler.grants.gov/opportunities/b59b92fd-fc9b-4355-9414-7546726446c7/attachments/1cfdd9fa-d299-4be8-b90e-06167c316811/PAR-27-078-Full-Announcement.html"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "training"
+      ],
+      "dates": [
+        {
+          "on": "2027-02-25",
+          "label": "R15 applications due (AREA and REAP)",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://grants.nih.gov/grants/guide/pa-files/PAR-25-134.html"
+        },
+        {
+          "on": "2027-06-25",
+          "label": "R15 applications due (AREA and REAP)",
+          "kind": "deadline",
+          "status": "unconfirmed",
+          "note": "Standard R15 date; confirm against the announcement you are applying under."
+        },
+        {
+          "on": "2027-10-25",
+          "label": "R15 applications due — last date under the current announcements",
+          "kind": "deadline",
+          "status": "unconfirmed",
+          "note": "PAR-27-078 expires October 26, 2027; the AREA announcements expire January 8, 2028."
+        }
+      ],
+      "bths": "No rare-disease focus is required, so this suits yeast, fly, zebrafish, or cell-model tafazzin and cardiolipin labs at smaller colleges that cannot compete for an R01."
+    },
+    {
+      "name": "NIH Director's High-Risk, High-Reward Awards (New Innovator, Pioneer, Transformative)",
+      "sponsor": "NIH Common Fund",
+      "cat": "government",
+      "amount": "New Innovator (DP2): $475,000/yr for 5 years; Pioneer and Transformative amounts set in each year's announcement",
+      "deadline": "No open announcement — FY2028 round forecast to post Mar 2027, due Aug–Sept 2027",
+      "desc": "The NIH Common Fund's awards for unusually bold ideas in any area of NIH's mission. The New Innovator Award (DP2) is for early stage investigators and requires no preliminary data. The Pioneer Award (DP1) is open to any career stage; the Transformative Research Award (R01) accepts teams. The FY2027 round has closed and the program page lists no open announcement. Grants.gov carries forecasts for FY2028.",
+      "eligibility": "New Innovator: single PI with Early Stage Investigator status, committing at least 25% research effort. Pioneer and Transformative eligibility is set in each announcement.",
+      "apply": "Through the applicant institution via Grants.gov once the FY2028 announcements post. Contacts: NewInnovatorAwards@mail.nih.gov; Transformative_Awards@mail.nih.gov.",
+      "tags": [
+        "NIH",
+        "high-risk",
+        "early career",
+        "basic science",
+        "translational"
+      ],
+      "links": [
+        {
+          "label": "New Innovator Award",
+          "url": "https://commonfund.nih.gov/newinnovator"
+        },
+        {
+          "label": "High-Risk, High-Reward program",
+          "url": "https://commonfund.nih.gov/highrisk"
+        },
+        {
+          "label": "Grants.gov forecast — FY2028 New Innovator (RFA-RM-28-002)",
+          "url": "https://simpler.grants.gov/opportunity/469a39ab-1b4c-471e-b612-5e979f656f27"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "preclinical"
+      ],
+      "dates": [
+        {
+          "on": "2027-03-15",
+          "label": "FY2028 announcements forecast to post",
+          "kind": "opens",
+          "status": "projected",
+          "note": "Grants.gov forecast, not a published announcement."
+        },
+        {
+          "on": "2027-08-19",
+          "label": "FY2028 New Innovator (DP2) forecast due date",
+          "kind": "deadline",
+          "status": "projected",
+          "note": "Grants.gov forecast for RFA-RM-28-002. Forecast dates move; confirm when the announcement posts."
+        },
+        {
+          "on": "2027-09-01",
+          "label": "FY2028 Pioneer and Transformative forecast due dates",
+          "kind": "deadline",
+          "status": "projected",
+          "precision": "month",
+          "note": "Grants.gov forecasts put both in early September 2027. Confirm when the announcements post."
+        }
+      ],
+      "bths": "Disease-agnostic and very competitive. It suits a bold idea rooted in Barth biology — cardiolipin replacement, mitochondrial gene delivery — rather than a routine BTHS project."
+    },
+    {
+      "name": "FDA Rare Disease Endpoint Advancement (RDEA) Pilot Program",
+      "sponsor": "FDA Center for Drug Evaluation and Research / Center for Biologics Evaluation and Research",
+      "cat": "government",
+      "amount": "No funding — additional FDA meetings on a novel efficacy endpoint",
+      "deadline": "Quarterly — Dec 31, 2026; Mar 31 and Jun 30, 2027 (pilot runs through Jun 30, 2027)",
+      "desc": "A pilot that gives sponsors of rare disease therapies extra engagement with FDA to develop a novel efficacy endpoint. Proposals are accepted on a rolling basis through June 30, 2027 and reviewed after each quarterly deadline: March 31, June 30, September 30, and December 31. FDA admits only a few proposals a year.",
+      "eligibility": "A sponsor with an active pre-IND or IND for a rare disease, and a novel efficacy endpoint intended to establish substantial evidence of effectiveness.",
+      "apply": "Submit the proposal to the pre-IND or IND as described on FDA's submission-process page. Questions: RDEA.Meetings@fda.hhs.gov.",
+      "tags": [
+        "FDA",
+        "incentive",
+        "endpoints",
+        "clinical trial",
+        "rare disease",
+        "industry"
+      ],
+      "links": [
+        {
+          "label": "RDEA Pilot Program",
+          "url": "https://www.fda.gov/drugs/development-resources/rare-disease-endpoint-advancement-pilot-program"
+        },
+        {
+          "label": "Submission deadlines and process",
+          "url": "https://www.fda.gov/drugs/development-resources/submission-deadlines-and-process-rare-disease-endpoint-advancement-pilot-program"
+        }
+      ],
+      "awardType": "incentive",
+      "focus": [
+        "clinical"
+      ],
+      "dates": [
+        {
+          "on": "2026-12-31",
+          "label": "RDEA quarterly proposal deadline",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.fda.gov/drugs/development-resources/submission-deadlines-and-process-rare-disease-endpoint-advancement-pilot-program"
+        },
+        {
+          "on": "2027-03-31",
+          "label": "RDEA quarterly proposal deadline",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.fda.gov/drugs/development-resources/submission-deadlines-and-process-rare-disease-endpoint-advancement-pilot-program"
+        },
+        {
+          "on": "2027-06-30",
+          "label": "RDEA final proposal deadline — pilot ends",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "FDA has not said on this page what follows the pilot.",
+          "source": "https://www.fda.gov/drugs/development-resources/submission-deadlines-and-process-rare-disease-endpoint-advancement-pilot-program"
+        }
+      ],
+      "bths": "Relevant only to a company or academic IND holder developing a Barth therapy that needs a new endpoint accepted — endpoint choice has been the hard part of Barth trials. It offers nothing to labs without an IND."
+    },
+    {
+      "name": "ERDERA Networking Support Scheme (NSS)",
+      "sponsor": "European Rare Diseases Research Alliance (Horizon Europe)",
+      "cat": "government",
+      "amount": "Up to €30,000 per networking event (VAT included)",
+      "deadline": "Continuously open; next collection Jan 28, 2027, 12:00 CET",
+      "desc": "Funds transnational workshops and conferences that build or extend rare disease research networks. The call is permanently open until funds run out, expected April 2029, and applications are collected and reviewed once a year. The event must take place 9 to 21 months after the collection date.",
+      "eligibility": "Researchers, clinicians, research managers, and patient advocacy organizations. A consortium needs three to ten eligible applicants, with at least one based in a country ERDERA classes as underrepresented. Eligible countries are listed in Annex 1 of the call text; a US-based organization cannot lead.",
+      "apply": "Submit through ERDERA's PT-Outline online system, linked from the call page.",
+      "tags": [
+        "Europe",
+        "EU",
+        "rare disease",
+        "conference",
+        "scientific meeting",
+        "for organizations",
+        "for researchers",
+        "international"
+      ],
+      "links": [
+        {
+          "label": "Networking Support Scheme call page",
+          "url": "https://erdera.org/call/networking-support-scheme-nss/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "capacity",
+        "clinical"
+      ],
+      "dates": [
+        {
+          "on": "2027-01-28",
+          "label": "NSS collection date — applications reviewed after this",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "12:00 CET. The scheme stays open; later submissions wait for the following collection.",
+          "source": "https://erdera.org/call/networking-support-scheme-nss/"
+        }
+      ],
+      "bths": "Could fund a Barth clinical or research workshop run by the European affiliates and clinicians, which BSF could join but not lead. Unlike ERDERA's research calls, it carries no topic restriction beyond rare disease."
+    },
+    {
+      "name": "NHMRC Ideas Grants",
+      "sponsor": "National Health and Medical Research Council (Australia)",
+      "cat": "government",
+      "amount": "No published cap — set by assessment of the requested budget (1–5 years)",
+      "deadline": "2027 round: opens Feb 3, minimum data Feb 24, closes Mar 17, 2027",
+      "desc": "Australia's main investigator-led scheme for innovative research in any area of health and medical research. Funding follows assessment of the requested budget. NHMRC publishes the dates for planning and notes they may change.",
+      "eligibility": "Researchers applying through an Australian NHMRC administering institution.",
+      "apply": "Submit in NHMRC's Sapphire system through the institution's research office.",
+      "tags": [
+        "Australia",
+        "investigator-initiated",
+        "basic science",
+        "translational",
+        "international"
+      ],
+      "links": [
+        {
+          "label": "NHMRC Ideas Grants",
+          "url": "https://www.nhmrc.gov.au/funding/find-funding/ideas-grants"
+        },
+        {
+          "label": "NHMRC funding calendar",
+          "url": "https://www.nhmrc.gov.au/funding/calendar"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "preclinical"
+      ],
+      "dates": [
+        {
+          "on": "2027-02-03",
+          "label": "Ideas Grants 2027 applications open",
+          "kind": "opens",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.nhmrc.gov.au/funding/find-funding/ideas-grants"
+        },
+        {
+          "on": "2027-02-24",
+          "label": "Ideas Grants 2027 minimum data due",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.nhmrc.gov.au/funding/find-funding/ideas-grants"
+        },
+        {
+          "on": "2027-03-17",
+          "label": "Ideas Grants 2027 applications close",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.nhmrc.gov.au/funding/find-funding/ideas-grants"
+        }
+      ],
+      "bths": "No disease restriction, so it is the general route for Australian cardiolipin and mitochondrial labs alongside the Mito Foundation grants listed here."
+    },
+    {
+      "name": "MRFF Clinical Trials Activity — Rare Cancers, Rare Diseases and Unmet Need",
+      "sponsor": "Medical Research Future Fund, administered by NHMRC (Australia) — GO8645",
+      "cat": "government",
+      "amount": "Set in the grant guidelines on GrantConnect — not stated on the NHMRC page",
+      "deadline": "Open — minimum data due Mar 10, 2027; applications close Apr 7, 2027",
+      "desc": "The 2026 MRFF clinical trials grant opportunity. Stream 1 funds a pilot study to assess the feasibility of a new clinical trial for a rare cancer, rare disease, or unmet need; Stream 2 funds the trial itself. Applications opened September 30, 2026.",
+      "eligibility": "MRFF-eligible Australian organizations.",
+      "apply": "Apply through NHMRC's Sapphire system; the grant guidelines are on GrantConnect under GO8645.",
+      "tags": [
+        "Australia",
+        "rare disease",
+        "clinical trial",
+        "pilot",
+        "international"
+      ],
+      "links": [
+        {
+          "label": "MRFF 2026 Clinical Trials Activity (GO8645)",
+          "url": "https://www.nhmrc.gov.au/funding/find-funding/mrff-2026-clinical-trials-activity-grant-opportunity-go8645"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "clinical"
+      ],
+      "dates": [
+        {
+          "on": "2027-03-10",
+          "label": "MRFF Clinical Trials Activity — minimum data due",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.nhmrc.gov.au/funding/find-funding/mrff-2026-clinical-trials-activity-grant-opportunity-go8645"
+        },
+        {
+          "on": "2027-04-07",
+          "label": "MRFF Clinical Trials Activity — applications close",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.nhmrc.gov.au/funding/find-funding/mrff-2026-clinical-trials-activity-grant-opportunity-go8645"
+        }
+      ],
+      "bths": "Rare disease is a named stream, so an Australian-led Barth trial, or a pilot testing whether one is feasible, is in scope. It is of no use to investigators outside Australia."
+    },
+    {
+      "name": "AHA Investigator Awards (Career Development, Innovative Project, Established Investigator)",
+      "sponsor": "American Heart Association",
+      "cat": "nonprofit",
+      "amount": "Career Development $231,000 / 3 yrs; Innovative Project $200,000 / 2 yrs; Established Investigator $550,000 / 5 yrs",
+      "deadline": "Career Development Dec 1, 2026; Innovative Project pre-proposal Dec 9, 2026; Established Investigator pre-proposal Jan 6, 2027",
+      "desc": "The AHA's open-topic awards for cardiovascular research, separate from the BSF co-funded fellowships. The Career Development Award supports early-career faculty. The Innovative Project Award funds unexplored ideas, and preliminary data is neither required nor accepted. The Established Investigator Award is for mid-career investigators with a funding record. Each amount covers salary, fringe benefits, and project costs.",
+      "eligibility": "Career Development: MD, PhD, DO, DVM, or DDS holders in their first years of independent research. Innovative Project: PI with a PhD or doctoral-level clinical degree. Established Investigator: associate professor level, with substantial past or current extramural funding.",
+      "apply": "Apply through ProposalCentral. Innovative Project and Established Investigator awards require a pre-proposal; full proposals are by invitation. All deadlines are 3 p.m. Central Time.",
+      "tags": [
+        "cardiomyopathy",
+        "cardiology",
+        "early career",
+        "mid-career",
+        "high-risk",
+        "investigator-initiated"
+      ],
+      "links": [
+        {
+          "label": "AHA funding opportunities",
+          "url": "https://professional.heart.org/en/research-programs/aha-funding-opportunities"
+        },
+        {
+          "label": "Career Development Award",
+          "url": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/career-development-award"
+        },
+        {
+          "label": "Innovative Project Award",
+          "url": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/innovative-project-award"
+        },
+        {
+          "label": "Established Investigator Award",
+          "url": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/established-investigator-award"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "preclinical",
+        "clinical",
+        "training"
+      ],
+      "dates": [
+        {
+          "on": "2026-12-01",
+          "label": "Career Development Award proposal due",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "time": "15:00",
+          "tz": "America/Chicago",
+          "note": "Award notification March 2027; award start April 1, 2027.",
+          "source": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/career-development-award"
+        },
+        {
+          "on": "2026-12-09",
+          "label": "Innovative Project Award pre-proposal due",
+          "kind": "loi",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "time": "15:00",
+          "tz": "America/Chicago",
+          "source": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/innovative-project-award"
+        },
+        {
+          "on": "2027-01-06",
+          "label": "Established Investigator Award pre-proposal due",
+          "kind": "loi",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "time": "15:00",
+          "tz": "America/Chicago",
+          "source": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/established-investigator-award"
+        },
+        {
+          "on": "2027-03-04",
+          "label": "Innovative Project Award — invited full proposal due",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "Invitations are issued January 21, 2027. Award start July 1, 2027.",
+          "source": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/innovative-project-award"
+        },
+        {
+          "on": "2027-04-07",
+          "label": "Established Investigator Award — invited proposal due",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "Award notification June 2027; award start July 1, 2027.",
+          "source": "https://professional.heart.org/en/research-programs/aha-funding-opportunities/established-investigator-award"
+        },
+        {
+          "on": "2027-12-01",
+          "label": "2028 Career Development Award expected due",
+          "kind": "deadline",
+          "status": "projected",
+          "precision": "month",
+          "note": "Projected from the 2027 cycle; AHA has not published 2028 dates."
+        }
+      ],
+      "bths": "Not Barth-specific, but Barth cardiomyopathy and cardiolipin work in the heart sit squarely inside the AHA's cardiovascular remit. These awards cover independent investigators, whom the BSF co-funded fellowships do not."
+    },
+    {
+      "name": "Thrasher Research Fund — Early Career & E.W. \"Al\" Thrasher Awards",
+      "sponsor": "Thrasher Research Fund",
+      "cat": "nonprofit",
+      "amount": "Early Career: up to $25,000 direct (plus 7% indirect); Al Thrasher: no fixed amount — median $420,000, generally not over $600,000",
+      "deadline": "Al Thrasher concept papers Jan 12, 2027; Early Career concept papers Mar 16 and Aug 30, 2027",
+      "desc": "Funds pediatric medical research. The Early Career Award gives trainees a small grant, for up to two years, to gather data toward independent funding. The E.W. \"Al\" Thrasher Award funds clinical pediatric research for up to three years; the fund reports a median grant of $420,000 for 2020–2025. Both use a concept paper followed by an invited full proposal.",
+      "eligibility": "Early Career: physicians in residency or fellowship, or within one year of finishing; postdoctoral researchers no more than three years past the doctoral degree. Al Thrasher: a doctoral-level degree is required. There are no citizenship restrictions, and institutions inside and outside the United States may apply.",
+      "apply": "Submit a concept paper through the Thrasher online portal; selected applicants are invited to submit a full proposal. Concept papers are due at noon Mountain Time.",
+      "tags": [
+        "pediatric",
+        "clinical",
+        "early career",
+        "trainee",
+        "international",
+        "investigator-initiated"
+      ],
+      "links": [
+        {
+          "label": "Early Career Award",
+          "url": "https://www.thrasherresearch.org/early-career-award"
+        },
+        {
+          "label": "E.W. \"Al\" Thrasher Award",
+          "url": "https://www.thrasherresearch.org/al-thrasher-award"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "clinical",
+        "training"
+      ],
+      "dates": [
+        {
+          "on": "2027-01-12",
+          "label": "E.W. \"Al\" Thrasher Award concept paper due",
+          "kind": "loi",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "Noon Mountain Time. Final funding decisions September 10, 2027.",
+          "source": "https://www.thrasherresearch.org/al-thrasher-award"
+        },
+        {
+          "on": "2027-03-16",
+          "label": "Early Career Award concept paper due (spring cycle)",
+          "kind": "loi",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "Noon Mountain Time.",
+          "source": "https://www.thrasherresearch.org/early-career-award"
+        },
+        {
+          "on": "2027-08-30",
+          "label": "Early Career Award concept paper due (fall cycle)",
+          "kind": "loi",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "Noon Mountain Time.",
+          "source": "https://www.thrasherresearch.org/early-career-award"
+        },
+        {
+          "on": "2027-09-10",
+          "label": "E.W. \"Al\" Thrasher Award final decisions",
+          "kind": "decision",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.thrasherresearch.org/al-thrasher-award"
+        }
+      ],
+      "bths": "A clinical Barth study in children fits the fund's remit, and the Early Career Award suits a fellow starting one. Thrasher favours problems affecting many children, so an ultra-rare disease is a harder case for the larger award."
+    },
+    {
+      "name": "UMDF Clinical Fellowship in Mitochondrial Medicine & Clinical Training Pathway Grant",
+      "sponsor": "United Mitochondrial Disease Foundation",
+      "cat": "nonprofit",
+      "amount": "Clinical Fellowship: up to $150,000 to the host institution; Clinical Training Pathway (M-PACT): $23,000 total",
+      "deadline": "2027–28 Clinical Fellowship applications due Dec 14, 2026; Training Pathway 2027 dates not published",
+      "desc": "UMDF's two awards for training physicians in mitochondrial medicine. The Clinical Fellowship pays a fellow's salary and fringe benefits for one year, July 1, 2027 to June 30, 2028. UMDF intends to make one award this cycle and to offer the fellowship each year, subject to funding. The Clinical Training Pathway Grant is a smaller award for residents and fellows; its 2026 cycle closed February 27, 2026.",
+      "eligibility": "Clinical Fellowship: physicians at PGY-4 level or above on July 1, 2027, with a host institution and mentor in place. Training Pathway: US-based physicians in an accredited training program.",
+      "apply": "The fellowship request for applications is expected on or about November 30, 2026; contact grants@umdf.org. The Training Pathway Grant is submitted through the UMDF Grant Portal.",
+      "tags": [
+        "mitochondrial",
+        "fellowship",
+        "clinician",
+        "training",
+        "early career"
+      ],
+      "links": [
+        {
+          "label": "UMDF research & funding",
+          "url": "https://www.umdf.org/research/"
+        },
+        {
+          "label": "Clinical Fellowship 2027–28 announcement (PDF)",
+          "url": "https://umdf.org/wp-content/uploads/2026/11/Clinical-Fellowship-Mito-Med-2027.pdf"
+        },
+        {
+          "label": "Clinical Training Pathway Grant",
+          "url": "https://umdf.org/clinical-training-pathway-grant/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "training",
+        "clinical"
+      ],
+      "dates": [
+        {
+          "on": "2026-12-14",
+          "label": "Clinical Fellowship in Mitochondrial Medicine application due",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "The full request for applications was expected on or about November 30, 2026.",
+          "source": "https://umdf.org/wp-content/uploads/2026/11/Clinical-Fellowship-Mito-Med-2027.pdf"
+        },
+        {
+          "on": "2027-07-01",
+          "label": "Clinical Fellowship award period begins",
+          "kind": "start",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://umdf.org/wp-content/uploads/2026/11/Clinical-Fellowship-Mito-Med-2027.pdf"
+        },
+        {
+          "on": "2027-02-01",
+          "label": "Clinical Training Pathway Grant 2027 cycle expected",
+          "kind": "deadline",
+          "status": "projected",
+          "precision": "month",
+          "note": "Projected from the 2026 cycle, which ran February 4–27. UMDF has not published 2027 dates."
+        }
+      ],
+      "bths": "These train clinicians rather than fund research. They matter to Barth by building the number of physicians at mitochondrial centers who can recognise and manage it."
+    },
+    {
+      "name": "JAX Rare Disease Translational Center — model nominations",
+      "sponsor": "The Jackson Laboratory",
+      "cat": "nonprofit",
+      "amount": "Not published — parts of the work may qualify for grant support; further studies may need outside funding",
+      "deadline": "Rolling — nomination review takes about two weeks",
+      "desc": "The Jackson Laboratory's center builds and characterises mouse models of rare diseases with patient foundations and families, and runs preclinical efficacy studies on them. Anyone may nominate a disease or variant. JAX says some stages qualify for grant support and that it works with each foundation to find funding for the rest.",
+      "eligibility": "Nominations are accepted from patients, families, foundations, researchers, and clinicians.",
+      "apply": "Nominate through the online form on the nominations page, or contact the center directly.",
+      "tags": [
+        "animal model",
+        "partnership",
+        "preclinical",
+        "rare disease",
+        "for organizations",
+        "for researchers",
+        "rolling"
+      ],
+      "links": [
+        {
+          "label": "Rare Disease Translational Center — collaborations",
+          "url": "https://www.jax.org/research-and-faculty/research-centers/rare-disease-translational-center/collaborations"
+        },
+        {
+          "label": "Nomination information",
+          "url": "https://www.jax.org/research-and-faculty/research-centers/precision-genetics-center/nominations"
+        }
+      ],
+      "awardType": "partnership",
+      "focus": [
+        "preclinical",
+        "tools"
+      ],
+      "bths": "Tafazzin mouse models already exist, so the case here is narrower: a model carrying a specific patient variant, a humanized model, or preclinical efficacy testing of a candidate therapy on an existing one."
+    },
+    {
+      "name": "Oxford-Harrington Rare Disease Scholar Award",
+      "sponsor": "Harrington Discovery Institute & University of Oxford",
+      "cat": "nonprofit",
+      "amount": "$100,000 over two years, plus up to $300,000 in acceleration funds",
+      "deadline": "2026 call closed Mar 9, 2026; 2027 call not yet posted",
+      "desc": "Supports academic investigators turning a rare disease discovery into a therapy, pairing grant funding with drug-development guidance from the Harrington team. The 2026 call opened January 14 and closed March 9, with awards notified in November 2026. The 2027 call has not been posted.",
+      "eligibility": "MD or PhD researchers running an independent lab, with a faculty position at an academic medical center, university, or research institution in the UK, US, or Canada.",
+      "apply": "Apply through the Harrington Discovery Institute's online system when the call opens.",
+      "tags": [
+        "rare disease",
+        "therapeutic",
+        "translational",
+        "UK",
+        "investigator-initiated"
+      ],
+      "links": [
+        {
+          "label": "Oxford-Harrington Rare Disease Scholar Award",
+          "url": "https://www.harringtondiscovery.org/funding/oxford-harrington-rare-disease-scholar-award"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "preclinical"
+      ],
+      "dates": [
+        {
+          "on": "2027-01-01",
+          "label": "2027 call expected to open",
+          "kind": "opens",
+          "status": "projected",
+          "precision": "month",
+          "note": "Projected from the 2026 cycle, which opened January 14 and closed March 9. Not yet published."
+        }
+      ],
+      "expired": true,
+      "bths": "Rare disease therapeutics is the whole remit, which makes this one of the few general awards where an ultra-rare indication is an advantage. A Barth small-molecule or gene therapy program with a defined candidate is the kind of project it funds."
+    },
+    {
+      "name": "LifeArc Rare Disease Clinical Trials Programme",
+      "sponsor": "LifeArc (UK)",
+      "cat": "nonprofit",
+      "amount": "Up to £5 million per proposal",
+      "deadline": "Rolling — proposals reviewed as they arrive",
+      "desc": "Funds clinical-stage rare disease projects: medicines, medical technologies, and diagnostics. LifeArc reviews proposals on a rolling basis and is looking for projects that can reach patients within a few years. It is not a route for preclinical work.",
+      "eligibility": "Not-for-profit institutions — academic institutes, healthcare organizations, public-sector research establishments — and small and medium-sized companies, in the UK or abroad.",
+      "apply": "Share brief project details through the form on the programme page; LifeArc follows up if the project fits.",
+      "tags": [
+        "rare disease",
+        "clinical trial",
+        "UK",
+        "international",
+        "rolling",
+        "therapeutic"
+      ],
+      "links": [
+        {
+          "label": "Rare Disease Clinical Trials Programme",
+          "url": "https://www.lifearc.org/funding/rare-disease-clinical-trials-programme/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "clinical"
+      ],
+      "bths": "One of the few funders that will pay for a rare disease trial at this scale and accept applicants outside its own country. A Barth interventional trial — drug repurposing or gene therapy — could qualify once it is clinic-ready."
+    },
+    {
+      "name": "British Heart Foundation Project Grants",
+      "sponsor": "British Heart Foundation",
+      "cat": "nonprofit",
+      "amount": "Less than £500,000, for up to four years",
+      "deadline": "Rolling — no closing dates",
+      "desc": "The BHF's standard research grant for a defined cardiovascular project. There are no closing dates: applications are taken year-round and go to a committee that meets several times a year. The grant covers research staff salaries and running costs.",
+      "eligibility": "The work must be carried out at an established research institution in the UK.",
+      "apply": "Apply through the BHF online grants system at any time.",
+      "tags": [
+        "UK",
+        "cardiomyopathy",
+        "cardiology",
+        "rolling",
+        "investigator-initiated"
+      ],
+      "links": [
+        {
+          "label": "BHF Project Grants",
+          "url": "https://www.bhf.org.uk/for-professionals/information-for-researchers/what-we-fund/project-grants"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "preclinical",
+        "clinical"
+      ],
+      "bths": "Barth cardiomyopathy research at a UK institution fits if it is framed as cardiovascular science. It gives UK groups near the NHS Barth Syndrome Service a domestic funder alongside the BSF program."
+    },
+    {
+      "name": "Muscular Dystrophy UK Research Grants",
+      "sponsor": "Muscular Dystrophy UK",
+      "cat": "nonprofit",
+      "amount": "Project grants up to £100,000/yr; proof-of-principle up to £30,000; 4-year PhD studentships",
+      "deadline": "2027 grant round closes Dec 8, 2026, 3pm UK time; annual",
+      "desc": "MDUK's annual round funds project grants, one-year proof-of-principle grants, and PhD studentships in muscle-wasting and neuromuscular conditions. Applicants working on a condition MDUK does not list are told to contact the research team before applying.",
+      "eligibility": "Principal applicants must be based in the UK; international collaborators are welcome.",
+      "apply": "Apply through MDUK's online grants portal. Questions: researchgrants@musculardystrophyuk.org.",
+      "tags": [
+        "UK",
+        "neuromuscular",
+        "myopathy",
+        "mitochondrial",
+        "trainee",
+        "marginal fit"
+      ],
+      "links": [
+        {
+          "label": "MDUK open grant calls",
+          "url": "https://www.musculardystrophyuk.org/research/for-researchers/open-grant-calls/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "preclinical",
+        "training"
+      ],
+      "dates": [
+        {
+          "on": "2026-12-08",
+          "label": "MDUK 2027 grant round closes",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "3pm UK time.",
+          "source": "https://www.musculardystrophyuk.org/research/for-researchers/open-grant-calls/"
+        },
+        {
+          "on": "2027-09-01",
+          "label": "MDUK 2028 grant round expected to open",
+          "kind": "opens",
+          "status": "projected",
+          "precision": "month",
+          "note": "Projected from the 2027 round, which opened in September 2026. Not yet published."
+        }
+      ],
+      "bths": "A marginal fit. MDUK supports mitochondrial disease as a condition group but does not name Barth syndrome, so check with the research team first; the skeletal myopathy is the angle."
+    },
+    {
+      "name": "Heart Research UK — Spark & Translational Research Project Grants",
+      "sponsor": "Heart Research UK",
+      "cat": "nonprofit",
+      "amount": "Spark: up to £25,000 (up to 18 months); Translational Research Project: up to £250,000",
+      "deadline": "Spark closes Dec 1, 2026; next Translational round not yet published",
+      "desc": "Spark grants let researchers test a new idea or run a proof-of-principle study in heart disease ahead of a larger application. Translational Research Project grants fund work that carries laboratory findings toward patient care; the 2026 round ran from March to June.",
+      "eligibility": "UK-based researchers at universities, research institutions, or NHS Trusts.",
+      "apply": "Apply through Heart Research UK's FlexiGrant online system.",
+      "tags": [
+        "UK",
+        "cardiomyopathy",
+        "cardiology",
+        "pilot",
+        "translational",
+        "seed funding"
+      ],
+      "links": [
+        {
+          "label": "Heart Research UK research grants",
+          "url": "https://heartresearch.org.uk/professionals/apply-for-research-grant/"
+        },
+        {
+          "label": "Spark Grant",
+          "url": "https://heartresearch.org.uk/professionals/apply-for-research-grant/heart-research-uk-spark-grant-proposal/"
+        },
+        {
+          "label": "Translational Research Project Grants",
+          "url": "https://heartresearch.org.uk/professionals/apply-for-research-grant/translational-research-projects-trp/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "preclinical",
+        "clinical"
+      ],
+      "dates": [
+        {
+          "on": "2026-12-01",
+          "label": "Spark Grant applications close",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "Awards announced April 2027.",
+          "source": "https://heartresearch.org.uk/professionals/apply-for-research-grant/heart-research-uk-spark-grant-proposal/"
+        },
+        {
+          "on": "2027-03-01",
+          "label": "Translational Research Project round expected to open",
+          "kind": "opens",
+          "status": "projected",
+          "precision": "month",
+          "note": "Projected from the 2026 round, which opened March 16 and closed June 4. Not yet published."
+        }
+      ],
+      "bths": "The scope is heart disease in general, so a Barth cardiomyopathy pilot at a UK institution qualifies. The Spark grant is sized for a first dataset."
+    },
+    {
+      "name": "GOSH Charity National Research Project Grants",
+      "sponsor": "Great Ormond Street Hospital Charity (UK)",
+      "cat": "nonprofit",
+      "amount": "£50,000–£350,000 per project; £2.5 million available in the 2026 call",
+      "deadline": "2026 call closed in July; decisions late March 2027; next call not yet published",
+      "desc": "A UK-wide call for child health research, with an emphasis on complex and rare childhood disease. The 2026 call offered £2.5 million in total. Rare disease charities have co-funded past rounds alongside GOSH Charity.",
+      "eligibility": "Independent researchers anywhere in the UK who hold a salaried academic research post or a research fellowship.",
+      "apply": "Two stages — an outline application through GOSH Charity's grant management system, then an invited full application.",
+      "tags": [
+        "UK",
+        "pediatric",
+        "rare disease",
+        "child health",
+        "investigator-initiated"
+      ],
+      "links": [
+        {
+          "label": "GOSH Charity national funding call",
+          "url": "https://www.gosh.org/apply-for-funding/research/research-funding-schemes/gosh-charity-national-funding-call"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "preclinical",
+        "clinical"
+      ],
+      "dates": [
+        {
+          "on": "2027-03-01",
+          "label": "2026 call funding decisions expected",
+          "kind": "decision",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "precision": "month",
+          "source": "https://www.gosh.org/apply-for-funding/research/research-funding-schemes/gosh-charity-national-funding-call"
+        },
+        {
+          "on": "2027-07-01",
+          "label": "2027 call outline deadline expected",
+          "kind": "deadline",
+          "status": "projected",
+          "precision": "month",
+          "note": "Projected from the 2026 call, which closed in mid-July. Not yet published."
+        }
+      ],
+      "expired": true,
+      "bths": "Rare paediatric disease is the stated priority, so Barth syndrome fits on theme. UK investigators only. Partner charities have co-funded this call, a route open to the UK affiliate."
+    },
+    {
+      "name": "Action Medical Research Project Grants",
+      "sponsor": "Action Medical Research (UK)",
+      "cat": "nonprofit",
+      "amount": "Not published on the call page; projects up to 36 months",
+      "deadline": "Next outline call expected to open Dec 2026; 2026 round ran Feb (outline) to Jun (full)",
+      "desc": "Project grants for child health research across the breadth of paediatric medicine, awarded through an outline stage followed by an invited full application. The charity says the next outline call is expected to open in December 2026.",
+      "eligibility": "Researchers in hospitals and research institutions across the UK.",
+      "apply": "Submit an outline application when the call opens; shortlisted applicants are invited to submit a full application.",
+      "tags": [
+        "UK",
+        "pediatric",
+        "child health",
+        "rare disease",
+        "investigator-initiated"
+      ],
+      "links": [
+        {
+          "label": "Action Medical Research — project grant applications",
+          "url": "https://action.org.uk/node/463"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "preclinical",
+        "clinical"
+      ],
+      "dates": [
+        {
+          "on": "2026-12-01",
+          "label": "Next project grant outline call expected to open",
+          "kind": "opens",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "precision": "month",
+          "source": "https://action.org.uk/node/463"
+        },
+        {
+          "on": "2027-02-01",
+          "label": "Outline application deadline expected",
+          "kind": "deadline",
+          "status": "projected",
+          "precision": "month",
+          "note": "Projected from the 2026 round, whose outline deadline was February 17. Not yet published."
+        }
+      ],
+      "bths": "Barth syndrome is a rare disease of childhood, which puts it inside the remit. UK institutions only."
+    },
+    {
+      "name": "Heart & Stroke Grant-in-Aid",
+      "sponsor": "Heart and Stroke Foundation of Canada",
+      "cat": "nonprofit",
+      "amount": "Up to CAD $400,000 over up to four years",
+      "deadline": "Postdoctoral Fellowship Awards due Jan 26, 2027; next Grant-in-Aid competition expected summer 2027",
+      "desc": "Operating grants for heart disease and stroke research across all health research themes, awarded in an annual competition. The 2027 competition closed in August 2026, with grants starting July 1, 2027. Heart & Stroke runs a separate Postdoctoral Fellowship Award competition.",
+      "eligibility": "Principal investigators with a full-time academic or faculty appointment in Canada, at assistant professor level or above.",
+      "apply": "Apply through Heart & Stroke's CIRCUlink system. Contact: research@heartandstroke.ca.",
+      "tags": [
+        "Canada",
+        "cardiomyopathy",
+        "cardiology",
+        "investigator-initiated",
+        "postdoc"
+      ],
+      "links": [
+        {
+          "label": "Heart & Stroke — for researchers",
+          "url": "https://www.heartandstroke.ca/what-we-do/research/for-researchers"
+        },
+        {
+          "label": "2027 Grant-in-Aid competition guidelines (PDF)",
+          "url": "https://www.heartandstroke.ca/-/media/research/docs/2026-27/gia-competition-guidelines-en.pdf"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "preclinical",
+        "clinical",
+        "training"
+      ],
+      "dates": [
+        {
+          "on": "2027-01-26",
+          "label": "Postdoctoral Fellowship Awards application due",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.heartandstroke.ca/what-we-do/research/for-researchers"
+        },
+        {
+          "on": "2027-07-01",
+          "label": "2027 Grant-in-Aid awards start",
+          "kind": "start",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.heartandstroke.ca/-/media/research/docs/2026-27/gia-competition-guidelines-en.pdf"
+        },
+        {
+          "on": "2027-08-01",
+          "label": "2028 Grant-in-Aid competition deadline expected",
+          "kind": "deadline",
+          "status": "projected",
+          "precision": "month",
+          "note": "Projected from the 2027 competition, which closed in late August 2026. Not yet published."
+        }
+      ],
+      "bths": "Barth cardiomyopathy research by Canadian faculty qualifies when framed as cardiovascular science. It is the main Canadian charity route beside the CIHR Project Grant listed here."
+    },
+    {
+      "name": "Rare Disease Foundation Microgrants",
+      "sponsor": "Rare Disease Foundation, with BC Children's Hospital Foundation (Canada)",
+      "cat": "nonprofit",
+      "amount": "Up to CAD $5,000",
+      "deadline": "Closed — the foundation says the next call opens in 2027",
+      "desc": "Small grants for researchers, clinicians, and advocates to test a new idea for understanding a rare disease or improving care. The foundation aims to return decisions within three weeks. The current call is closed.",
+      "eligibility": "Projects must involve a rare disease or rare disease sub-type. See the program page for the collaborator and institution requirements.",
+      "apply": "Apply through the microgrant application page when the 2027 call opens.",
+      "tags": [
+        "Canada",
+        "rare disease",
+        "seed funding",
+        "pilot",
+        "for researchers",
+        "for organizations"
+      ],
+      "links": [
+        {
+          "label": "Microgrant program",
+          "url": "https://rarediseasefoundation.org/microgrant-program-application/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "clinical",
+        "natural-history"
+      ],
+      "expired": true,
+      "bths": "Sized for a small, care-focused Barth project with a Canadian partner, the sort of pilot too small for a BSF IDEA grant."
+    },
+    {
+      "name": "Independent Postdoctoral Fellowships (Jane Coffin Childs, LSRF, Helen Hay Whitney)",
+      "sponsor": "Jane Coffin Childs Memorial Fund / Life Sciences Research Foundation / Helen Hay Whitney Foundation",
+      "cat": "general",
+      "amount": "Three-year fellowships — JCC stipend $72,000–$76,000/yr; LSRF $85,000/yr; HHW from $73,000/yr",
+      "deadline": "Jane Coffin Childs due Feb 1, 2027, 3pm ET; LSRF ~Oct 1; Helen Hay Whitney ~mid-June",
+      "desc": "Three private three-year postdoctoral fellowships for basic biomedical research, none tied to a disease. Jane Coffin Childs is open now for its 2027 cycle. The Life Sciences Research Foundation closed its cycle on October 1, 2026, and the Helen Hay Whitney Foundation closed on June 15, 2026. Both run annually.",
+      "eligibility": "Early postdocs. Jane Coffin Childs requires no more than 12 months of postdoctoral experience at the deadline. Each fund sets its own limits on time since the PhD, citizenship, and host laboratory.",
+      "apply": "Each fund has its own online application; the applicant needs a committed sponsoring laboratory.",
+      "tags": [
+        "postdoc",
+        "fellowship",
+        "basic science",
+        "early career"
+      ],
+      "links": [
+        {
+          "label": "Jane Coffin Childs — dates and documents",
+          "url": "https://www.jccfund.org/eligibilty-criteria/important-dates-and-documents/"
+        },
+        {
+          "label": "Life Sciences Research Foundation — apply",
+          "url": "https://lsrf.org/apply/"
+        },
+        {
+          "label": "Helen Hay Whitney research fellowship",
+          "url": "https://hhwf.org/research-fellowship/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "training"
+      ],
+      "dates": [
+        {
+          "on": "2027-02-01",
+          "label": "Jane Coffin Childs Fellowship application due",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "time": "15:00",
+          "tz": "America/New_York",
+          "note": "Award decisions mid-May 2027; fellowships start July 1, 2027.",
+          "source": "https://www.jccfund.org/eligibilty-criteria/important-dates-and-documents/"
+        },
+        {
+          "on": "2027-06-15",
+          "label": "Helen Hay Whitney Fellowship application expected due",
+          "kind": "deadline",
+          "status": "projected",
+          "note": "Projected from the 2026 deadline of June 15. Not yet published."
+        },
+        {
+          "on": "2027-10-01",
+          "label": "Life Sciences Research Foundation application expected due",
+          "kind": "deadline",
+          "status": "projected",
+          "note": "Projected from the 2026 deadline of October 1. Not yet published."
+        }
+      ],
+      "bths": "No disease restriction. These fund a postdoc joining a cardiolipin or mitochondrial biology lab, and they are open to the early postdocs whom the BSF grant program excludes as PIs."
+    },
+    {
+      "name": "MSCA Postdoctoral Fellowships",
+      "sponsor": "European Commission — Marie Skłodowska-Curie Actions (Horizon Europe)",
+      "cat": "general",
+      "amount": "Living, mobility, and family allowances set by the EU; call budget €459 million",
+      "deadline": "2027 call: opens Apr 7, 2027; deadline Sept 8, 2027 (both to be confirmed)",
+      "desc": "The EU's main postdoctoral fellowship, funding a researcher to carry out a project at a host institution in another country, in any field. The Commission lists the 2027 call as forthcoming and marks its timeline as to be confirmed.",
+      "eligibility": "Researchers of any nationality who hold a PhD by the deadline and meet the scheme's research-experience and mobility rules. Global Fellowships are restricted to EU and associated-country nationals or long-term residents.",
+      "apply": "The researcher and the host institution apply together through the EU Funding & Tenders portal.",
+      "tags": [
+        "Europe",
+        "EU",
+        "postdoc",
+        "fellowship",
+        "international",
+        "early career"
+      ],
+      "links": [
+        {
+          "label": "MSCA Postdoctoral Fellowships 2027",
+          "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027"
+        },
+        {
+          "label": "About the Postdoctoral Fellowships",
+          "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "training"
+      ],
+      "dates": [
+        {
+          "on": "2027-04-07",
+          "label": "MSCA Postdoctoral Fellowships 2027 call opens",
+          "kind": "opens",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "Marked \"to be confirmed\" by the Commission.",
+          "source": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027"
+        },
+        {
+          "on": "2027-09-08",
+          "label": "MSCA Postdoctoral Fellowships 2027 deadline",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "17:00 Brussels time. Marked \"to be confirmed\" by the Commission.",
+          "source": "https://marie-sklodowska-curie-actions.ec.europa.eu/funding/msca-postdoctoral-fellowships-2027"
+        }
+      ],
+      "bths": "Not disease-specific. It pays for a postdoc to move countries to join a European lab working on Barth syndrome or cardiolipin."
+    },
+    {
+      "name": "EMBO Postdoctoral Fellowships",
+      "sponsor": "European Molecular Biology Organization",
+      "cat": "general",
+      "amount": "Salary or stipend, relocation allowance, and child support for up to two years (rates vary by country)",
+      "deadline": "Applications accepted year-round; next cutoff Jan 22, 2027, 14:00 CET",
+      "desc": "Two-year fellowships for life-science postdocs who move between countries to take up the position. Applications are accepted throughout the year and assessed after fixed cutoff dates.",
+      "eligibility": "Recent PhD graduates whose application involves movement between countries; see EMBO's eligibility page for the timing and host-country rules.",
+      "apply": "Apply through EMBO's online system after using its eligibility checker.",
+      "tags": [
+        "Europe",
+        "postdoc",
+        "fellowship",
+        "international",
+        "basic science",
+        "early career"
+      ],
+      "links": [
+        {
+          "label": "EMBO Postdoctoral Fellowships",
+          "url": "https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "training"
+      ],
+      "dates": [
+        {
+          "on": "2027-01-22",
+          "label": "EMBO Postdoctoral Fellowships cutoff date",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "14:00 CET. EMBO describes this as a hard deadline.",
+          "source": "https://www.embo.org/funding/fellowships-grants-and-career-support/postdoctoral-fellowships/"
+        }
+      ],
+      "bths": "Not disease-specific. It suits a postdoc moving countries to join a lab working on cardiolipin, tafazzin, or mitochondrial membrane biology."
+    },
+    {
+      "name": "Cytokinetics Investigator-Initiated Research Program",
+      "sponsor": "Cytokinetics",
+      "cat": "corporate",
+      "amount": "Not published — project-based",
+      "deadline": "Rolling",
+      "desc": "Supports independent clinical and non-clinical research on muscle biology and diseases of muscle dysfunction. The listed areas of interest centre on hypertrophic cardiomyopathy and the company's cardiac myosin inhibitor, though Cytokinetics says other research areas will be considered. Compassionate-use requests are out of scope.",
+      "eligibility": "Scientists and health care professionals.",
+      "apply": "Submit a proposal through the portal linked from the program page.",
+      "tags": [
+        "pharma",
+        "investigator-initiated",
+        "cardiomyopathy",
+        "muscle",
+        "marginal fit"
+      ],
+      "links": [
+        {
+          "label": "Cytokinetics Investigator-Initiated Research",
+          "url": "https://cytokinetics.com/medicines-research/investigator-initiated-research/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "basic",
+        "clinical"
+      ],
+      "bths": "A marginal fit. Barth involves both cardiac and skeletal muscle, but the company's stated interests are hypertrophic cardiomyopathy and sarcomere biology, so a BTHS proposal would need a muscle-contractility angle."
+    },
+    {
+      "name": "Invitae Unlock Cardiomyopathy and Arrhythmia Program (no-charge genetic testing)",
+      "sponsor": "Invitae (Labcorp)",
+      "cat": "corporate",
+      "amount": "No-charge genetic testing (panel of up to 168 genes)",
+      "deadline": "Rolling — no end date published",
+      "desc": "Sponsored genetic testing for people in the United States suspected of having a familial cardiomyopathy or arrhythmia. The no-charge option applies when insurance does not cover testing or the patient does not meet the payer's criteria. De-identified patient information and the clinician's contact details may be shared with third parties, including commercial entities. Postmortem testing is excluded.",
+      "eligibility": "Individuals in the United States suspected of having a familial cardiomyopathy or arrhythmia. A clinician must order the test.",
+      "apply": "The treating clinician orders the Arrhythmia and Cardiomyopathy Comprehensive Panel through Invitae's online portal under the program.",
+      "tags": [
+        "for patients",
+        "diagnosis",
+        "cardiomyopathy",
+        "genomics",
+        "in-kind",
+        "rolling"
+      ],
+      "links": [
+        {
+          "label": "Invitae Unlock Cardiomyopathy and Arrhythmia Program",
+          "url": "https://www.invitae.com/en/invitae-unlock-cardiomyopathy-arrhythmia/"
+        },
+        {
+          "label": "Arrhythmia and Cardiomyopathy Comprehensive Panel",
+          "url": "https://www.invitae.com/us/providers/test-catalog/test-02101"
+        }
+      ],
+      "awardType": "in-kind",
+      "focus": [
+        "patient-support"
+      ],
+      "bths": "The panel's list of disorders tested names Barth syndrome, so it is a no-cost route to a diagnosis for a boy with unexplained cardiomyopathy and for his relatives. It is a diagnostic test, not treatment support."
+    },
+    {
+      "name": "NORD IAMRARE Patient Registry Program — 2027 request for applications",
+      "sponsor": "National Organization for Rare Disorders, with Critical Path Institute's RDCA-DAP",
+      "cat": "nonprofit",
+      "amount": "Registry build at a discounted $5,000 implementation fee; ~$5,000/yr maintenance",
+      "deadline": "Applications close Jan 10, 2027; decisions by Feb 1, 2027",
+      "desc": "NORD will build and host two new patient registries on its IAMRARE platform for rare disease organizations, at a discounted implementation fee of $5,000 due at contract signing. Registry work begins in April 2027. The organization commits to running a natural history study for at least five years, and its data feeds the FDA-funded Rare Disease Cures Accelerator-Data and Analytics Platform.",
+      "eligibility": "501(c)(3) organizations representing a rare disease community, with at least two staff or volunteers giving a combined 20 hours a week to the registry, a US-based principal investigator, and the means to pay annual maintenance of about $5,000.",
+      "apply": "Apply through the online form linked from NORD's announcement.",
+      "tags": [
+        "for organizations",
+        "registry",
+        "natural history",
+        "infrastructure",
+        "data access",
+        "in-kind"
+      ],
+      "links": [
+        {
+          "label": "NORD announcement — two new registry projects",
+          "url": "https://rarediseases.org/nord-opens-applications-for-two-new-patient-registry-projects/"
+        },
+        {
+          "label": "NORD patient registry program",
+          "url": "https://rarediseases.org/advancing-research/patient-registry-program/"
+        },
+        {
+          "label": "RDCA-DAP (Critical Path Institute)",
+          "url": "https://c-path.org/program/rare-disease-cures-accelerators-data-and-analytics-platform"
+        }
+      ],
+      "awardType": "in-kind",
+      "focus": [
+        "natural-history",
+        "capacity"
+      ],
+      "dates": [
+        {
+          "on": "2027-01-10",
+          "label": "IAMRARE registry applications close",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://rarediseases.org/nord-opens-applications-for-two-new-patient-registry-projects/"
+        },
+        {
+          "on": "2027-02-01",
+          "label": "Accepted applicants notified",
+          "kind": "decision",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://rarediseases.org/nord-opens-applications-for-two-new-patient-registry-projects/"
+        },
+        {
+          "on": "2027-04-01",
+          "label": "Registry implementation begins",
+          "kind": "start",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "precision": "month",
+          "source": "https://rarediseases.org/nord-opens-applications-for-two-new-patient-registry-projects/"
+        }
+      ],
+      "bths": "BSF qualifies on paper as a 501(c)(3) for a rare disease. It already runs a registry, so this matters only if the foundation wants its natural history data on IAMRARE and in RDCA-DAP, where mitochondrial diseases are an established group."
+    },
+    {
+      "name": "Jeans for Genes Grant Programme",
+      "sponsor": "Jeans for Genes (UK)",
+      "cat": "nonprofit",
+      "amount": "£3,000–£5,000 unrestricted; up to £10,000 for three \"spotlight\" charities",
+      "deadline": "Annual — 2026 round ran Feb 2 to Mar 2; 2027 dates not yet published",
+      "desc": "Flexible, unrestricted grants to UK charities that serve people with a specific genetic condition, funded by the annual Jeans for Genes campaign. Grants are for a single year. The programme page says the next round is opening soon.",
+      "eligibility": "Genetic-condition charities registered with a UK charity regulator, at least 18 months old with a first set of published accounts, and based in and working within the UK. No individuals, community interest companies, or social enterprises.",
+      "apply": "Download the guidance and application form from the programme page. Questions: grants@jeansforgenes.org.",
+      "tags": [
+        "for organizations",
+        "UK",
+        "unrestricted",
+        "capacity building",
+        "advocacy"
+      ],
+      "links": [
+        {
+          "label": "Jeans for Genes Grant Programme",
+          "url": "https://www.jeansforgenes.org/jeans-for-genes-grant-programme"
+        },
+        {
+          "label": "Grant programme FAQs",
+          "url": "https://www.jeansforgenes.org/jeans-for-genes-grant-programme/frequently-asked-questions"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "capacity",
+        "patient-support"
+      ],
+      "dates": [
+        {
+          "on": "2027-02-01",
+          "label": "2027 funding round expected to open",
+          "kind": "opens",
+          "status": "projected",
+          "precision": "month",
+          "note": "Projected from the 2026 round, which ran February 2 to March 2. Not yet published."
+        }
+      ],
+      "expired": true,
+      "bths": "Barth syndrome is a single-gene condition, so the UK affiliate fits the definition. Not open to BSF itself or to researchers."
+    },
+    {
+      "name": "UnitedHealthcare Children's Foundation Medical Grants",
+      "sponsor": "UnitedHealthcare Children's Foundation",
+      "cat": "nonprofit",
+      "amount": "Up to $5,000 per child in 12 months; $10,000 lifetime maximum",
+      "deadline": "Rolling",
+      "desc": "Grants toward children's medical costs that a commercial health plan does not cover, or does not fully cover. Grants apply to costs incurred within 90 days of the application being complete and stay valid for a year. The family does not need to be insured by UnitedHealthcare.",
+      "eligibility": "Children 16 or younger with a Social Security number and primary coverage under a commercial health plan (Medicaid or CHIP as secondary coverage is acceptable). Family income limits apply, from $65,000 for a family of two to $170,000 for five or more.",
+      "apply": "Apply online at uhccf.org; the child's medical provider completes a UHCCF medical form.",
+      "tags": [
+        "for patients",
+        "pediatric",
+        "children",
+        "rolling"
+      ],
+      "links": [
+        {
+          "label": "UHCCF — apply for a grant",
+          "url": "https://www.uhccf.org/apply-for-a-grant/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "patient-support"
+      ],
+      "bths": "There is no diagnosis list, so boys with Barth syndrome aged 16 and under qualify if the family has commercial insurance. Families whose primary coverage is Medicaid, and adults, do not."
+    },
+    {
+      "name": "First Hand Foundation Pediatric Grants",
+      "sponsor": "First Hand Foundation",
+      "cat": "nonprofit",
+      "amount": "Not published",
+      "deadline": "Monthly — applications due by the 15th, 11:59pm CT",
+      "desc": "Grants for children's clinical care, medical equipment, and treatment-related travel that insurance will not pay for. Applications are reviewed in monthly cycles: the portal closes on the 15th and reopens on the 16th. Grants cover future expenses only, not existing bills.",
+      "eligibility": "Children 18 or younger, with no insurance coverage for the requested expense. Household income limits apply, starting at $65,000 with one child and rising to a $125,000 maximum. One grant per child every 12 months.",
+      "apply": "Apply through the foundation's online portal, with a provider's certification of medical necessity.",
+      "tags": [
+        "for patients",
+        "pediatric",
+        "children",
+        "travel",
+        "rolling"
+      ],
+      "links": [
+        {
+          "label": "First Hand Foundation grants",
+          "url": "https://www.firsthandfoundation.org/grants/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "patient-support"
+      ],
+      "bths": "No diagnosis limits. It is useful for the things Barth families often find uncovered — feeding supplies, equipment, and travel to a specialist clinic — but only for lower- and middle-income households."
+    },
+    {
+      "name": "Transplant & Medical Fundraising Support (COTA, Help Hope Live)",
+      "sponsor": "Children's Organ Transplant Association / Help Hope Live",
+      "cat": "nonprofit",
+      "amount": "No grants — supported community fundraising, with funds held by the charity",
+      "deadline": "Rolling",
+      "desc": "Two nonprofits that help families raise money for medical costs and hold the funds on the patient's behalf. COTA works with transplant families, charges nothing, and keeps no percentage of the funds raised. Help Hope Live runs campaigns for transplant, catastrophic injury, and illness including rare disease. It is free to join and deducts an administrative fee from donations: 3% on checks and 5.65% in total on online gifts.",
+      "eligibility": "COTA: US citizens or permanent legal residents who need or have had a life-saving transplant and sign on before age 22 — or at any age when the transplant is needed because of a single-gene disorder. Help Hope Live: patients with a verified medical need, including rare disease.",
+      "apply": "COTA: start at cota.org/get-started, call 800-366-2682, or email GetStarted@cota.org. Help Hope Live: submit a request for help through its website.",
+      "tags": [
+        "for patients",
+        "fundraising",
+        "crowdfunding",
+        "pediatric",
+        "rolling"
+      ],
+      "links": [
+        {
+          "label": "COTA — get started",
+          "url": "https://cota.org/get-started/"
+        },
+        {
+          "label": "Help Hope Live — apply",
+          "url": "https://helphopelive.org/get-started/apply/"
+        }
+      ],
+      "awardType": "in-kind",
+      "focus": [
+        "patient-support"
+      ],
+      "bths": "COTA is for Barth patients listed for, or living with, a heart transplant; Barth is a single-gene disorder, so adults should ask COTA whether its any-age rule covers them. Help Hope Live takes rare disease campaigns with or without a transplant."
+    },
+    {
+      "name": "Heart Failure Copay Funds (Accessia Health, The Assistance Fund) — waitlist only",
+      "sponsor": "Accessia Health / The Assistance Fund",
+      "cat": "nonprofit",
+      "amount": "Accessia: up to $6,500 (private or uninsured) or $4,500 (public insurance); The Assistance Fund: not published",
+      "deadline": "Both at capacity — waitlists open; The Assistance Fund's waitlist resets each calendar year",
+      "desc": "Two charitable funds that help with the cost of heart failure treatment: copays, premiums, and some medical and travel expenses. Both are at capacity and taking waitlist requests only. The Assistance Fund's waitlist applications expire at the end of each calendar year, so patients must rejoin in January.",
+      "eligibility": "Accessia: US residents treated in the US with a heart failure diagnosis and household income at or below 500% of the federal poverty level. The Assistance Fund: US residents with health insurance who meet its income requirements and have a prescription for an FDA-approved heart failure treatment.",
+      "apply": "Accessia: join the waitlist from its Heart Failure program page or call 1-800-366-7741. The Assistance Fund: call its Heart Failure line at (855) 791-2497.",
+      "tags": [
+        "for patients",
+        "cardiomyopathy",
+        "rolling"
+      ],
+      "links": [
+        {
+          "label": "Accessia Health — Heart Failure program",
+          "url": "https://accessiahealth.org/programs/heart-failure/"
+        },
+        {
+          "label": "The Assistance Fund — covered diseases",
+          "url": "https://tafcares.org/patients/covered-diseases/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "patient-support"
+      ],
+      "dates": [
+        {
+          "on": "2027-01-01",
+          "label": "The Assistance Fund waitlist resets — rejoin for 2027",
+          "kind": "window",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "precision": "month",
+          "note": "Waitlist applications expire at the end of each calendar year.",
+          "source": "https://tafcares.org/patients/covered-diseases/"
+        }
+      ],
+      "bths": "These help only Barth patients who carry a heart failure diagnosis; cardiomyopathy alone is not enough, and neither charity has a Barth, mitochondrial, or neutropenia fund. With HealthWell's cardiomyopathy fund closed, they are the nearest alternatives."
+    },
+    {
+      "name": "A Kid Again",
+      "sponsor": "A Kid Again",
+      "cat": "nonprofit",
+      "amount": "Free year-round family outings and events",
+      "deadline": "Rolling enrollment",
+      "desc": "Enrolls children with life-threatening conditions and gives the whole family — child, siblings, and parents — cost-free events throughout the year. It is not a one-time wish. The charity works through state chapters, so it is available only where a chapter operates.",
+      "eligibility": "Children with a life-threatening condition who live in a chapter area. The charity encourages families who are unsure whether a diagnosis qualifies to apply.",
+      "apply": "Enroll online at akidagain.org/enroll.",
+      "tags": [
+        "for patients",
+        "pediatric",
+        "children",
+        "in-kind",
+        "rolling"
+      ],
+      "links": [
+        {
+          "label": "A Kid Again — enroll",
+          "url": "https://akidagain.org/enroll/"
+        },
+        {
+          "label": "Chapters",
+          "url": "https://akidagain.org/chapters/"
+        }
+      ],
+      "awardType": "in-kind",
+      "focus": [
+        "patient-support"
+      ],
+      "bths": "Barth syndrome is not named, but a boy with Barth cardiomyopathy plausibly meets the life-threatening-condition test. Unlike a wish charity it includes siblings and continues year after year."
+    },
+    {
+      "name": "Patient Advocate Foundation — Scholarship for Survivors",
+      "sponsor": "Patient Advocate Foundation",
+      "cat": "nonprofit",
+      "amount": "$3,000 per school year for four years (up to $12,000)",
+      "deadline": "2027–28 applications open Feb 15, 2027; closing date not yet published",
+      "desc": "A college scholarship for students diagnosed with, or treated for, cancer or a chronic illness. The award is $1,500 per semester, paid to the college, and continues for four years or until graduation. Applications for 2026–27 have ended.",
+      "eligibility": "US citizens under 25 who have been diagnosed with or actively treated for cancer or a chronic illness within the past five years.",
+      "apply": "Apply online through the Patient Advocate Foundation scholarship page once applications open. Questions: scholarship@patientadvocate.org.",
+      "tags": [
+        "for patients",
+        "scholarship",
+        "education"
+      ],
+      "links": [
+        {
+          "label": "PAF Scholarship for Survivors",
+          "url": "https://www.patientadvocate.org/connect-with-services/apply-for-a-scholarship/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "patient-support"
+      ],
+      "dates": [
+        {
+          "on": "2027-02-15",
+          "label": "2027–28 scholarship applications open",
+          "kind": "opens",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.patientadvocate.org/connect-with-services/apply-for-a-scholarship/"
+        }
+      ],
+      "bths": "Barth syndrome is a chronic illness under continuous treatment, so students under 25 meet the stated terms. It is separate from the foundation's case-management services listed here."
+    },
+    {
+      "name": "Lily Wish Fund & Crisis Fund (UK)",
+      "sponsor": "The Lily Foundation (UK)",
+      "cat": "nonprofit",
+      "amount": "Up to £750 toward equipment or an item, or a short family break; crisis grant amount not published",
+      "deadline": "Rolling — committee meets quarterly",
+      "desc": "The Lily Foundation's Wish Fund gives people affected by mitochondrial disease a grant of up to £750 toward equipment or an item that improves quality of life, or a short break at Center Parcs outside school holidays. A separate crisis fund helps individuals and families who need emergency money.",
+      "eligibility": "People with a formal diagnosis of mitochondrial disease, and their parents or carers.",
+      "apply": "Email The Lily Foundation for a Wish Fund application form, or to ask about the crisis fund; the contacts are on the Wish Fund page.",
+      "tags": [
+        "for patients",
+        "UK",
+        "mitochondrial",
+        "rolling"
+      ],
+      "links": [
+        {
+          "label": "Lily Wish Fund",
+          "url": "https://www.thelilyfoundation.org.uk/affected-by-mito/here-to-help/lily-wish-fund/"
+        }
+      ],
+      "awardType": "cash",
+      "focus": [
+        "patient-support"
+      ],
+      "bths": "Barth syndrome is a mitochondrial disease, so UK families plausibly qualify. Confirm with the charity, since its materials do not name Barth."
+    },
+    {
+      "name": "Family Fund (UK)",
+      "sponsor": "Family Fund (UK)",
+      "cat": "nonprofit",
+      "amount": "Grants for specific items — family breaks, clothing, computers and tablets, furniture; no cash amount published",
+      "deadline": "Rolling by nation — England limited to first-time applicants until the end of March 2027; Wales closed",
+      "desc": "The UK's largest grant-maker for families on a low income raising a disabled or seriously ill child. Grants come as items or services, not cash. Each UK nation has its own programme with its own status: England is open to first-time applicants only until the end of March 2027, and the Wales programme is closed.",
+      "eligibility": "Parents or carers who have lived in the UK for the past six months, are on a low income or receiving benefits, and whose child needs a high level of support in at least three of the fund's seven areas. Age limits vary by programme, up to 17 in England and Scotland.",
+      "apply": "Apply online at familyfund.org.uk, or request a postal application pack.",
+      "tags": [
+        "for patients",
+        "UK",
+        "pediatric",
+        "children",
+        "rolling"
+      ],
+      "links": [
+        {
+          "label": "Family Fund — are we eligible?",
+          "url": "https://www.familyfund.org.uk/grants/are-we-eligible/"
+        },
+        {
+          "label": "Grant programmes by nation",
+          "url": "https://www.familyfund.org.uk/grants/schemes/"
+        }
+      ],
+      "awardType": "in-kind",
+      "focus": [
+        "patient-support"
+      ],
+      "bths": "A seriously ill child covers Barth syndrome, but the income test and the three-areas support test will exclude some families."
     }
   ]
 }
