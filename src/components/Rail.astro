@@ -5,16 +5,31 @@ import { LAST_UPDATED } from "../data/programs.mjs";
 
 // headlineNote defaults to the index's award-total explainer; other pages that
 // set a headline should pass their own.
+// A page may supply its own facet groups through the `filters` slot; without it
+// the funding index's five groups render and its own script fills them.
 // `view` is "index" | "calendar" | undefined — undefined on pages that are
 // neither, where the toggle renders as two plain links.
+// `lastUpdated` / `footNote` default to the funding index's own stamp; pages
+// whose content is maintained on a different cycle (the research index) pass
+// their own so the rail doesn't contradict the page.
 const {
   headline,
   headlineNote = "Max single-award total across capped programs still open. Uncapped and in-kind mechanisms add more.",
   showFilters = false,
-  view
+  view,
+  lastUpdated = LAST_UPDATED,
+  footNote = "Confirm details on the funder's site before applying.",
+  searchPlaceholder = "Search the index…",
+  searchLabel = "Search funding programs",
+  // A page whose rail carries its title rather than a figure passes
+  // headlineTag="h1" (so the document still has one) and a class to size it.
+  headlineTag = "div",
+  headlineClass = ""
 } = Astro.props;
+const Headline = headlineTag;
 // On the calendar the on-page subscribe row already reflects the filter.
-const showSubscribe = showFilters && view !== "calendar";
+// Only the funding index offers a calendar feed of what it is showing.
+const showSubscribe = showFilters && view === "index";
 ---
 <aside class={s.rail}>
   <div>
@@ -27,7 +42,7 @@ const showSubscribe = showFilters && view !== "calendar";
     <ViewToggle view={view} />
     {headline && (
       <>
-        <div class={s.headline}>{headline}</div>
+        <Headline class={`${s.headline} ${headlineClass}`.trim()}>{headline}</Headline>
         {headlineNote && <p class={s.headlineNote}>{headlineNote}</p>}
       </>
     )}
@@ -36,7 +51,7 @@ const showSubscribe = showFilters && view !== "calendar";
   {showFilters && (
     <>
       <div>
-        <input type="search" id="q" class={s.search} placeholder="Search the index…" aria-label="Search funding programs" />
+        <input type="search" id="q" class={s.search} placeholder={searchPlaceholder} aria-label={searchLabel} />
         <p class={s.count} id="count"></p>
         <button class={s.filtersToggle} id="filters-toggle" type="button" aria-controls="filter-groups" aria-expanded="false">Filters</button>
       </div>
@@ -49,32 +64,38 @@ const showSubscribe = showFilters && view !== "calendar";
       )}
       <div class={s.filterGroups} id="filter-groups">
         <button class={s.filtersClose} id="filters-close" type="button">Done ✕</button>
-        <div>
-          <div class={s.railHead}>Funder</div>
-          <div class={s.railList} id="cat-filters"></div>
-        </div>
-        <div>
-          <div class={s.railHead}>Audience</div>
-          <div class={s.railList} id="aud-filters"></div>
-        </div>
-        <div>
-          <div class={s.railHead}>Award</div>
-          <div class={s.railList} id="type-filters"></div>
-        </div>
-        <div>
-          <div class={s.railHead}>Focus</div>
-          <div class={s.railList} id="focus-filters"></div>
-        </div>
-        <div>
-          <div class={s.railHead}>Status</div>
-          <div class={s.railList} id="status-filters"></div>
-        </div>
+        {Astro.slots.has("filters") ? (
+          <slot name="filters" />
+        ) : (
+          <>
+            <div>
+              <div class={s.railHead}>Funder</div>
+              <div class={s.railList} id="cat-filters"></div>
+            </div>
+            <div>
+              <div class={s.railHead}>Audience</div>
+              <div class={s.railList} id="aud-filters"></div>
+            </div>
+            <div>
+              <div class={s.railHead}>Award</div>
+              <div class={s.railList} id="type-filters"></div>
+            </div>
+            <div>
+              <div class={s.railHead}>Focus</div>
+              <div class={s.railList} id="focus-filters"></div>
+            </div>
+            <div>
+              <div class={s.railHead}>Status</div>
+              <div class={s.railList} id="status-filters"></div>
+            </div>
+          </>
+        )}
       </div>
     </>
   )}
 
   <div class={s.railFoot}>
-    Last updated {LAST_UPDATED}.<br />Confirm details on the funder's site before applying.
+    Last updated {lastUpdated}.<br />{footNote}
     <a class={s.railFootLink} href="/suggest-update/">Suggest an edit</a>
   </div>
 </aside>

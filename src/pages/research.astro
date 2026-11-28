@@ -1,0 +1,218 @@
+---
+import Base from "../layouts/Base.astro";
+import Rail from "../components/Rail.astro";
+import { PAPERS, LANES, TIERS, LAST_REVIEWED, LAST_REVIEWED_LABEL } from "../data/research.mjs";
+import { SITE_URL } from "../data/site.mjs";
+import a from "../styles/app.module.scss";
+import rs from "../styles/research.module.scss";
+
+// tier -> module class (dynamic class names can't be looked up by string)
+const TIER_CLS = { 0: rs.tier0, 1: rs.tier1, 2: rs.tier2, 3: rs.tier3, 4: rs.tier4 };
+const TIER_LABEL = Object.fromEntries(TIERS.map(t => [t.tier, t.label]));
+
+// Highest rung first: approved, then people, then animals, then cells, then reviews.
+const tierFacets = [...TIERS].reverse()
+  .map(t => ({ ...t, n: PAPERS.filter(p => p.tier === t.tier).length }))
+  .filter(t => t.n > 0);
+
+const laneFacets = LANES
+  .map(l => ({ lane: l, n: PAPERS.filter(p => p.lane === l).length }))
+  .filter(l => l.n > 0);
+
+// Years descending (PAPERS is already sorted newest first).
+const years = [...new Set(PAPERS.map(p => p.year))].sort((x, y) => y - x);
+const yearFacets = years.map(y => ({ year: y, n: PAPERS.filter(p => p.year === y).length }));
+const byYear = years.map(y => ({ year: y, papers: PAPERS.filter(p => p.year === y) }));
+
+const span = `${Math.min(...years)}-${Math.max(...years)}`;
+const SUBTITLE = "Every peer-reviewed paper and preprint on Barth syndrome and tafazzin since 2022, in plain English, with the stage of evidence stated plainly.";
+
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    name: "Barth syndrome research index",
+    url: `${SITE_URL}/research/`,
+    about: {
+      "@type": "MedicalCondition",
+      name: "Barth syndrome",
+      alternateName: ["BTHS", "3-methylglutaconic aciduria type II"]
+    },
+    lastReviewed: LAST_REVIEWED
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    name: "Barth syndrome and tafazzin literature, 2022 onward",
+    description:
+      "Plain-English summaries of peer-reviewed papers and preprints on Barth syndrome and tafazzin, each labeled with the stage of evidence it rests on.",
+    url: `${SITE_URL}/research/`,
+    temporalCoverage: span.replace("-", "/"),
+    variableMeasured: ["stage of evidence", "topic", "year of publication"],
+    isBasedOn: "https://pubmed.ncbi.nlm.nih.gov/"
+  }
+];
+---
+<Base
+  title="Barth syndrome research index"
+  description="Every paper on Barth syndrome and tafazzin since 2022, summarized in plain English, with the stage of evidence stated plainly: cells, animals, people, or approved."
+  jsonLd={jsonLd}
+>
+  <div class={a.shell}>
+    <Rail
+      headline="Research index"
+      headlineNote={SUBTITLE}
+      headlineTag="h1"
+      headlineClass={rs.railTitle}
+      lastUpdated={LAST_REVIEWED_LABEL}
+      footNote="Summaries are reading aids, not medical advice."
+      searchPlaceholder="Search titles and summaries…"
+      searchLabel="Search papers"
+      showFilters
+    >
+      <Fragment slot="filters">
+        <div>
+          <div class={a.railHead}>Stage</div>
+          <div class={a.railList} id="tier-filters">
+            <button class={a.railBtn} type="button" data-tier="" aria-pressed="true">All stages <span class={a.n}>{PAPERS.length}</span></button>
+            {tierFacets.map(t => (
+              <button class={a.railBtn} type="button" data-tier={String(t.tier)} aria-pressed="false">{t.label} <span class={a.n}>{t.n}</span></button>
+            ))}
+          </div>
+        </div>
+        <div>
+          <div class={a.railHead}>Year</div>
+          <div class={a.railList} id="year-filters">
+            <button class={a.railBtn} type="button" data-year="" aria-pressed="true">All years <span class={a.n}>{PAPERS.length}</span></button>
+            {yearFacets.map(y => (
+              <button class={a.railBtn} type="button" data-year={String(y.year)} aria-pressed="false">{y.year} <span class={a.n}>{y.n}</span></button>
+            ))}
+          </div>
+        </div>
+        <div>
+          <div class={a.railHead}>Topic</div>
+          <div class={a.railList} id="lane-filters">
+            <button class={a.railBtn} type="button" data-lane="" aria-pressed="true">All topics <span class={a.n}>{PAPERS.length}</span></button>
+            {laneFacets.map(l => (
+              <button class={a.railBtn} type="button" data-lane={l.lane} aria-pressed="false">{l.lane} <span class={a.n}>{l.n}</span></button>
+            ))}
+          </div>
+        </div>
+      </Fragment>
+    </Rail>
+
+    <main class={`${a.doc} ${rs.page}`}>
+    <p class={a.crumb}><a href="/">&#8592; Funding index</a> &middot; <a href="/therapies/">Therapy progress</a> &middot; <a href="/research/authors/">Author index</a></p>
+
+
+    <div id="rlist">
+      {byYear.map(g => (
+        <section class={rs.yearGroup} data-year-group={String(g.year)}>
+          <h2 class={rs.yearHead}>{g.year} <span class={rs.yearCount}>{g.papers.length} {g.papers.length === 1 ? "paper" : "papers"}</span></h2>
+          {g.papers.map(p => (
+            <article class={rs.entry} data-lane={p.lane} data-tier={String(p.tier)} data-year={String(p.year)} id={`p${p.pmid}`}>
+              <p class={rs.published}>
+                {p.published}
+                {p.dateNote && <span class={rs.dateNote}>{p.dateNote}</span>}
+              </p>
+              <h3 class={rs.entryTitle}>{p.title}</h3>
+              <p class={rs.meta}>
+                <span class={`${rs.tagStage} ${TIER_CLS[p.tier]}`} title={`Evidence rung: ${TIER_LABEL[p.tier]}`}>{p.stage}</span>
+                <span class={rs.tagLane}>{p.lane}</span>
+              </p>
+              <p class={rs.cite}>
+                <span class={rs.authors}>{p.authors}</span> &middot; {p.journal} &middot;{" "}
+                <a href={`https://pubmed.ncbi.nlm.nih.gov/${p.pmid}/`} target="_blank" rel="noopener">PMID {p.pmid}</a>
+                {p.doi && <Fragment> &middot; <a href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener">doi</a></Fragment>}
+                {p.pmc && <Fragment> &middot; <a class={rs.ft} href={`https://pmc.ncbi.nlm.nih.gov/articles/${p.pmc}/`} target="_blank" rel="noopener">free full text</a></Fragment>}
+              </p>
+              <p class={rs.summary}>
+                {p.xref && p.summary.includes(p.xref.phrase)
+                  ? (() => {
+                      const [before, ...rest] = p.summary.split(p.xref.phrase);
+                      return (
+                        <Fragment>
+                          {before}
+                          <a class={rs.xref} href={`#p${p.xref.pmid}`}>{p.xref.phrase}</a>
+                          {rest.join(p.xref.phrase)}
+                        </Fragment>
+                      );
+                    })()
+                  : p.summary}
+              </p>
+              <aside class={rs.notes}><span class={rs.notesLabel}>Notes</span>{p.notes}</aside>
+            </article>
+          ))}
+        </section>
+      ))}
+    </div>
+
+    <p class={rs.empty} id="rempty" hidden>No papers match those filters.</p>
+
+    <div class={`${a.note} ${a.noteWarn} ${rs.note}`}>
+      This is an educational reading aid, <strong>not medical advice</strong>. Summaries are written from each paper's published abstract and state only what that abstract claims; where a study found that something <em>did not</em> work, that is recorded too, because null results shape the field as much as positive ones. Preclinical results in cells, flies, and mice do not reliably predict what helps a patient. Any decision about care belongs with a metabolic specialist and cardiologist who know the specific mutation, weight, and clinical picture.
+    </div>
+
+    <p class={rs.srcNote}>Compiled {LAST_REVIEWED_LABEL} from a PubMed sweep for &ldquo;Barth syndrome&rdquo; and &ldquo;tafazzin&rdquo;, publication dates 2022 onward. Studies of the unrelated gene also abbreviated <em>TAZ</em> (<em>WWTR1</em>, a cancer-pathway gene) are excluded. Spot something missing or out of date? <a href="/suggest-update/">Suggest an update</a>.</p>
+    </main>
+  </div>
+</Base>
+
+<script>
+  // Filtering runs over the server-rendered entries rather than a second copy of
+  // the data: every paper is in the HTML, so the page is complete without JS and
+  // the list only ever gets narrowed. The facets live in the rail, which also
+  // owns the search box (#q) and the count (#count).
+  const entries = Array.from(document.querySelectorAll<HTMLElement>("#rlist [data-tier]"));
+  const groups = Array.from(document.querySelectorAll<HTMLElement>("[data-year-group]"));
+  const q = document.getElementById("q") as HTMLInputElement | null;
+  const count = document.getElementById("count");
+  const empty = document.getElementById("rempty");
+
+  // Searchable text, built once. Entry text is static, so this never goes stale.
+  const haystack = new Map(entries.map(el => [el, (el.textContent || "").toLowerCase()]));
+  const state: Record<string, string> = { tier: "", lane: "", year: "" };
+
+  function apply() {
+    const term = (q?.value || "").trim().toLowerCase();
+    let shown = 0;
+    for (const el of entries) {
+      const ok =
+        (!state.tier || el.dataset.tier === state.tier) &&
+        (!state.lane || el.dataset.lane === state.lane) &&
+        (!state.year || el.dataset.year === state.year) &&
+        (!term || (haystack.get(el) || "").includes(term));
+      el.hidden = !ok;
+      if (ok) shown++;
+    }
+    // A year heading with nothing under it is noise, so hide the whole group.
+    for (const g of groups) {
+      g.hidden = !Array.from(g.querySelectorAll<HTMLElement>("[data-tier]")).some(el => !el.hidden);
+    }
+    if (count) {
+      count.textContent =
+        shown === entries.length ? `${entries.length} papers` : `${shown} of ${entries.length} papers`;
+    }
+    if (empty) empty.hidden = shown !== 0;
+  }
+
+  function bind(id: string, key: string) {
+    const box = document.getElementById(id);
+    if (!box) return;
+    box.addEventListener("click", e => {
+      const b = (e.target as HTMLElement).closest("button") as HTMLElement | null;
+      if (!b) return;
+      state[key] = b.dataset[key] || "";
+      box.querySelectorAll<HTMLElement>("button").forEach(other => {
+        other.setAttribute("aria-pressed", (other.dataset[key] || "") === state[key] ? "true" : "false");
+      });
+      apply();
+    });
+  }
+
+  bind("tier-filters", "tier");
+  bind("lane-filters", "lane");
+  bind("year-filters", "year");
+  q?.addEventListener("input", apply);
+  apply();
+</script>
