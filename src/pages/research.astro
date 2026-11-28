@@ -75,6 +75,29 @@ const jsonLd = [
     isBasedOn: "https://pubmed.ncbi.nlm.nih.gov/"
   }
 ];
+
+// A summary that names an earlier study links to it: to that paper's brief when
+// it is in this index, otherwise to its PubMed record. `xref` holds one or more
+// { pmid, phrase } pairs; each phrase occurs once in the summary.
+const BY_PMID = new Map(PAPERS.map(p => [p.pmid, p]));
+function linked(p) {
+  let parts = [p.summary];
+  for (const x of [p.xref].flat().filter(Boolean)) {
+    const target = BY_PMID.get(x.pmid);
+    const link = {
+      text: x.phrase,
+      href: target ? `#p${x.pmid}` : `https://pubmed.ncbi.nlm.nih.gov/${x.pmid}/`,
+      external: !target,
+      title: target ? `${target.authors} (${target.year}): ${target.headline || target.title}` : `PubMed record ${x.pmid} (not in this index)`
+    };
+    parts = parts.flatMap(part => {
+      if (typeof part !== "string" || !part.includes(x.phrase)) return [part];
+      const at = part.indexOf(x.phrase);
+      return [part.slice(0, at), link, part.slice(at + x.phrase.length)];
+    });
+  }
+  return parts;
+}
 ---
 <Base
   title="Barth syndrome research index"
@@ -158,7 +181,7 @@ const jsonLd = [
                 {p.published}
                 {p.dateNote && <span class={rs.dateNote}>{p.dateNote}</span>}
               </p>
-              <h3 class={rs.entryTitle}>{p.headline || p.title}</h3>
+              <h3 class={rs.entryTitle}><a class={rs.permalink} href={`#p${p.pmid}`} title="Link to this brief">{p.headline || p.title}</a></h3>
               {p.headline && <p class={rs.origTitle}><span class={rs.origLabel}>Published as</span> {p.title}</p>}
               <p class={rs.meta}>
                 <span class={`${rs.tagStage} ${TIER_CLS[p.tier]}`} title={`Evidence rung: ${TIER_LABEL[p.tier]}`}>{p.stage}</span>
@@ -175,18 +198,9 @@ const jsonLd = [
                 {p.pmc && <Fragment> &middot; <a class={rs.ft} href={`https://pmc.ncbi.nlm.nih.gov/articles/${p.pmc}/`} target="_blank" rel="noopener">free full text</a></Fragment>}
               </p>
               <p class={rs.summary}>
-                {p.xref && p.summary.includes(p.xref.phrase)
-                  ? (() => {
-                      const [before, ...rest] = p.summary.split(p.xref.phrase);
-                      return (
-                        <Fragment>
-                          {before}
-                          <a class={rs.xref} href={`#p${p.xref.pmid}`}>{p.xref.phrase}</a>
-                          {rest.join(p.xref.phrase)}
-                        </Fragment>
-                      );
-                    })()
-                  : p.summary}
+                {linked(p).map(part => typeof part === "string"
+                  ? part
+                  : <a class={rs.xref} href={part.href} target={part.external ? "_blank" : undefined} rel={part.external ? "noopener" : undefined} title={part.title}>{part.text}</a>)}
               </p>
               <aside class={rs.notes}><span class={rs.notesLabel}>Notes</span>{p.notes}</aside>
             </article>
@@ -330,4 +344,25 @@ const jsonLd = [
   if (params.get("author") && authorQ) authorQ.value = params.get("author")!;
   state.lab = params.get("lab") || "";
   apply();
+
+  // Every brief has its own address (#p + PMID). If the one being linked to is
+  // filtered out, drop the filters rather than land on nothing.
+  function reveal() {
+    const el = /^#p\d+$/.test(location.hash) ? document.getElementById(location.hash.slice(1)) : null;
+    if (!el) return;
+    if (el.hidden) {
+      for (const key of Object.keys(state)) state[key] = "";
+      if (q) q.value = "";
+      if (authorQ) authorQ.value = "";
+      for (const [id, key] of [["tier-filters", "tier"], ["lane-filters", "lane"], ["year-filters", "year"]]) {
+        document.querySelectorAll<HTMLElement>(`#${id} button`).forEach(b => {
+          b.setAttribute("aria-pressed", (b.dataset[key] || "") === "" ? "true" : "false");
+        });
+      }
+      apply();
+    }
+    el.scrollIntoView();
+  }
+  window.addEventListener("hashchange", reveal);
+  reveal();
 </script>

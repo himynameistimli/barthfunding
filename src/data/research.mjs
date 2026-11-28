@@ -26,9 +26,9 @@
 //   pmc        PMC id when the full text is free; the page links it as "free full text".
 //   authors    display byline: "Vernon", "Chan & Duncan", or "Russo et al."
 //   authorList full author list as PubMed gives it, which /research/authors/ indexes.
-//   xref       optional { pmid, phrase }. The summary refers back to another paper in
-//              this index; the page turns `phrase` into a link to that entry. Only set
-//              it where the link is confirmed, normally by author overlap.
+//   xref       optional list of { pmid, phrase }. The summary refers back to an earlier paper;
+//              the page links `phrase` to its brief here, or to PubMed if it is not indexed. Only set
+//              it where the paper is confirmed (PubMed reference list or correction record).
 //   notes      the caveat or context worth knowing. Usually a limitation, but it may
 //              be positive - it is whatever a reader should carry away besides the
 //              finding itself.
@@ -99,7 +99,7 @@ export const PAPERS = [
     stage: "Patient cells",
     tier: 1,
     lane: "Compensatory agent",
-    xref: {"pmid": "41823370", "phrase": "their earlier work"},
+    xref: [{"pmid": "41823370", "phrase": "their earlier work"}],
     summary: "Following their earlier work, the same group used electron microscopy to look at the shape of mitochondria in immune cells derived from Barth syndrome patients. Cannabidiol (CBD) reversed the abnormal enlargement of those mitochondria and normalized phosphorylation of Drp1, a switch controlling mitochondrial division, but had no significant effect on cristae, the internal folds of the mitochondrial membrane. Since their previous work showed CBD restores cardiolipin amount but not its fatty acid make-up, the authors conclude that composition, not just quantity, governs mitochondrial fine structure.",
     notes: "Patient-derived cells in a dish only, with changes in cell appearance as the measure; it does not show any effect on a person's health."
   },
@@ -154,6 +154,7 @@ export const PAPERS = [
     stage: "Mouse",
     tier: 2,
     lane: "Disease mechanism",
+    xref: [{"pmid": "34648376", "phrase": "had previously been puzzled"}],
     summary: "The team had previously been puzzled that mice with reduced Taz develop heart muscle disease without the oxidative damage you would expect. Here they show that peroxisomes, small cell compartments that sit alongside mitochondria and carry protective enzymes, step in: catalase (an enzyme that neutralizes hydrogen peroxide) and the protein LONP2 were raised in Taz-knockdown mouse hearts, and blocking catalase or the plasmalogen-making enzyme GNPAT increased damaging reactive oxygen species specifically in Taz-deficient cells, not healthy ones. In mice and mouse cells, this identifies a built-in protective system that compensates for failing mitochondria and that the authors propose as a possible future drug target.",
     notes: "Mouse hearts and mouse fibroblasts only; no human data and no treatment was tested."
   },
@@ -401,6 +402,7 @@ export const PAPERS = [
     stage: "Review/commentary",
     tier: 0,
     lane: "Elamipretide",
+    xref: [{"pmid": "33077895", "phrase": "the randomized, double-blind, placebo-controlled crossover trial"}, {"pmid": "38602181", "phrase": "a 168-week open-label extension"}],
     summary: "This review covers the September 19, 2025 FDA accelerated approval of elamipretide and how the drug is thought to work: it binds cardiolipin, the fat that gives mitochondrial membranes their shape, on the inner mitochondrial membrane, stabilizing the respiratory chain assemblies that generate energy and reducing reactive oxygen species. Importantly, the review states plainly that in the randomized, double-blind, placebo-controlled crossover trial elamipretide produced no significant improvement in the six-minute walk test or in fatigue scores — a negative result on those measures — while sustained benefits were seen in a 168-week open-label extension, in which everyone knew they were taking the drug. The most common side effects were mild injection-site reactions, and a confirmatory trial is required as a condition of the accelerated approval.",
     notes: "A review rather than new data; the open-label extension had no placebo group and no blinding, so its apparent benefits are much weaker evidence than the trial that showed no effect."
   },
@@ -419,7 +421,7 @@ export const PAPERS = [
     stage: "Review/commentary",
     tier: 2,
     lane: "Disease mechanism",
-    xref: {"pmid": "40762880", "phrase": "an earlier paper"},
+    xref: [{"pmid": "40762880", "phrase": "an earlier paper"}],
     summary: "Abstract not available; summary based on title only. This is a published correction to an earlier paper on granulopoietic dysregulation — disrupted production of neutrophils, the white blood cells that are low in Barth syndrome — in a mouse model tailored to a patient mutation.",
     notes: "A correction notice carries no new findings, and no abstract was supplied, so what was corrected is not stated here."
   },
@@ -757,6 +759,7 @@ export const PAPERS = [
     stage: "Human — clinical trial (phase 2)",
     tier: 3,
     lane: "Quality of life",
+    xref: [{"pmid": "34108006", "phrase": "The Barth Syndrome Symptom Assessment (BTHS-SA)"}, {"pmid": "33077895", "phrase": "TAZPOWER"}],
     summary: "The Barth Syndrome Symptom Assessment (BTHS-SA) is a questionnaire on which patients rate their own symptoms. This analysis is the first test of how well it actually performs, using answers from the 12 adolescent and adult men in TAZPOWER, the phase 2 randomized, placebo-controlled crossover trial of daily elamipretide injections. The fatigue scores and the five-item myopathy (muscle weakness) score held together reasonably well internally, were stable when repeated, and tracked other fatigue and symptom measures as well as patients' own sense of whether they had changed. The authors conclude it may be a useful tool for judging whether a treatment produces benefit that patients can feel.",
     notes: "12 participants, all white males, which the authors say limits firm conclusions; this paper evaluates the questionnaire, not whether elamipretide works."
   },
@@ -1078,7 +1081,7 @@ export const PAPERS = [
     stage: "Fly",
     tier: 2,
     lane: "Compensatory agent",
-    xref: {"pmid": "36107830", "phrase": "an earlier paper"},
+    xref: [{"pmid": "36107830", "phrase": "an earlier paper"}],
     summary: "Abstract not available; summary based on title only. This is a published correction notice attached to an earlier paper which reported that stimulating the sir2-spargel pathway improved exercise capacity and mitochondrial respiration in a fruit fly model of Barth syndrome. A correction fixes an error in an already-published article; it is not new research.",
     notes: "No abstract was supplied, so what was corrected cannot be determined from this record; the underlying work was done in fruit flies."
   },
@@ -1114,6 +1117,7 @@ export const PAPERS = [
     stage: "Human — clinical trial",
     tier: 3,
     lane: "Elamipretide",
+    xref: [{"pmid": "33077895", "phrase": "the original 28-week placebo-controlled TAZPOWER trial"}],
     summary: "After the original 28-week placebo-controlled TAZPOWER trial, ten people with Barth syndrome continued on daily elamipretide injections (the drug now marketed as Forzinity, FDA-approved under accelerated approval for Barth patients weighing at least 30 kg) for a further 168 weeks, and eight reached the final visit. Walking distance on the 6-minute walk test improved steadily, totaling 96.1 meters of gain by week 168, fatigue scores stayed below (better than) the starting point throughout, and measures of how much blood the heart's main pumping chamber moves showed trends toward improvement. Blood levels of the ratio between monolysocardiolipin and cardiolipin — cardiolipin being the fat that gives mitochondrial membranes their shape, and monolysocardiolipin the unfinished version that builds up in Barth syndrome — also moved in a favorable direction and tracked with the clinical measures. Injection-site reactions were the most common side effect.",
     notes: "With ten patients entering and no placebo group in the extension phase, improvements over time cannot be cleanly separated from the effects of ongoing care, learning the walking test, or who chose to stay in the study."
   },
@@ -1132,7 +1136,7 @@ export const PAPERS = [
     stage: "Mouse",
     tier: 2,
     lane: "Elamipretide",
-    xref: {"pmid": "36400945", "phrase": "the same group's earlier report"},
+    xref: [{"pmid": "36400945", "phrase": "the same group's earlier report"}],
     summary: "SS-31 is the small cardiolipin-targeting peptide also known as elamipretide. Heart mitochondria taken from mice with tafazzin knocked down had abnormal internal membrane structure, accumulated vacuoles, showed conditions favoring excessive mitochondrial fragmentation, and had faulty mitophagy — the cell's routine for clearing out damaged mitochondria. Treating these mice with SS-31 restored normal mitochondrial structure and shifted the levels of specific proteins controlling mitochondrial dynamics and clearance, consistent with the same group's earlier report of improved mitochondrial respiration in these mice. (Elamipretide has since been approved in the United States under accelerated approval for Barth syndrome patients weighing at least 30 kg; this paper is separate animal work.)",
     notes: "A mouse study whose readouts are mitochondrial structure and protein levels, not heart function, symptoms or any patient outcome."
   },
@@ -1151,6 +1155,7 @@ export const PAPERS = [
     stage: "Mouse",
     tier: 2,
     lane: "Compensatory agent",
+    xref: [{"pmid": "38437482", "phrase": "earlier work"}],
     summary: "Linoleic acid has been proposed as a supplement for Barth syndrome because it supplies the fatty acid building block that mature cardiolipin needs, and earlier work suggested it might delay the onset of cardiomyopathy. This study tested whether it could reverse heart disease that was already established in Barth model mice, and found that it could not. The authors read the negative result as showing that timing is what matters: any benefit would depend on starting early rather than after the heart is already affected.",
     notes: "A short report in mice with established disease; it is not a test of linoleic acid in people and says nothing about any individual's situation."
   },
@@ -1205,6 +1210,7 @@ export const PAPERS = [
     stage: "Cell/biochemical",
     tier: 1,
     lane: "Disease mechanism",
+    xref: [{"pmid": "31186346", "phrase": "the same laboratory"}],
     summary: "This study from the same laboratory offers a different route to the same problem — reduced pyruvate dehydrogenase (PDH) activity when tafazzin is missing. In test-tube and cultured-cell experiments, the mature form of cardiolipin (tetralinoleoyl-cardiolipin, the finished version of the fat that shapes mitochondrial membranes) bound directly to PDP1, the phosphatase that switches PDH back on, and boosted its activity, so losing mature cardiolipin leaves PDH stuck in the off state. Tafazzin-knockout mouse muscle cells also had low mitochondrial calcium, and adding calcium lactate to those cells raised mitochondrial calcium and restored both PDH activity and oxygen consumption.",
     notes: "Biochemistry and cultured mouse cells; an effect from adding a compound to cells in a dish is not evidence about what happens in a person."
   },
@@ -1559,6 +1565,7 @@ export const PAPERS = [
     stage: "Human — case report",
     tier: 3,
     lane: "Diagnosis & biomarkers",
+    xref: [{"pmid": "25776009", "phrase": "an earlier study"}],
     summary: "In an earlier study this group found a TAZ variant in two male relatives with congenital cardiomyopathy, while the women in the family carried it in cheek cells but not in blood cells — raising the question of mosaicism, where different tissues carry different genetic make-up. Here they sequenced the X chromosome and read the tafazzin and DNASE1L1 gene messages in four different tissues from family members. They found no tissue-to-tissue mosaicism for the point mutation in the female carriers, who were healthy with normal gene messages, could neither confirm nor rule out mosaicism in the non-coding stretches of these genes, and confirmed that the variant is the cause of disease in the family's males.",
     notes: "A single family, so the finding that carriers were healthy and non-mosaic cannot be generalized to other families or other TAZ variants."
   },
@@ -1702,6 +1709,7 @@ export const PAPERS = [
     stage: "Human — observational/registry",
     tier: 3,
     lane: "Elamipretide",
+    xref: [{"pmid": "33077895", "phrase": "the TAZPOWER trial"}],
     summary: "To judge whether elamipretide was helping, researchers assembled a comparison group of 19 untreated patients from medical records and statistically matched them against 8 patients continuing elamipretide in the open-label extension of the TAZPOWER trial. Treated patients walked an average of about 80 meters further at week 64 and 91 meters further at week 76 on the 6-minute walk test, with better muscle strength by handheld dynamometry and better sit-to-stand performance; left ventricular stroke volume (the blood the heart pushes out per beat) rose in treated patients and fell in the untreated group. Elamipretide has since received FDA accelerated approval for Barth syndrome patients weighing at least 30 kg, so these are results on a now-approved drug rather than an experimental one.",
     notes: "Eight treated patients compared with a retrospectively assembled untreated group rather than a randomized control, so differences between the groups, not the drug, could explain part of the gap."
   },
@@ -2336,6 +2344,7 @@ export const PAPERS = [
     stage: "Human — clinical trial",
     tier: 3,
     lane: "Compensatory agent",
+    xref: [{"pmid": "29654548", "phrase": "An earlier study by the same group"}],
     summary: "Five late adolescents and young adults with Barth syndrome (average age 27) did 12 weeks of supervised resistance exercise training, 60 minutes per session three times a week, and took 42 grams of whey protein daily. Muscle strength, muscle mass, exercise capacity, heart function and health-related quality of life were measured before and after. The program was safe, increased muscle strength and quality of life, and tended to increase lean mass; the abstract gives no figures. An earlier study by the same group in 3 young adults had found that training alone improved strength but not lean mass or quality of life. The authors say larger studies are needed to confirm these results.",
     notes: "Only five participants and no comparison group, so the improvements cannot be firmly attributed to the program; exercise decisions belong with a family's own clinicians."
   },
@@ -2406,6 +2415,7 @@ export const PAPERS = [
     stage: "Human — observational/registry",
     tier: 3,
     lane: "Quality of life",
+    xref: [{"pmid": "34057417", "phrase": "the CARDIOMAN drug trial"}],
     summary: "Researchers carried out in-depth, face-to-face interviews with 11 participants with Barth syndrome aged 9 to 27 (average 15) and/or their parents, all taking part in the CARDIOMAN drug trial in the UK. Four themes came out: diagnosis and treatment, social support, identity and social integration, and symptoms and self-regulation (how a person paces and manages their own energy). Coping in boys with Barth syndrome turned out to be a shared effort that depended on parents knowing their child had a limited energy reserve that needed managing because of how fatigue affects daily life. The authors say children and parents tend to share a consistent view of the condition, but that wider awareness is needed among others, in social circles and workplaces, to limit the effect on future life choices.",
     notes: "A small interview study of UK trial participants, so the themes may not reflect every family's experience; it describes views rather than measuring outcomes."
   },
@@ -2849,6 +2859,7 @@ export const PAPERS = [
     stage: "Mouse",
     tier: 2,
     lane: "Compensatory agent",
+    xref: [{"pmid": "12562862", "phrase": "Earlier cell culture work"}],
     summary: "Earlier cell culture work had suggested that adding linoleic acid, a fatty acid, might help tafazzin-deficient mitochondria, but this had not been tested in a living animal. Here the researchers fed supplemental linoleic acid to Taz knockdown mice, a rodent model of Barth syndrome. Tested outside the body, the soleus muscle from these mice developed force and relaxed more slowly than muscle from normal littermates, yet this did not show up as altered muscle function in the whole animal. Supplemental linoleic acid reduced the contraction defect to some degree, apparently in part through improved cardiolipin content and better formation of mitochondrial supercomplexes (clusters of the energy-producing machinery). The authors plan further work on other mechanisms.",
     notes: "Mice only and a partial effect on isolated muscle; it gives no basis for supplement decisions, which are a question for a family's own clinicians."
   },
@@ -3045,6 +3056,7 @@ export const PAPERS = [
     stage: "Cell/biochemical",
     tier: 1,
     lane: "Disease mechanism",
+    xref: [{"pmid": "23192348", "phrase": "Earlier yeast work"}],
     summary: "Earlier yeast work suggested cardiolipin, the signature fat of mitochondrial membranes, is needed for healthy iron handling. Here the team tested this in mouse myoblasts (muscle precursor cells grown in the lab) with the tafazzin gene knocked out, a cell model of Barth syndrome. Like cardiolipin-deficient yeast, these cells were unusually sensitive to iron and to hydrogen peroxide, and the iron-binding drug deferoxamine eased this. Changes in iron-transport proteins pointed to raised mitochondrial iron, and enzymes that depend on iron-sulfur clusters (small iron-containing units many enzymes need) were less active. Both the mouse cells and the yeast had reduced levels of frataxin, an essential part of the machinery that builds those clusters, suggesting cardiolipin's role in this process is conserved across species.",
     notes: "Shown in a mouse muscle cell line and in yeast, not in patients or animals; deferoxamine was used as a laboratory tool, not tested as a treatment."
   },
@@ -3325,6 +3337,7 @@ export const PAPERS = [
     stage: "Cell/biochemical",
     tier: 1,
     lane: "Disease mechanism",
+    xref: [{"pmid": "23192348", "phrase": "Earlier work"}],
     summary: "Earlier work showed that yeast unable to make cardiolipin (a mutant called crd1) have trouble building iron-sulfur clusters, small iron-containing units many enzymes need. This study shows the same yeast have low levels of the amino acids glutamate and cysteine and are deficient in glutathione, an essential antioxidant built from glutamate, cysteine and glycine. Supplying glutathione, or glutamate plus cysteine, rescued the mutant's poor growth at elevated temperature, and glutathione also relieved its sensitivity to iron and hydrogen peroxide. Glutamate and cysteine restored the cells' glutathione levels, whereas boosting an activator of glutathione-making enzymes did not. The authors say this is the first evidence that cardiolipin plays a critical role in regulating glutathione metabolism.",
     notes: "Yeast lacking cardiolipin entirely, not tafazzin-deficient cells; the abstract does not mention Barth syndrome, so any link to patients is not established here."
   },
@@ -3606,6 +3619,7 @@ export const PAPERS = [
     stage: "Mouse",
     tier: 2,
     lane: "Disease mechanism",
+    xref: [{"pmid": "29557170", "phrase": "had earlier found"}],
     summary: "Plasmalogens are a family of membrane fats distinct from cardiolipin, the fat that gives mitochondrial membranes their shape. Using a high-resolution chemical scanning method (31P NMR), this team had earlier found a dramatic loss of one type, choline plasmalogen, in the hearts of tafazzin knockdown mice, a model of Barth syndrome. Here they examined the brain, liver and kidney of those mice and lymphoblasts (white blood cell lines) from patients, compared with controls. They found losses of another type, ethanolamine plasmalogen, that were common to all but differed markedly from one cell type to another. The authors conclude that tafazzin function is closely tied to keeping plasmalogen levels in balance, and suggest the same reasoning may apply to other diseases with mitochondrial plasmalogen loss, including Alzheimer's disease.",
     notes: "Measured in mouse tissues and patient cell lines; the abstract gives no figures, and whether plasmalogen loss contributes to symptoms is the authors' reasoning, not a tested result."
   },
@@ -3748,6 +3762,7 @@ export const PAPERS = [
     stage: "Review/commentary",
     tier: 0,
     lane: "Other",
+    xref: [{"pmid": "30930145", "phrase": "an earlier paper"}],
     summary: "Abstract not available; summary based on title only. This is a published correction (erratum) to an earlier paper whose title says that tafazzin, a mitochondrial enzyme, regulates the stem-cell-like behavior of acute myeloid leukemia cells by changing the levels of phospholipids inside them. It concerns leukemia research, not Barth syndrome. A correction fixes an error in an already-published article; it is not new research.",
     notes: "No abstract was supplied, so what was corrected cannot be determined from this record; the underlying work is leukemia research."
   },
@@ -3838,6 +3853,7 @@ export const PAPERS = [
     stage: "Cell/biochemical",
     tier: 1,
     lane: "Disease mechanism",
+    xref: [{"pmid": "27941023", "phrase": "Earlier work"}],
     summary: "This study used a yeast strain, crd1Δ, that lacks cardiolipin, the fat that gives mitochondrial membranes their shape. Earlier work showed these cells have less acetyl-CoA and weaker enzymes in the TCA cycle, the cell's central energy pathway. Here the researchers found that back-up (anaplerotic) pathways that refill the cycle become essential: the mutant could not survive when combined with defects in the TCA cycle, the retrograde signaling pathway, the glyoxylate cycle or the enzyme pyruvate carboxylase 1. Levels of the amino acid glutamate were low and the cells needed it supplied. Importing acetyl-CoA into mitochondria was also essential. Fat burning still worked, and adding the fatty acid oleate rescued the growth defects. The authors discuss what this may mean for Barth syndrome.",
     notes: "Yeast with no cardiolipin, not human cells; the oleate rescue was of yeast growth and gives no basis for supplements in people."
   },
@@ -4506,6 +4522,7 @@ export const PAPERS = [
     stage: "Mouse",
     tier: 2,
     lane: "Compensatory agent",
+    xref: [{"pmid": "26164234", "phrase": "had earlier been shown"}],
     summary: "Because faulty tafazzin leaves cells with an abnormal cardiolipin profile, one idea is simply to supply cardiolipin (the fat that gives mitochondrial membranes their shape) from outside. Nanodisks are delivery particles that had earlier been shown to carry cardiolipin into cells grown in culture. Here the researchers gave tafazzin-knockdown mice, a model of Barth syndrome, 90 mg/kg of cardiolipin in nanodisks once a week for 10 weeks, then analyzed the lipids in their tissues by mass spectrometry. The result was negative: the treatment failed to change the cardiolipin profile in either the knockdown mice or normal mice. The authors conclude that what worked in cultured cells does not carry over to a living animal, and that cardiolipin nanodisks are not a suitable therapy option for Barth syndrome.",
     notes: "A negative result at one dose and schedule in mice; the abstract reports only lipid measurements, not heart or muscle function."
   },
@@ -4542,6 +4559,7 @@ export const PAPERS = [
     stage: "Fly",
     tier: 2,
     lane: "Disease mechanism",
+    xref: [{"pmid": "16855048", "phrase": "earlier work"}],
     summary: "Muscle weakness and exercise intolerance are common in Barth syndrome, and earlier work showed that fruit flies with tafazzin mutations fly and climb poorly. This study measured their baseline endurance and their response to endurance training, which had not been assessed before. The mutant flies had reduced endurance and did not improve after a standard exercise training routine, indicating that loss of tafazzin function causes exercise intolerance in flies too. Although heart problems are seen in people with Barth syndrome, the mutant flies showed normal resistance to cardiac pacing, a stress test of the fly heart. The authors suggest endurance could be used as a readout in future screens for other genes that modify the effects of tafazzin.",
     notes: "Fruit flies only, and the fly heart did not show the problems seen in patients; the lack of training response in flies cannot be assumed to apply to people."
   },
@@ -4771,6 +4789,7 @@ export const PAPERS = [
     stage: "Review/commentary",
     tier: 0,
     lane: "Other",
+    xref: [{"pmid": "28108107", "phrase": "an earlier article"}, {"pmid": "28318529", "phrase": "correspondence about it"}],
     summary: "Abstract not available; summary based on title only. The title is simply 'Reply', and the record is classed as a letter and comment indexed under Barth syndrome and mutation, which indicates authors of an earlier article responding to correspondence about it.",
     notes: "No abstract and an uninformative title, so neither the article being discussed nor the points made in the reply can be determined from this record."
   },
@@ -4788,6 +4807,7 @@ export const PAPERS = [
     stage: "Review/commentary",
     tier: 0,
     lane: "Clinical/natural history",
+    xref: [{"pmid": "28108107", "phrase": "a previously published article"}],
     summary: "Abstract not available; summary based on title only. This is a letter commenting on a previously published article; its title indicates it concerns noncompaction (a form of cardiomyopathy) that was acquired rather than present from the start, in Barth syndrome caused by the TAZ mutation c.481_482ins20, and the record is indexed with a family pedigree.",
     notes: "No abstract was supplied, so the patients, the evidence and the letter's argument cannot be determined; a letter is commentary, not a full study."
   },
@@ -5514,6 +5534,7 @@ export const PAPERS = [
     stage: "Review/commentary",
     tier: 0,
     lane: "Diagnosis & biomarkers",
+    xref: [{"pmid": "25112388", "phrase": "an earlier paper"}],
     summary: "Abstract not available; summary based on title only. This is a published erratum (a correction notice) attached to an earlier paper titled 'Barth syndrome without tetralinoleoyl cardiolipin deficiency: a possible ameliorated phenotype'. A correction fixes an error in an already-published article; it is not new research.",
     notes: "No abstract was supplied, so what was corrected in the original article cannot be determined from this record."
   },
@@ -6583,6 +6604,7 @@ export const PAPERS = [
     stage: "Cell/biochemical",
     tier: 1,
     lane: "Disease mechanism",
+    xref: [{"pmid": "20348225", "phrase": "Earlier work"}],
     summary: "Earlier work had shown that lowering tafazzin makes newborn heart muscle cells enlarge; this study asked what it does to cardiac fibroblasts, the connective-tissue cells whose multiplication and collagen output drive the scarring seen in dilated cardiomyopathy. In primary cultures of newborn rat heart fibroblasts treated with a virus carrying shRNA to silence tafazzin, the cells produced more reactive oxygen species, activated stress-signaling kinases, and made more protein and DNA through altered cell cycle controls. They also lost intracellular ATP, switched on the energy sensor AMPK, ended up with multiple nuclei, grew larger and secreted more collagen. The authors propose that this disturbed cell cycle contributes to fibrosis and dilated cardiomyopathy in Barth syndrome.",
     notes: "Cultured newborn rat heart fibroblasts with tafazzin knocked down, so the proposed link to scarring in patients' hearts remains an inference."
   },
@@ -6949,6 +6971,7 @@ export const PAPERS = [
     stage: "Cell/biochemical",
     tier: 1,
     lane: "Disease mechanism",
+    xref: [{"pmid": "16880272", "phrase": "had earlier built a yeast panel"}],
     summary: "Besides many other kinds of mutation, 36 missense mutations (single changes that swap one building block of the protein) have been linked to Barth syndrome. The researchers had earlier built a yeast panel that successfully models 18 of the 21 such mutations at positions shared between yeast and humans. Here they characterized the rest of that panel and found three more ways in which mutant tafazzin fails. The largest group has no enzyme activity at all, two mutants keep partial activity, and two are temperature sensitive. They also found that some mutant proteins reach the correct compartment of the mitochondria but tend to clump and are rapidly broken down. Altogether, the yeast work sorts Barth syndrome mutations into seven functional classes.",
     notes: "Yeast versions of the mutations, not human cells; the abstract does not link any class to how severe the disease is in patients."
   },
@@ -8045,6 +8068,7 @@ export const PAPERS = [
     stage: "Human — observational/registry",
     tier: 3,
     lane: "Clinical/natural history",
+    xref: [{"pmid": "6142097", "phrase": "the original description by Barth and colleagues in 1983"}],
     summary: "Barth syndrome is an X-linked recessive condition (carried on the X chromosome) caused by mutations in the tafazzin gene, which lead to faulty remodeling of cardiolipins, fats found in mitochondrial membranes. Its cardinal features, heart and skeletal muscle weakness and neutropenia (low numbers of infection-fighting white cells), were reported in the original description by Barth and colleagues in 1983. This paper addresses a gap: many features of the condition had been described, but there was no published comment on the facial appearance of affected boys. The authors state that this appearance is consistent and characteristic of the condition. The abstract does not describe the facial features themselves or say how many boys were examined.",
     notes: "The abstract gives no patient numbers and no description of the facial features, so the details can only be found in the full paper."
   },
@@ -8273,6 +8297,7 @@ export const PAPERS = [
     stage: "Fly",
     tier: 2,
     lane: "Disease mechanism",
+    xref: [{"pmid": "16855048", "phrase": "had earlier made fruit flies lacking tafazzin"}],
     summary: "The researchers had earlier made fruit flies lacking tafazzin, which have low and abnormal cardiolipin (the fat that gives mitochondrial membranes their shape), abnormal mitochondria and poor motor function. Here they show that these male flies are also sterile, because the final stage of sperm formation is disrupted. Inactivating a second gene, for an enzyme called iPLA2-VIA (a calcium-independent phospholipase A2), suppressed the sterility and prevented the loss of cardiolipin and the buildup of monolysocardiolipin, its incomplete form. In lymphoblasts (lab-grown white blood cells) from Barth syndrome patients, an inhibitor of this type of enzyme, bromoenol lactone, partially restored cardiolipin balance. The authors conclude that cardiolipin deficiency plays a causal role in Barth syndrome and that this enzyme is a potential target for treatment.",
     notes: "Fruit flies and cultured patient cells only; the inhibitor gave a partial correction in a dish and was not tested in animals or people."
   },
@@ -8756,6 +8781,7 @@ export const PAPERS = [
     stage: "Human — observational/registry",
     tier: 3,
     lane: "Clinical/natural history",
+    xref: [{"pmid": "11503166", "phrase": "An earlier study of five young boys"}],
     summary: "An earlier study of five young boys had suggested that Barth syndrome comes with a distinct pattern of thinking and learning strengths and weaknesses. Here the researchers gave a battery of school-related assessments to 15 boys with Barth syndrome and to 15 typically developing boys, each matched to a Barth participant by age and school grade. The boys with Barth syndrome performed at age level on every measure of reading-related skills, but scored significantly lower than the comparison boys on mathematics and visual-spatial tasks, and some aspects of visual short-term memory also differed from published norms. Taking these results together with the fatigue boys with Barth syndrome regularly experience, the authors recommend that educational support begin in the early school years.",
     notes: "Fifteen boys tested at one point in time; the study shows group differences, not that every boy with Barth syndrome will have these difficulties."
   },
@@ -8977,6 +9003,7 @@ export const PAPERS = [
     stage: "Patient cells",
     tier: 1,
     lane: "Disease mechanism",
+    xref: [{"pmid": "16135531", "phrase": "Earlier yeast work"}],
     summary: "Mitochondria carry a respiratory chain of protein complexes that join into larger units called supercomplexes. Earlier yeast work had shown that disrupting tafazzin disturbs these, but humans also have Complex I, which limits what yeast can say about Barth syndrome. Here the researchers examined lymphoblasts (white blood cell lines) from people with Barth syndrome using a gel technique that separates intact protein assemblies. The supercomplex of Complexes I, III and IV was more fragile in Barth cells, with Complex IV coming away more readily. The link between Complexes I and III was also less stable, and Complex I itself was reduced. The authors propose that losing mature cardiolipin makes these supercomplexes unstable, which affects the building of Complex I and respiratory activity, and so contributes to the disease.",
     notes: "Cultured white blood cell lines only; the link from unstable supercomplexes to symptoms is the authors' proposal and was not tested directly."
   },
@@ -9270,6 +9297,7 @@ export const PAPERS = [
     stage: "Patient cells",
     tier: 1,
     lane: "Disease mechanism",
+    xref: [{"pmid": "12930833", "phrase": "had earlier seen it accumulate"}],
     summary: "Monolysocardiolipin (MLCL) is a partly built form of cardiolipin, an intermediate in the remodeling process, and the authors had earlier seen it accumulate in yeast lacking the TAZ counterpart. Here they found that MLCL also accumulates in heart, muscle, lymphocytes and cultured lymphoblasts (white blood cell lines) from people with Barth syndrome, though only very low levels were present in their platelets and fibroblasts (skin cells). Because MLCL had been proposed to help trigger apoptosis (programmed cell death), they compared Barth and control lymphoblasts. They found no difference in susceptibility to death-receptor-triggered apoptosis or in the location of the proteins involved. The negative result implies that MLCL build-up does not lead to more cell death, at least in these cultured cells.",
     notes: "The apoptosis result comes from cultured lymphoblasts and one type of cell-death trigger, so it does not rule out effects in heart or muscle."
   },
@@ -9543,6 +9571,7 @@ export const PAPERS = [
     stage: "Human — case report",
     tier: 3,
     lane: "Compensatory agent",
+    xref: [{"pmid": "7833193", "phrase": "only one earlier study"}],
     summary: "Pantothenic acid had been proposed as a treatment for Barth syndrome, but the authors describe it as controversial, with only one earlier study reporting positive results. Here they look back at three patients with confirmed Barth syndrome, two of them brothers, who received it over the long term. The result was negative: treatment failed to reduce the number of infectious episodes and did not prevent dilated cardiomyopathy (an enlarged, weakened heart). The authors conclude that pantothenic acid is not as effective in Barth syndrome as had previously been claimed. For families, this is a small but clear report that one proposed supplement did not deliver the hoped-for benefit in these three patients.",
     notes: "A retrospective look at three patients with no comparison group; the abstract gives no doses or duration, and treatment choices belong with a family's clinicians."
   },
