@@ -55,7 +55,7 @@
       "sponsor": "Barth Syndrome Foundation & International Affiliates",
       "cat": "nonprofit",
       "amount": "IDEA up to $50,000 (1–2 yrs); DEVELOPMENT up to $100,000 (2–3 yrs)",
-      "deadline": "2027 cycle OPEN — full applications due Oct 30, 2026; grantees announced Mar 2027",
+      "deadline": "2027 cycle closed to applications Oct 30; grantees announced Mar 2027; 2028 cycle expected to open late July 2027",
       "desc": "BSF's competitive grant program: seed grants for basic, translational, and clinical research — natural history, biochemical basis, and treatment — intended to generate preliminary data for follow-on NIH-scale funding. Indirects are capped at 10%. Young and non-tenured investigators may put up to 75% of funds toward PI salary. Research-participant travel for clinical studies is budgeted outside the cap. BSF affiliates (Canada, UK/Barth Syndrome Trust, Barth Italia, Association Barth France) co-fund through this single program.",
       "eligibility": "Independent investigators with faculty appointments, worldwide — no geographic restrictions. Postdocs cannot apply as PI (they are directed to the AHA/BSF co-funded fellowships instead).",
       "apply": "Apply via BSF's SurveyMonkey Apply portal. An LOI is required for DEVELOPMENT-grant applications and optional for IDEA grants. Annual cycle: opens ~July 31, full applications due Oct 31, awards announced ~March. Guidelines, budget table, and grant policies are downloadable inside the portal. Contacts: Lindsay Marjoram, PhD, Director of Research (lindsay.marjoram@barthsyndrome.org); applications: Melissa Huang, PhD (melissa.huang@barthsyndrome.org).",
@@ -72,7 +72,7 @@
       ],
       "links": [
         {
-          "label": "2027 program page — current cycle",
+          "label": "2027 program page",
           "url": "https://www.barthsyndrome.org/research/bsf-grant-program.html"
         },
         {
@@ -100,8 +100,8 @@
           "label": "2027 cycle — full application due",
           "kind": "deadline",
           "status": "verified",
-          "checked": "2026-08-28",
-          "note": "Submit through BSF's SurveyMonkey Apply portal. Grantees announced March 2027, which is also the earliest award start.",
+          "checked": "2026-11-28",
+          "note": "This deadline has passed. Grantees are announced March 2027, which is also the earliest award start. BSF's page still read “now OPEN” when checked Nov 28, 2026.",
           "source": "https://www.barthsyndrome.org/research/bsf-grant-program.html"
         },
         {
@@ -109,7 +109,7 @@
           "label": "2027 grantees announced; earliest award start",
           "kind": "decision",
           "status": "verified",
-          "checked": "2026-08-28",
+          "checked": "2026-11-28",
           "precision": "month",
           "source": "https://www.barthsyndrome.org/research/bsf-grant-program.html"
         },
@@ -305,15 +305,14 @@
       "bths": "Barth syndrome falls inside the primary mitochondrial disease scope both mechanisms fund, and there is no geographic restriction on applicants."
     },
     {
-      "name": "MDA Research & Development Grants — paused for 2026",
+      "name": "MDA Development Grants & SPARK",
       "sponsor": "Muscular Dystrophy Association",
       "cat": "nonprofit",
-      "expired": true,
-      "amount": "Historically ~$100K/yr (research); ~$70–80K/yr (development)",
-      "deadline": "New cycles paused; possible targeted RFAs late 2026",
-      "desc": "MDA has historically funded Research Grants (~$100K/yr for up to 3 years) and postdoctoral Development Grants. It announced it will not open a new Research or Development Grant cycle in 2026, a budget-driven pause. It continues to honour $17M+ in multi-year grants from prior cycles, still offers Conference Grants, and may issue targeted RFAs later if funds allow.",
+      "amount": "Development Grants up to $90,000/yr for 3 years; SPARK up to $500,000 per project",
+      "deadline": "SPARK applications due Jan 15, 2027; Development Grant LOI Feb 1, 2027, application Apr 1, 2027",
+      "desc": "MDA paused new Research and Development Grant cycles in 2026 and has posted two opportunities for 2027. Development Grants fund postdoctoral investigators working in a senior investigator's laboratory, at no more than $90,000 per year for 3 years. SPARK (Scientific Partnerships Accelerating Research and Knowledge) is new: an investigator convenes 5 to 15 people for a workshop on a challenge that cuts across multiple neuromuscular diseases, and MDA then provides up to $500,000 per project for the follow-on work. The first SPARK workshops are September 14–16, 2027 in Tucson, Arizona. No Research Grant cycle is listed for 2027. Conference Grants continue.",
       "eligibility": "Historically academic investigators and postdocs at nonprofit institutions working on MDA-covered diseases.",
-      "apply": "MDA maintains a grants mailing list (grants@mdausa.org); targeted RFAs or a resumed cycle would be posted on the funding-opportunities page.",
+      "apply": "Apply through the links on MDA's funding-opportunities page. Development Grants need a letter of intent first; SPARK does not. Lead applicants for both must be at a US institution. Questions: grants@mdausa.org.",
       "tags": [
         "muscle",
         "myopathy",
@@ -337,7 +336,35 @@
         "preclinical",
         "training"
       ],
-      "bths": "Barth syndrome is on MDA's covered-disease list under metabolic diseases of muscle, so BTHS work is eligible whenever a cycle reopens. Worth tracking rather than planning around."
+      "bths": "Barth syndrome is on MDA's covered-disease list under metabolic diseases of muscle, so BTHS work is eligible whenever a cycle reopens. Worth tracking rather than planning around.",
+      "dates": [
+        {
+          "on": "2027-01-15",
+          "label": "SPARK application due",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "No letter of intent. Outcomes notified April 2027.",
+          "source": "https://www.mda.org/science/funding-opportunities"
+        },
+        {
+          "on": "2027-02-01",
+          "label": "Development Grant letter of intent due",
+          "kind": "loi",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.mda.org/science/funding-opportunities"
+        },
+        {
+          "on": "2027-04-01",
+          "label": "Development Grant application due",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "Proposed start date September 1, 2027.",
+          "source": "https://www.mda.org/science/funding-opportunities"
+        }
+      ]
     },
     {
       "name": "AFM-Téléthon Scientific Call for Proposals",
@@ -395,10 +422,10 @@
       "sponsor": "National Organization for Rare Disorders",
       "cat": "nonprofit",
       "amount": "Typically $30–50K, 1 year",
-      "deadline": "Annual RFP announcement ~August",
+      "deadline": "No BTHS fund; current RFPs (other diseases) due Jan 19, 2027",
       "desc": "NORD runs disease-specific seed-grant RFPs funded by donor and patient-organization restricted funds, awarded on merit by its Medical Advisory Committee.",
       "eligibility": "Academic scientists internationally, including early-career, applying under whichever disease-specific RFAs are posted.",
-      "apply": "The annual RFP announcement is posted ~August. A Barth-specific RFA would require BSF or donors to establish a restricted fund with NORD.",
+      "apply": "NORD posts its disease-specific RFPs in the fall; the current set is due January 19, 2027 and none covers Barth syndrome. A Barth-specific RFA would require BSF or donors to establish a restricted fund with NORD.",
       "tags": [
         "rare disease",
         "seed funding",
@@ -410,6 +437,10 @@
         {
           "label": "NORD research grant programs",
           "url": "https://rarediseases.org/advancing-research/research-grant-programs/"
+        },
+        {
+          "label": "Current requests for proposals",
+          "url": "https://rarediseases.org/advancing-research/request-for-proposals/"
         }
       ],
       "awardType": "cash",
@@ -419,12 +450,23 @@
       ],
       "dates": [
         {
-          "on": "2027-08-01",
-          "label": "Annual RFP announcement expected",
+          "on": "2027-01-19",
+          "label": "Current RFPs close (no Barth syndrome RFP)",
+          "kind": "closes",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "time": "23:59",
+          "tz": "America/Los_Angeles",
+          "note": "Most grants are up to $50,000. A BTHS-specific fund does not exist; establishing one requires a disease-fund agreement with NORD.",
+          "source": "https://rarediseases.org/advancing-research/request-for-proposals/"
+        },
+        {
+          "on": "2027-11-01",
+          "label": "Next annual RFPs expected",
           "kind": "opens",
           "status": "projected",
           "precision": "month",
-          "note": "A BTHS-specific fund does not exist yet; establishing one requires a disease-fund agreement with NORD. The 2026 announcement window has passed."
+          "note": "The current RFPs were posted in fall 2026."
         }
       ],
       "bths": "No Barth syndrome RFA currently exists, and none has historically. One would appear only if BSF or donors seeded a restricted fund with NORD — so this is a route to create rather than a call to answer."
@@ -1132,10 +1174,10 @@
       "sponsor": "Congressionally Directed Medical Research Programs, Dept. of Defense",
       "cat": "government",
       "amount": "Up to ~$5.6M (TTDA); clinical trial awards to $20M",
-      "deadline": "FY26 pre-apps closed Jul 23, 2026; FY27 cycle ~summer 2027",
+      "deadline": "FY26 closed; FY27 cycle expected ~summer 2027",
       "desc": "FY26 mechanisms include the Technology/Therapeutic Development Award (~$5.6M total costs), the Clinical Trial Award ($6M–$20M funding levels), and the Impact Award, drawn from a $370M appropriation.",
       "eligibility": "Academic, industry, government, and military investigators worldwide — no citizenship restriction. Applications must address a listed topic area (Mitochondrial Disease) and include a one-page Military Relevance Statement.",
-      "apply": "Two-step process: pre-application via eBRAP, then full application via Grants.gov. FY26 pre-applications closed Jul 23, 2026 (Clinical Trial Award full applications due Sept 22, 2026 for those with pre-applications in); the FY27 cycle is expected ~summer 2027, assuming mitochondrial disease remains a topic area. Applications must include a one-page Military Relevance Statement covering disease prevalence in service members, veterans, and beneficiaries, and dual-use benefit — how the knowledge gained serves both civilian and military needs. Relevant facts for BTHS: military families are TRICARE beneficiaries and affected boys are covered dependants (the Exceptional Family Member Program covers this population); and Barth syndrome is a human model of isolated cardiolipin deficiency, so findings bear on mitochondrial dysfunction in blast injury and TBI (Brain Injury Impact on Cardiac Health is a separate FY26 topic area), Gulf War Illness, exertional rhabdomyolysis and heat illness, and ischemia-reperfusion after hemorrhage. Elamipretide was studied in ischemia-reperfusion before Barth syndrome.",
+      "apply": "Two-step process: pre-application via eBRAP, then full application via Grants.gov. All FY26 submission deadlines have passed; the FY27 cycle is expected ~summer 2027, assuming mitochondrial disease remains a topic area. Applications must include a one-page Military Relevance Statement covering disease prevalence in service members, veterans, and beneficiaries, and dual-use benefit — how the knowledge gained serves both civilian and military needs. Relevant facts for BTHS: military families are TRICARE beneficiaries and affected boys are covered dependants (the Exceptional Family Member Program covers this population); and Barth syndrome is a human model of isolated cardiolipin deficiency, so findings bear on mitochondrial dysfunction in blast injury and TBI (Brain Injury Impact on Cardiac Health is a separate FY26 topic area), Gulf War Illness, exertional rhabdomyolysis and heat illness, and ischemia-reperfusion after hemorrhage. Elamipretide was studied in ischemia-reperfusion before Barth syndrome.",
       "tags": [
         "DoD",
         "mitochondrial",
@@ -1254,10 +1296,10 @@
       "sponsor": "NHLBI, NIH",
       "cat": "government",
       "amount": "R61/R33 grants + in-kind IND-enabling services",
-      "deadline": "Services EOI window Sept 14 – Oct 2, 2026",
+      "deadline": "Preclinical services EOI window Jan 25 – Feb 12, 2027; Product Definition applications due Feb 11, 2027",
       "desc": "Preclinical product development for heart, lung, and blood conditions. Two arms: grant NOFOs such as RFA-HL-26-017 (Product Definition R61/R33, covering target identification and validation through lead series), and Catalyze Preclinical Services, which delivers CRO/CMO IND-enabling work in kind.",
       "eligibility": "Academic and small-business investigators; the services arm requires an Expression of Interest and milestone agreements.",
-      "apply": "Grants via eRA Commons / Grants.gov (see the RFA); services via an EOI at nhlbicatalyze.org — the next window is Sept 14 – Oct 2, 2026.",
+      "apply": "Grants via eRA Commons / Grants.gov (see the RFA); services via an expression of interest at nhlbicatalyze.org — the next window is Jan 25 – Feb 12, 2027.",
       "tags": [
         "NHLBI",
         "preclinical",
@@ -1286,20 +1328,28 @@
       ],
       "dates": [
         {
-          "on": "2026-09-14",
+          "on": "2027-01-25",
           "label": "Preclinical services expression-of-interest window opens",
           "kind": "opens",
           "status": "verified",
-          "checked": "2026-08-28",
+          "checked": "2026-11-28",
           "source": "https://www.nhlbicatalyze.org/preclinical"
         },
         {
-          "on": "2026-10-02",
+          "on": "2027-02-11",
+          "label": "Product Definition applications due",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "“Apply by” date shown on the Catalyze site; confirm against the current NOFO.",
+          "source": "https://www.nhlbicatalyze.org/preclinical"
+        },
+        {
+          "on": "2027-02-12",
           "label": "Expression-of-interest window closes",
           "kind": "closes",
           "status": "verified",
-          "checked": "2026-08-28",
-          "note": "NHLBI expects to fund up to 8 new Catalyze awards in FY2027.",
+          "checked": "2026-11-28",
           "source": "https://www.nhlbicatalyze.org/preclinical"
         }
       ],
@@ -1309,12 +1359,11 @@
       "name": "ERDERA Joint Transnational Calls (Europe + partners)",
       "sponsor": "European Rare Diseases Research Alliance (Horizon Europe)",
       "cat": "government",
-      "expired": true,
       "amount": "Consortium grants via national funders",
-      "deadline": "JTC 2027 pre-announcement expected ~Nov–Dec 2026",
-      "desc": "The successor to EJP RD runs annual joint transnational calls with rotating themes across roughly 35 countries; NIH participates in some calls. The 2026 call targeted undiagnosed cases and has closed. The JTC 2027 theme has not been announced.",
+      "deadline": "JTC 2027 opens Dec 1, 2026; pre-proposals expected ~Feb 2027",
+      "desc": "The successor to EJP RD runs annual joint transnational calls with rotating themes across roughly 35 countries; NIH participates in some calls. The 2027 call, “Catalysing Collaborative Research for Recently Identified Rare Diseases”, opens December 1, 2026, with an information webinar on December 14. It supports collaborative research on recently identified rare diseases that remain poorly understood. Barth syndrome was first described in 1983, so check the call text for how “recently identified” is defined before building a consortium.",
       "eligibility": "Consortia of 4–6 PIs from at least 4 participating countries, each funded by their national agency; US PIs can join when NIH/NCATS participates.",
-      "apply": "Two-stage (pre-proposal then full) via the ERDERA electronic submission system when the call opens.",
+      "apply": "Two-stage (pre-proposal then full) via the ERDERA electronic submission system. Read the call text when it is published on December 1, 2026; each partner applies through its own national funder's rules.",
       "tags": [
         "Europe",
         "EU",
@@ -1324,7 +1373,11 @@
       ],
       "links": [
         {
-          "label": "ERDERA calls",
+          "label": "JTC 2027 call page",
+          "url": "https://erdera.org/call/joint-transnational-call-2027/"
+        },
+        {
+          "label": "JTC 2026 (closed, for reference)",
           "url": "https://erdera.org/call/joint-transnational-call-2026/"
         }
       ],
@@ -1335,12 +1388,20 @@
       ],
       "dates": [
         {
-          "on": "2026-11-01",
-          "label": "JTC 2027 pre-announcement expected",
+          "on": "2026-12-01",
+          "label": "JTC 2027 opens",
           "kind": "opens",
-          "status": "projected",
-          "precision": "month",
-          "note": "Pre-announcement expected Nov-Dec 2026, with the call following."
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "Information webinar for applicants on December 14, 2026.",
+          "source": "https://erdera.org/call/joint-transnational-call-2027/"
+        },
+        {
+          "on": "2027-02-01",
+          "label": "Pre-proposal deadline",
+          "kind": "deadline",
+          "status": "unconfirmed",
+          "note": "From the pre-announcement; not yet shown on the call page. Confirm in the call text."
         }
       ],
       "bths": "Whether BTHS fits depends entirely on the year's theme. The 2026 undiagnosed-cases theme did not cover it, but earlier themes such as preclinical therapy development did — so watch the annual announcement rather than assuming eligibility."
@@ -1380,10 +1441,10 @@
       "sponsor": "Canadian Institutes of Health Research",
       "cat": "government",
       "amount": "~CAD $100–300K/yr, up to 5 years",
-      "deadline": "Fall 2026: registration closed Aug 12; application due Sept 9, 2026",
+      "deadline": "Fall 2026 closed; decisions Jan 28, 2027; Spring 2027 registration expected ~Feb 2027",
       "desc": "Canada's open investigator-initiated program, covering any health research including rare disease. Competitions run twice yearly, in spring and fall. CIHR also runs a Rare Disease Research Initiative with its own opportunities.",
       "eligibility": "Independent researchers at eligible Canadian institutions.",
-      "apply": "Via ResearchNet: Fall 2026 registration closes Aug 12, 2026, applications Sept 9, 2026, decisions ~Jan 2027.",
+      "apply": "Via ResearchNet. The Fall 2026 competition is closed: notice of recommendation January 14, 2027, notice of decision January 28, 2027, funding start April 1, 2027. Spring 2027 dates will be on the ResearchNet funding opportunity.",
       "tags": [
         "Canada",
         "basic science",
@@ -1410,17 +1471,29 @@
           "on": "2026-09-09",
           "label": "Fall 2026 application due",
           "kind": "deadline",
-          "status": "unconfirmed",
+          "status": "verified",
+          "checked": "2026-11-28",
           "time": "20:00",
           "tz": "America/Toronto",
-          "note": "Registration closed Aug 12, 2026 — only registered applicants may submit. Reported consistently by CIHR-affiliated university research offices; cihr-irsc.gc.ca could not be reached on 2026-08-28 (TLS failure)."
+          "note": "Registration closed Aug 12, 2026 — only registered applicants could submit.",
+          "source": "https://cihr-irsc.gc.ca/e/49051.html"
         },
         {
           "on": "2027-01-14",
           "label": "Fall 2026 notice of recommendation released",
           "kind": "decision",
-          "status": "unconfirmed",
-          "note": "Reported consistently by CIHR-affiliated university research offices; cihr-irsc.gc.ca could not be reached on 2026-08-28 (TLS failure)."
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://cihr-irsc.gc.ca/e/49051.html"
+        },
+        {
+          "on": "2027-01-28",
+          "label": "Fall 2026 notice of decision released",
+          "kind": "decision",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "Funding starts April 1, 2027.",
+          "source": "https://cihr-irsc.gc.ca/e/49051.html"
         },
         {
           "on": "2027-02-01",
@@ -1445,10 +1518,10 @@
       "sponsor": "Patient-Centered Outcomes Research Institute",
       "cat": "government",
       "amount": "Up to $300,000 by track; Convening Support up to $125,000",
-      "deadline": "Fall cycle: LOIs due Oct 1, 2026",
+      "deadline": "Next cycle opens Feb 2, 2027; LOIs due Apr 1, 2027; full proposals Jul 12, 2027",
       "desc": "Non-research awards that build capacity for patient-centered comparative effectiveness research. Up to $25M was available in FY2026 across four tracks: Capacity Building (≤$300K over 2 years), Dissemination (≤$300K), Convening Support (≤$125K), and Building Capacity for Small Organizations (≤$300K, restricted to organizations with a ≤$1.5M average operating budget, and including a peer learning network).",
       "eligibility": "US-based organizations; patient advocacy nonprofits explicitly eligible. This funds engagement capacity, not research itself.",
-      "apply": "Two cycles per year: Letter of Intent, then invited full proposal via the PCORI Connect portal. Fall 2026: LOIs due Oct 1, 2026, full proposals Jan 11, 2027. Contact: ea@pcori.org.",
+      "apply": "Two cycles per year: Letter of Intent, then invited full proposal via the PCORI Connect portal. The next cycle opens Feb 2, 2027, with LOIs due Apr 1, 2027 and full proposals Jul 12, 2027 (5 pm ET). Invited Fall 2026 full proposals are due Jan 11, 2027. Contact: ea@pcori.org.",
       "tags": [
         "for organizations",
         "capacity building",
@@ -1472,11 +1545,33 @@
       ],
       "dates": [
         {
-          "on": "2026-10-01",
-          "label": "Fall cycle letter of intent due",
+          "on": "2027-02-02",
+          "label": "Funding opportunities open",
+          "kind": "opens",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.pcori.org/engagement-research/eugene-washington-pcori-engagement-award-program"
+        },
+        {
+          "on": "2027-04-01",
+          "label": "Letter of intent due",
           "kind": "loi",
-          "status": "unconfirmed",
-          "note": "Carried forward from an earlier pass of this dataset and not re-checked on 2026-08-28."
+          "status": "verified",
+          "checked": "2026-11-28",
+          "time": "17:00",
+          "tz": "America/New_York",
+          "source": "https://www.pcori.org/engagement-research/eugene-washington-pcori-engagement-award-program"
+        },
+        {
+          "on": "2027-07-12",
+          "label": "Full proposal due",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "time": "17:00",
+          "tz": "America/New_York",
+          "note": "Invited applicants only.",
+          "source": "https://www.pcori.org/engagement-research/eugene-washington-pcori-engagement-award-program"
         }
       ],
       "bths": "Convening Support fits BSF's biannual conference, and BSF falls under the $1.5M operating-budget cap that gates the small-organizations track."
@@ -1630,10 +1725,10 @@
       "sponsor": "Pfizer",
       "cat": "corporate",
       "amount": "Funding and/or drug, project-based",
-      "deadline": "System migration ongoing — application windows still unposted as of Aug 28, 2026",
+      "deadline": "Application windows with batched review cycles — schedule linked from the ISR page",
       "desc": "Funding and/or drug for investigator-sponsored preclinical and clinical studies involving a Pfizer asset, plus general research projects. Rare-disease areas include ATTR cardiac amyloidosis and rare cardiomyopathy (tafamidis).",
       "eligibility": "Qualified researchers at eligible institutions; country lists apply per therapeutic area.",
-      "apply": "Via the Pfizer ISR portal (pfizer.com/ISR); applications are reviewed in batched cycles published on the site, with contracting targeted within 60 days of approval.",
+      "apply": "Via the Pfizer ISR portal (pfizer.com/ISR). Pfizer now takes unsolicited requests only in set application windows, reviewed in batched cycles; the schedule is linked from the ISR page. Contracting is targeted within 60 days of approval.",
       "tags": [
         "investigator-initiated",
         "pharma",
@@ -1929,10 +2024,10 @@
       "sponsor": "Uplifting Athletes (backed by Sanofi, Alexion, UCB, Takeda, Jazz)",
       "cat": "corporate",
       "amount": "$20,000+/yr unrestricted",
-      "deadline": "2027 cycle open — due Sept 14, 2026, 11:59 PM ET",
+      "deadline": "2027 cycle closed Sept 14; 2028 cycle expected to open ~July 2027",
       "desc": "Unrestricted grants to around 10 early-career rare-disease researchers each year, awarded at an NFL-style draft event at Lincoln Financial Field. $1.42M has gone to 75 researchers to date.",
       "eligibility": "Early-career investigators doing collaborative basic bench research on rare disease; US and Canadian institutions represented.",
-      "apply": "Download the application form from the site and submit to grants@upliftingathletes.org by September 14, 2026, 11:59 PM EDT.",
+      "apply": "Download the application form from the site and email it to grants@upliftingathletes.org. The 2027 cycle closed September 14, 2026; the 2028 request for applications is expected around July 2027.",
       "tags": [
         "rare disease",
         "early career",
@@ -1957,11 +2052,27 @@
           "label": "2027 Young Investigator Draft application due",
           "kind": "deadline",
           "status": "verified",
-          "checked": "2026-08-28",
+          "checked": "2026-11-28",
           "time": "23:59",
           "tz": "America/New_York",
-          "note": "At least $20,000 for one year, for early-career rare disease researchers in the US and Canada.",
+          "note": "This deadline has passed. At least $20,000 for one year, for early-career rare disease researchers in the US and Canada.",
           "source": "https://www.upliftingathletes.org/young-investigator-draft/"
+        },
+        {
+          "on": "2027-07-01",
+          "label": "2028 request for applications expected",
+          "kind": "opens",
+          "status": "projected",
+          "precision": "month",
+          "note": "The 2027 request for applications was posted in July 2026."
+        },
+        {
+          "on": "2027-09-01",
+          "label": "2028 application expected due",
+          "kind": "deadline",
+          "status": "projected",
+          "precision": "month",
+          "note": "Projected from the mid-September 2026 deadline."
         }
       ],
       "bths": "Categories include rare genetic disorders and rare muscular and neurological disorders, both of which cover Barth syndrome. Disease-specific advocacy organizations nominate and co-fund selected researchers, which is a route BSF could use."
@@ -2319,8 +2430,8 @@
       "sponsor": "Oxford Nanopore Technologies",
       "cat": "corporate",
       "amount": "~60 discounted sequencing packs/quarter (MinION, PromethION)",
-      "deadline": "Quarterly windows — apply in months 1–2 of each quarter; programme page unreachable Aug 28, 2026",
-      "desc": "Lower-cost MinION Mk1D and PromethION 2 Solo sequencing packs for researchers who lack the resources to access the technology — Oxford Nanopore documents 30 of each per quarter. Applications open during the first two months of a quarter with review in the third. Note the status is uncertain: the programme's own support page returned 404 on Aug 28, 2026 even though search engines still index its contents, so it may have moved or ended. Confirm with Oxford Nanopore before counting on it. This is separate from the company's conference bursary, which covers registration and travel for presenting nanopore research.",
+      "deadline": "Programme pages offline — status unconfirmed",
+      "desc": "Lower-cost MinION Mk1D and PromethION 2 Solo sequencing packs for researchers who lack the resources to access the technology — Oxford Nanopore documented 30 of each per quarter. The programme's support pages returned 404 on Aug 28, 2026 and again on Nov 28, 2026, so it may have ended. Confirm with Oxford Nanopore before counting on it. This is separate from the company's conference bursary, which covers registration and travel for presenting nanopore research.",
       "eligibility": "Researchers lacking resources to access nanopore sequencing.",
       "apply": "Quarterly application cycles via nanoporetech.com account pages (search 'Grant Programme').",
       "tags": [
@@ -2331,7 +2442,7 @@
       ],
       "links": [
         {
-          "label": "Oxford Nanopore (company site — programme page unreachable Aug 2026)",
+          "label": "Oxford Nanopore (company site — programme page offline Nov 2026)",
           "url": "https://nanoporetech.com"
         },
         {
@@ -2344,33 +2455,17 @@
         "tools"
       ],
       "bths": "Useful for resolving structural or deep-intronic TAFAZZIN variants that short-read sequencing misses — a diagnostic gap rather than a funding one.",
-      "dates": [
-        {
-          "on": "2026-10-01",
-          "label": "Q4 application window expected to open",
-          "kind": "opens",
-          "status": "projected",
-          "precision": "month",
-          "note": "Windows open in the first two months of each quarter with review in the third. Confirm the programme still runs before planning around it."
-        },
-        {
-          "on": "2027-01-01",
-          "label": "Q1 2027 application window expected to open",
-          "kind": "opens",
-          "status": "projected",
-          "precision": "month"
-        }
-      ]
+      "expired": true
     },
     {
       "name": "Agilent Early Career Professor Award",
       "sponsor": "Agilent Technologies",
       "cat": "corporate",
       "amount": "$120,000 over 2 years unrestricted (+ product discount)",
-      "deadline": "Annual; 2026 nominations closed (internal deadlines ~Feb)",
+      "deadline": "Program page removed; no 2027 call found",
       "desc": "An unrestricted award for tenure-track faculty on an annual themed topic aligned to measurement science and instrumentation. A separate invitation-only Thought Leader Award funds research personnel and instrumentation.",
       "eligibility": "Tenure-track faculty within 12 years of PhD/MD; universities may run limited-submission internal competitions.",
-      "apply": "Applications go through the Agilent university-relations page when the annual topic is posted; institutions may run limited-submission internal competitions first.",
+      "apply": "Agilent's award page has been removed and no 2027 call was found. Past cycles ran through institutional limited-submission competitions with sponsor deadlines in February; ask your research office whether an invitation has arrived.",
       "tags": [
         "instrumentation",
         "lipidomics",
@@ -2380,7 +2475,7 @@
       ],
       "links": [
         {
-          "label": "Agilent ECPA",
+          "label": "Agilent ECPA (page removed as of Nov 2026)",
           "url": "https://www.agilent.com/univ_relation/profaward/index.shtml"
         }
       ],
@@ -2389,17 +2484,8 @@
         "basic",
         "tools"
       ],
-      "dates": [
-        {
-          "on": "2027-02-01",
-          "label": "Institutional nomination deadlines expected",
-          "kind": "deadline",
-          "status": "projected",
-          "precision": "month",
-          "note": "Nomination-only; internal university deadlines have run around February."
-        }
-      ],
-      "bths": "Some years the theme covers metabolomics or cell analysis, which are the areas relevant to cardiolipin lipidomics method development. Fit therefore depends on the year's announced topic."
+      "bths": "Some years the theme covers metabolomics or cell analysis, which are the areas relevant to cardiolipin lipidomics method development. Fit therefore depends on the year's announced topic.",
+      "expired": true
     },
     {
       "name": "Anthropic AI for Science — Rare Disease Research Grants",
@@ -2449,7 +2535,7 @@
       "sponsor": "Alexion Charitable Foundation (AstraZeneca Rare Disease)",
       "cat": "corporate",
       "amount": "Philanthropic grants (amounts unpublished)",
-      "deadline": "OPEN NOW — global call runs Aug 3–31, 2026",
+      "deadline": "2026 open call closed Aug 31; next call expected Aug 2027",
       "desc": "Philanthropic grants to nonprofits serving the rare disease community, with 71 partners in 15 countries to date. Priorities include mental health and wellness, barriers to care, health literacy, diagnostic access, and patient supports. Grants are not tied to Alexion's product areas. General operating support and event sponsorships are excluded.",
       "eligibility": "Disease-agnostic nonprofit organizations serving rare disease communities, globally; single-disease organizations are not eligible for direct grants.",
       "apply": "Submit a Preliminary Request Form during the open call after reviewing the ACF Grant Guidelines. Contact: ACF@Alexion.com.",
@@ -2480,8 +2566,8 @@
           "label": "Global open call closes",
           "kind": "deadline",
           "status": "verified",
-          "checked": "2026-08-28",
-          "note": "The call ran Aug 3-31, 2026. This is the last week to submit.",
+          "checked": "2026-11-28",
+          "note": "The call ran Aug 3-31, 2026 and has closed.",
           "source": "https://alexion.com/alexion-charitable-foundation"
         },
         {
@@ -2499,10 +2585,10 @@
       "sponsor": "Amgen (formerly Horizon Therapeutics)",
       "cat": "corporate",
       "amount": "$5,000 one-time",
-      "deadline": "Annual window — 2026 closed Jul 31, 2026",
+      "deadline": "2026 cycle closed; 2027 cycle details expected summer 2027",
       "desc": "One-time grants to rare disease patient advocacy organizations for programs and disease education, disease-agnostic within rare disease; 75 grants were awarded in 2024. In 2026 the program narrowed to US-based organizations. A companion #RAREis Scholarship gives $5,000 to students living with rare diseases.",
       "eligibility": "US-based rare disease advocacy organizations (2026).",
-      "apply": "The annual application window is posted at rareiscommunity.com (the 2026 window closed Jul 31, 2026); contact rareconnect@amgen.com.",
+      "apply": "Amgen says information on the 2027 application cycle will be available in summer 2027 at rareiscommunity.com/grant. Other donation requests can go through Amgen's Community Investment portal at any time. Contact: rareconnect@amgen.com.",
       "tags": [
         "for organizations",
         "advocacy",
@@ -2513,12 +2599,12 @@
       ],
       "links": [
         {
-          "label": "#RAREis community",
-          "url": "https://www.rareiscommunity.com/"
+          "label": "#RAREis community grant",
+          "url": "https://www.rareiscommunity.com/grant"
         },
         {
-          "label": "#RAREis Scholarship",
-          "url": "https://everylifefoundation.org/rare-scholarship/"
+          "label": "#RAREis community",
+          "url": "https://www.rareiscommunity.com/"
         }
       ],
       "awardType": "cash",
@@ -2526,7 +2612,17 @@
         "capacity",
         "patient-support"
       ],
-      "bths": "BSF is eligible as a US-based rare disease advocacy organization."
+      "bths": "BSF is eligible as a US-based rare disease advocacy organization.",
+      "dates": [
+        {
+          "on": "2027-06-01",
+          "label": "2027 application cycle information expected",
+          "kind": "opens",
+          "status": "projected",
+          "precision": "month",
+          "note": "Amgen's grant page says details will be available “next summer”."
+        }
+      ]
     },
     {
       "name": "Genentech Corporate Giving & Funding Request System",
@@ -2565,10 +2661,10 @@
       "sponsor": "Pfizer",
       "cat": "corporate",
       "amount": "IME ~$10K–$150K; RFPs $5K–$250K",
-      "deadline": "System migration ongoing — application windows still unposted as of Aug 28, 2026",
+      "deadline": "RFPs carry their own due dates; final 2026 annual-meeting cycle not yet posted",
       "desc": "Cash grants for independent medical education and quality improvement, with patient advocacy groups explicitly listed as eligible applicants. Grants track posted RFP topics, alongside a general request channel.",
       "eligibility": "Patient advocacy groups, medical societies, med-ed companies, and academic institutions; must align with Pfizer therapeutic areas.",
-      "apply": "Respond to posted RFPs or submit a general IME request through Pfizer's online grant portal.",
+      "apply": "Respond to a posted RFP through the link inside that RFP — current RFPs have due dates from December 2026 into early 2027, and one (hemophilia care, China) is in rare disease. Pfizer says the link for annual-meeting requests and the final 2026 application cycle will be posted shortly.",
       "tags": [
         "for organizations",
         "pharma",
@@ -2873,10 +2969,10 @@
       "sponsor": "Charles H. Hood Foundation",
       "cat": "general",
       "amount": "$200,000 over 2 years",
-      "deadline": "Closed — funder says to check back September 2026 for the next opportunity",
+      "deadline": "April 2027 awards cycle closed; next RFA information expected April 2027",
       "desc": "Hypothesis-driven basic, clinical, public-health, or epidemiological research on child health, aimed at junior investigators. The award includes 10% indirects.",
       "eligibility": "Geographically restricted to nonprofit academic, medical, and research institutions in the six New England states. Applicants must be within 5 years (PhD) or 7 years (physician-scientist) of completing training. Open application — no nomination needed.",
-      "apply": "Direct application via the foundation's site. No cycle is currently open — the foundation posts its next funding opportunity (with a new two-step concept-paper process) in September 2026.",
+      "apply": "Two-step process: a short concept paper, then a full proposal by invitation. Submissions for the April 2027 awards cycle are closed; the foundation says to check back in April for the next RFA.",
       "tags": [
         "pediatric",
         "early career",
@@ -2887,6 +2983,10 @@
         {
           "label": "Hood Foundation research grants",
           "url": "https://charleshoodfoundation.org/research-grants/"
+        },
+        {
+          "label": "Apply for a Child Health Research Grant",
+          "url": "https://charleshoodfoundation.org/research-grants/apply-child-health-grant/"
         }
       ],
       "awardType": "cash",
@@ -2896,14 +2996,14 @@
       ],
       "dates": [
         {
-          "on": "2026-09-01",
-          "label": "Next funding opportunity information expected",
+          "on": "2027-04-01",
+          "label": "Next RFA information expected",
           "kind": "opens",
           "status": "verified",
-          "checked": "2026-08-28",
-          "source": "https://charleshoodfoundation.org/research-grants/",
+          "checked": "2026-11-28",
           "precision": "month",
-          "note": "The foundation's own page says “Please check back in September 2026 for information on our next funding opportunity.” Dates, amounts, and eligibility for that cycle are not yet published."
+          "note": "The foundation's page says submissions for the April 2027 awards cycle are closed and to check back in April.",
+          "source": "https://charleshoodfoundation.org/research-grants/apply-child-health-grant/"
         }
       ],
       "bths": "Early-career Barth syndrome projects in pediatric cardiomyopathy, neutropenia, or metabolism qualify under the child-health scope."
@@ -2949,13 +3049,13 @@
     },
     {
       "name": "Patient-Partnered Collaborations & Rare As One Network",
-      "sponsor": "Chan Zuckerberg Initiative",
+      "sponsor": "Chan Zuckerberg Initiative / Biohub",
       "cat": "general",
-      "amount": "$2,000,000 over 4 years (PPC); 5-year capacity grants (Rare As One)",
-      "deadline": "No open call — every CZI RFA is closed; round 4 announced for fall 2026",
-      "desc": "Two vehicles, neither currently accepting applications. Patient-Partnered Collaborations fund teams pairing a patient-led organization with research labs at $2M over four years; the rare neurodegenerative and rare inflammatory pediatric disease RFAs have both closed. Rare As One gives 5-year capacity-building grants to patient-led rare disease organizations; Cycle 3 closed Feb 22, 2024. As of Aug 28, 2026 CZI's funding page lists all 28 of its opportunities as closed. A fourth Rare As One cycle was announced in June 2026 for “this fall” — reported as likely October, with no official date and no RFA page yet — scoped to rare pulmonary and immune diseases and rare cancers. The network has backed 94 patient-led organizations and CZI puts more than $150M into rare disease work across the cycles.",
+      "amount": "$600,000 over 3 years (Rare As One Cycle 4); $2,000,000 over 4 years (PPC, closed)",
+      "deadline": "Rare As One Cycle 4 closes Dec 15, 2026 — rare respiratory, immune dysregulation and sarcoma groups only",
+      "desc": "Two vehicles. Rare As One Cycle 4 is open through Biohub from October 29 to December 15, 2026: patient-led organizations receive $600,000 over three years and join the Rare As One Network. This cycle is limited to rare respiratory disorders, rare immune dysregulation disorders, and rare sarcomas, and multisystem diseases qualify only when that involvement is central to the community's unmet needs — so Barth syndrome is unlikely to fit. Patient-Partnered Collaborations fund teams pairing a patient-led organization with research labs at $2M over four years; those RFAs have closed. The network has backed 94 patient-led organizations.",
       "eligibility": "Rare As One: patient-led advocacy organizations (BSF would be the applicant). Patient-Partnered Collaborations: joint teams of an advocacy organization and academic labs.",
-      "apply": "Nothing is open. New RFAs post to CZI's science funding page and are announced to its science mailing list, which is the only reliable way to catch a window — the round 4 RFA page does not exist yet.",
+      "apply": "Apply through the Cycle 4 RFA page on biohub.org by December 15, 2026, 2:00 pm PST. Read the eligibility section first: the organization must represent a disease in one of the three focus areas.",
       "tags": [
         "rare disease",
         "patient-led",
@@ -2967,12 +3067,12 @@
       ],
       "links": [
         {
-          "label": "CZI science funding — where new RFAs post",
-          "url": "https://chanzuckerberg.com/science/science-funding/"
+          "label": "Rare As One Cycle 4 RFA (Biohub)",
+          "url": "https://biohub.org/funding/rfa-rare-as-one-cycle-4/"
         },
         {
-          "label": "Round 4 announcement (CNBC, June 2026)",
-          "url": "https://www.cnbc.com/2026/06/25/chan-zuckerberg-biohub-rare-disease-funding.html"
+          "label": "CZI science funding — where new RFAs post",
+          "url": "https://chanzuckerberg.com/science/science-funding/"
         },
         {
           "label": "Rare As One Cycle 3 RFA (closed Feb 2024, for reference)",
@@ -2986,12 +3086,15 @@
       ],
       "dates": [
         {
-          "on": "2026-10-01",
-          "label": "Rare As One round 4 expected to open",
-          "kind": "opens",
-          "status": "projected",
-          "precision": "month",
-          "note": "CZI announced the round in June 2026 for “this fall”, reported as likely October. No official date and no RFA page as of Aug 28, 2026. Announced scope is rare pulmonary and immune diseases and rare cancers, which likely excludes BTHS."
+          "on": "2026-12-15",
+          "label": "Rare As One Cycle 4 applications close",
+          "kind": "closes",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "time": "14:00",
+          "tz": "America/Los_Angeles",
+          "note": "Opened October 29, 2026. Limited to rare respiratory, immune dysregulation, and sarcoma organizations.",
+          "source": "https://biohub.org/funding/rfa-rare-as-one-cycle-4/"
         }
       ],
       "bths": "Nothing to apply to right now. Rare As One Cycle 3 covered inborn errors of metabolism, which was BTHS-adjacent, but the announced round 4 scope — rare pulmonary and immune diseases and rare cancers — does not cover Barth syndrome except through a strained neutropenia framing. Watch it for the cycle after, and for any PPC RFA whose disease scope reaches mitochondrial or cardiac disease, since BSF plus a TAFAZZIN lab is exactly the team shape PPC funds."
@@ -3073,12 +3176,11 @@
       "name": "Postdoctoral Enrichment Program (PDEP)",
       "sponsor": "Burroughs Wellcome Fund",
       "cat": "general",
-      "expired": true,
       "amount": "$60,000 over 3 years",
-      "deadline": "Annual, ~January (2026 deadline was Jan 20)",
+      "deadline": "Open — applications due Jan 12, 2027",
       "desc": "A career-development supplement rather than salary, for postdoctoral fellows from underrepresented groups in biomedical research: $10K research supplies plus $10K education and training in years 1–2, and $20K in year 3 toward the transition to the professoriate.",
       "eligibility": "Postdoctoral fellows from underrepresented groups in biomedical/medical research at US or Canadian degree-granting institutions, with a committed mentor.",
-      "apply": "Direct application; annual cycle with a ~January deadline (Jan 20, 2026 last cycle — expect similar January 2027).",
+      "apply": "Direct application through the Burroughs Wellcome Fund; the program is accepting applications until January 12, 2027. A mentor letter must be submitted before the deadline.",
       "tags": [
         "postdoc",
         "diversity",
@@ -3086,6 +3188,10 @@
         "supplement"
       ],
       "links": [
+        {
+          "label": "PDEP program page",
+          "url": "https://www.bwfund.org/funding-opportunities/diversity-in-science/postdoctoral-enrichment-program/"
+        },
         {
           "label": "Burroughs Wellcome Fund",
           "url": "https://www.bwfund.org/"
@@ -3101,11 +3207,12 @@
       ],
       "dates": [
         {
-          "on": "2027-01-20",
-          "label": "Next cycle deadline expected",
+          "on": "2027-01-12",
+          "label": "Application due",
           "kind": "deadline",
-          "status": "projected",
-          "note": "The 2026 deadline was Jan 20; the 2027 date is not yet posted."
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.bwfund.org/funding-opportunities/diversity-in-science/postdoctoral-enrichment-program/"
         }
       ],
       "bths": "No disease restriction, so a BTHS postdoc is eligible on the same terms as any other. This supplements rather than replaces a fellowship."
@@ -3153,10 +3260,10 @@
       "sponsor": "Kinship Foundation / Searle Funds",
       "cat": "general",
       "amount": "$450,000 over 3 years ($150,000/yr)",
-      "deadline": "Nominee applications Sept 30, 2026 (2027 cycle)",
+      "deadline": "2027 competition closed Sept 30; 2028 nominations open Jun 1, 2027",
       "desc": "Supports new tenure-track faculty in the basic biomedical sciences and chemistry. Selection is field-agnostic, and nomination is restricted to participating institutions.",
       "eligibility": "Nomination only — invited institutions put forward 1–2 nominees each via internal competition. Must be in your first tenure-track assistant professor appointment (recent-appointment cutoffs apply; check current cycle dates). Basic research focus, not purely clinical.",
-      "apply": "Institutions run internal competitions in summer; nomination and application are due Sept 30, 2026 for awards beginning July 1, 2027.",
+      "apply": "Institutions run internal competitions in summer. The 2027 competition closed September 30, 2026, with applicants notified in April 2027. Invitations for the next competition go to participating institutions on June 1, 2027.",
       "tags": [
         "early career",
         "nomination-only",
@@ -3184,9 +3291,24 @@
           "label": "2027 competition application due",
           "kind": "deadline",
           "status": "verified",
-          "checked": "2026-08-28",
-          "note": "Nomination-only — your institution must nominate you first. Nominations opened Jun 1, 2026.",
+          "checked": "2026-11-28",
+          "note": "This deadline has passed. Nomination-only — your institution must nominate you first.",
           "source": "https://searlescholars.org/application-information/award-cycle-dates/"
+        },
+        {
+          "on": "2027-06-01",
+          "label": "Invitation and nomination instructions sent to institutions",
+          "kind": "opens",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://searlescholars.org/application-information/award-cycle-dates/"
+        },
+        {
+          "on": "2027-09-30",
+          "label": "2028 competition application expected due",
+          "kind": "deadline",
+          "status": "projected",
+          "note": "Projected from the Sept 30 deadline used in the 2027 cycle."
         }
       ],
       "bths": "BTHS-relevant basic science is eligible, but only through an institutional nomination — check your institution's internal deadline, which falls well before the program's own."
@@ -3243,10 +3365,10 @@
       "sponsor": "Howard Hughes Medical Institute",
       "cat": "general",
       "amount": "Up to $8.6M over up to 10 years",
-      "deadline": "Applications open Nov 3, 2026 (combined 2028 competition)",
+      "deadline": "Open — applications close Dec 15, 2026, 5 PM ET (combined 2028 competition)",
       "desc": "Major early-career faculty support — salary plus research budget over up to two 5-year terms — weighing scientific excellence together with inclusive lab leadership and mentoring. From the 2028 competition it runs combined with the Hanna Gray Fellows program.",
       "eligibility": "Tenure-track (or equivalent) faculty at HHMI-eligible US institutions with at most 7 years as a lab head as of Dec 15, 2026; must hold or begin the appointment by May 1, 2028. Open application.",
-      "apply": "Applications for the combined 2028 competition open November 3, 2026; the applicant guide is already posted.",
+      "apply": "Apply through the HHMI Application and Review Channel (ARC), which opened November 3, 2026. Applications for the combined 2028 competition close December 15, 2026 at 5 PM ET.",
       "tags": [
         "early career",
         "faculty",
@@ -3273,8 +3395,19 @@
           "on": "2026-11-03",
           "label": "Applications open (combined 2028 competition)",
           "kind": "opens",
-          "status": "unconfirmed",
-          "note": "Carried forward from an earlier pass of this dataset and not re-checked on 2026-08-28."
+          "status": "verified",
+          "checked": "2026-11-28",
+          "source": "https://www.hhmi.org/programs/freeman-hrabowski-scholars"
+        },
+        {
+          "on": "2026-12-15",
+          "label": "Applications close",
+          "kind": "deadline",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "time": "17:00",
+          "tz": "America/New_York",
+          "source": "https://www.hhmi.org/programs/freeman-hrabowski-scholars"
         }
       ],
       "bths": "No disease restriction; BTHS work competes on the science and on the leadership criteria alongside it."
@@ -3356,7 +3489,7 @@
       "sponsor": "Rita Allen Foundation",
       "cat": "general",
       "amount": "Up to $550,000 over 5 years",
-      "deadline": "Application period Jul 9 – Oct 14, 2026; awards Apr 2027",
+      "deadline": "2027 class applications closed Oct 14; awards Apr 2027; next cycle expected ~July 2027",
       "desc": "Early-career support restricted to cancer, immunology, neuroscience, or pain.",
       "eligibility": "Nomination only — one candidate per selected institution. Independent investigators, preferably within the first 3 years of a tenure-track appointment, at US institutions (citizenship not required). Cannot stack with Beckman/Pew/Searle/Vallee awards starting the same year.",
       "apply": "Nomination runs through each institution's limited-submissions process, ~September for the following year's class.",
@@ -3381,10 +3514,12 @@
       "dates": [
         {
           "on": "2026-10-14",
-          "label": "Application period closes",
+          "label": "Application period closed",
           "kind": "closes",
-          "status": "unconfirmed",
-          "note": "The window opened Jul 9, 2026. Carried forward from an earlier pass of this dataset and not re-checked on 2026-08-28."
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "The window opened Jul 9, 2026.",
+          "source": "https://ritaallen.org/scholars/"
         },
         {
           "on": "2027-04-01",
@@ -3392,7 +3527,15 @@
           "kind": "decision",
           "status": "unconfirmed",
           "precision": "month",
-          "note": "Carried forward from an earlier pass of this dataset and not re-checked on 2026-08-28."
+          "note": "Carried forward from an earlier pass of this dataset; the foundation's page lists review running November 2026 to March 2027."
+        },
+        {
+          "on": "2027-07-01",
+          "label": "Next application period expected to open",
+          "kind": "opens",
+          "status": "projected",
+          "precision": "month",
+          "note": "The 2026 window opened July 9."
         }
       ],
       "bths": "Barth syndrome work qualifies only under a neuroscience or innate-immunity framing — in practice, the neutropenia angle. A cardiomyopathy-led application does not fit the four areas."
@@ -3431,10 +3574,10 @@
       "sponsor": "Wellcome Trust (UK)",
       "cat": "general",
       "amount": "Salary + up to £400K (Early-Career); avg £3.5M (Discovery)",
-      "deadline": "Discovery round closes Sept 22, 2026, then always-open",
+      "deadline": "Always open — no deadlines on any of the three schemes",
       "desc": "Wellcome funds any health-related science at three career stages: Early-Career Awards (up to 5 years, full salary plus up to £400,000 expenses), Career Development Awards for mid-career researchers, and Discovery Awards for established teams, averaging £3.5M over up to 8 years.",
       "eligibility": "The administering organization must be in the UK, Republic of Ireland (Early-Career), or eligible countries — nationality is open but the lab must be there. From 29 October 2026, Discovery Award lead applicants are restricted to the UK and LMICs in Africa / South & South-east Asia; US-based investigators can participate only as co-applicants.",
-      "apply": "Applications go through the Wellcome Funding online system. The current Discovery round closes September 22, 2026, after which the scheme becomes always-open with no deadlines. The next Early-Career round is posted on the site.",
+      "apply": "Applications go through the Wellcome Funding online system. All three schemes now accept applications year-round with no deadlines; Wellcome assigns submitted applications to the next shortlisting round.",
       "tags": [
         "UK",
         "international",
@@ -3464,11 +3607,13 @@
       ],
       "dates": [
         {
-          "on": "2026-09-22",
-          "label": "Discovery Award round closes",
-          "kind": "closes",
-          "status": "unconfirmed",
-          "note": "Early-Career and Career Development Awards are always-open after this round. Carried forward from an earlier pass of this dataset and not re-checked on 2026-08-28."
+          "on": "2026-09-23",
+          "label": "Discovery Awards moved to always-open",
+          "kind": "opens",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "Early-Career and Career Development Awards are also open year-round.",
+          "source": "https://wellcome.org/grant-funding/schemes/discovery-awards"
         }
       ],
       "bths": "Rare mitochondrial disease is within the any-health-related-science remit, so BTHS work is eligible at every stage without needing a disease-specific call."
@@ -3647,14 +3792,14 @@
       "bths": "Relevant to the Barth Syndrome Foundation as an organization rather than to individual labs. Not investigator-initiated science."
     },
     {
-      "name": "EveryLife Foundation Programs (advocacy & policy)",
-      "sponsor": "EveryLife Foundation for Rare Diseases",
+      "name": "RARE Foundation Programs (formerly EveryLife Foundation)",
+      "sponsor": "RARE Foundation (formerly EveryLife Foundation for Rare Diseases)",
       "cat": "general",
       "amount": "Varies (travel, tools, scholarships)",
       "deadline": "See program pages",
-      "desc": "Policy and regulatory advocacy support rather than bench research. The Rare Giving program funds advocacy groups and patient advocates, covering travel, survey tools, and IRB and publication fees for patient-experience data. #RAREis Scholarships support students living with rare diseases.",
+      "desc": "The EveryLife Foundation now operates as the RARE Foundation at rareadvocates.org. Policy and regulatory advocacy support rather than bench research. The Rare Giving program funds advocacy groups and patient advocates, covering travel, survey tools, and IRB and publication fees for patient-experience data. #RAREis Scholarships support students living with rare diseases.",
       "eligibility": "Advocacy organizations and patients, not scientists.",
-      "apply": "Through the program pages at everylifefoundation.org.",
+      "apply": "Through the program pages at rareadvocates.org (everylifefoundation.org redirects there).",
       "tags": [
         "for organizations",
         "advocacy",
@@ -3665,8 +3810,8 @@
       ],
       "links": [
         {
-          "label": "EveryLife Foundation",
-          "url": "https://everylifefoundation.org/"
+          "label": "RARE Foundation",
+          "url": "https://www.rareadvocates.org/"
         }
       ],
       "awardType": "cash",
@@ -3797,7 +3942,7 @@
       "awardType": "cash",
       "amount": "Up to $7,500 per 12-month grant",
       "deadline": "CLOSED to new patients (insufficient funding) — reopens only when refunded",
-      "desc": "A copay fund covering prescription copays or Medicare Part B premiums for cardiomyopathy patients on Medicare, up to $7,500, for household income up to 500% of the federal poverty level. More than 100 cardiomyopathy medications are covered, including beta blockers, ACE inhibitors, diuretics, anticoagulants, Entresto, Vyndaqel, and Corlanor. As of Aug 28, 2026 the fund is temporarily closed to new patients for lack of funding; existing grantees keep their benefits through their 12-month cycle. HealthWell funds reopen without notice when refunded, so it is worth re-checking rather than writing off.",
+      "desc": "A copay fund covering prescription copays or Medicare Part B premiums for cardiomyopathy patients on Medicare, up to $7,500, for household income up to 500% of the federal poverty level. More than 100 cardiomyopathy medications are covered, including beta blockers, ACE inhibitors, diuretics, anticoagulants, Entresto, Vyndaqel, and Corlanor. As of Nov 28, 2026 the fund is temporarily closed to new patients for lack of funding; existing grantees keep their benefits through their 12-month cycle. HealthWell funds reopen without notice when refunded, so it is worth re-checking rather than writing off.",
       "eligibility": "Medicare beneficiaries with cardiomyopathy; income at or below 500% of the federal poverty level, adjusted for household size and cost of living; treatment in the US.",
       "apply": "Apply online or call (800) 675-8416.",
       "links": [
@@ -3824,12 +3969,11 @@
       "sponsor": "MitoAction",
       "cat": "nonprofit",
       "awardType": "cash",
-      "expired": true,
       "amount": "One-time grant up to $500",
-      "deadline": "Applications currently closed",
-      "desc": "One-time need-based grants up to $500 for mitochondrial-disease-related costs: uncovered medical expenses, lodging during treatment, equipment, home or vehicle modifications, and respite. One grant per patient lifetime, requiring a physician letter and a community-professional letter. Applications are currently closed. MitoAction's Mito411 helpline (1-888-648-6411) and weekly support groups remain active.",
+      "deadline": "Open — 2026 application on the fund page",
+      "desc": "One-time need-based grants up to $500 for mitochondrial-disease-related costs: uncovered medical expenses, lodging during treatment, equipment, home or vehicle modifications, and respite. One grant per patient lifetime, requiring a physician letter and a community-professional letter. The 2026 application was open when checked Nov 28, 2026. MitoAction's Mito411 helpline (1-888-648-6411) and weekly support groups remain active.",
       "eligibility": "US residents with a diagnosed mitochondrial disorder, which includes Barth syndrome.",
-      "apply": "Check the fund page for reopening; the Mito411 helpline operates regardless.",
+      "apply": "Complete the online application on the fund page. Two letters must be sent to MitoAction on the beneficiary's behalf, one from their doctor and one from a community worker such as a social worker, case manager, or clergy member. A clinically or genetically confirmed diagnosis is required.",
       "links": [
         {
           "label": "Marcel's Way Family Fund",
@@ -3898,19 +4042,19 @@
         "patient-support"
       ],
       "name": "#RAREis Scholarship",
-      "sponsor": "EveryLife Foundation, funded by Amgen",
+      "sponsor": "RARE Foundation (formerly EveryLife Foundation), funded by Amgen",
       "cat": "nonprofit",
       "awardType": "cash",
       "expired": true,
-      "amount": "$5,000 one-time; up to 58 recipients/yr",
-      "deadline": "2026 cycle closed Apr 28; next expected ~Mar 2027",
-      "desc": "One-time $5,000 scholarships for students living with any rare disease. The program has awarded nearly 500 scholarships since 2020 and is administered by Scholarship America. The 2026 application window ran March 17 to April 28.",
+      "amount": "$5,000 one-time; number of awards varies each year",
+      "deadline": "2026 cycle closed; applications typically open in spring — 2027 details not yet posted",
+      "desc": "One-time $5,000 scholarships for US residents aged 17 and older living with any rare disease, diagnosed or undiagnosed with verification. The program has awarded more than 500 scholarships since 2020 and is administered by Scholarship America. Recipients can join an optional mentorship program. The 2026 application window ran March 17 to April 28.",
       "eligibility": "US residents age 17+, physician-diagnosed with a rare disease, enrolling full- or part-time at an accredited 2- or 4-year college, university, or vocational-technical school.",
       "apply": "Apply via Scholarship America when the window opens (typically March).",
       "links": [
         {
-          "label": "#RAREis Scholarship",
-          "url": "https://everylifefoundation.org/rare-scholarship/"
+          "label": "#RAREis Scholarship (RARE Foundation)",
+          "url": "https://everylifefoundation.org/programs/community-scholarships/rareis-scholarship/"
         },
         {
           "label": "Scholarship America",
@@ -3924,7 +4068,7 @@
           "kind": "opens",
           "status": "projected",
           "precision": "month",
-          "note": "The 2026 cycle closed Apr 28, 2026."
+          "note": "The 2026 cycle closed Apr 28, 2026. The RARE Foundation says applications typically open in spring and 2027 details are not yet posted."
         }
       ],
       "bths": "Barth syndrome qualifies as a rare disease; the scholarship is disease-agnostic."
@@ -3941,11 +4085,11 @@
       "cat": "nonprofit",
       "awardType": "cash",
       "expired": true,
-      "amount": "MDA up to $5,000; Harty amount varies",
-      "deadline": "Both 2026 cycles closed; annual",
+      "amount": "MDA up to $5,000; Harty up to $2,500",
+      "deadline": "Harty applications reopen Apr 1, 2027; MDA opens early 2027",
       "desc": "Two student scholarships. The Matthew Harty Scholarship (MitoAction) is for high-school seniors or enrolled college students diagnosed with mitochondrial disease, with over $200,000 awarded since 2015; the 2026 cycle closed May 31. The MDA College Scholarship is merit-based, up to $5,000, for students with an MDA-supported neuromuscular disease; the 2026 deadline was March 15.",
       "eligibility": "Harty: students diagnosed with mitochondrial disease. MDA: US citizens or permanent residents with an MDA-covered disease; no age limit.",
-      "apply": "Both recur annually; apply on each organization's scholarship page when windows open.",
+      "apply": "Both recur annually. The Matthew Harty Scholarship reopens April 1, 2027. MDA says its application period opens early each calendar year, with decisions in early summer.",
       "links": [
         {
           "label": "Matthew Harty Scholarship",
@@ -3956,7 +4100,18 @@
           "url": "https://www.mda.org/scholarship"
         }
       ],
-      "bths": "A Barth syndrome student qualifies for the MitoAction scholarship as a mitochondrial disease. For the MDA award, confirm whether MDA classifies Barth syndrome as covered at ResourceCenter@mdausa.org before applying."
+      "bths": "A Barth syndrome student qualifies for the MitoAction scholarship as a mitochondrial disease. For the MDA award, confirm whether MDA classifies Barth syndrome as covered at ResourceCenter@mdausa.org before applying.",
+      "dates": [
+        {
+          "on": "2027-04-01",
+          "label": "Matthew Harty Scholarship applications reopen",
+          "kind": "opens",
+          "status": "verified",
+          "checked": "2026-11-28",
+          "note": "The 2026 deadline was May 31.",
+          "source": "https://www.mitoaction.org/programs-support/mitoaction-programs/mhcf/scholarship/"
+        }
+      ]
     },
     {
       "tags": [
