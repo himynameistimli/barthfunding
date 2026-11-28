@@ -230,7 +230,17 @@
 // Arriving by permalink or cross-reference: mark the brief that was linked to.
 .entry {
   scroll-margin-top: 16px;
-  &:target { box-shadow: inset 3px 0 0 var(--accent); padding-left: 14px; }
+  position: relative;
+  // The bar hangs in the gutter so the text keeps its place.
+  &:target::before {
+    content: "";
+    position: absolute;
+    top: 18px;
+    bottom: 18px;
+    left: -10px;
+    width: 3px;
+    background: var(--accent);
+  }
 }
 
 .origTitle {
