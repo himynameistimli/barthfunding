@@ -38,13 +38,6 @@
   }
 }
 
-.lede {
-  font-size: 16px;
-  line-height: 1.6;
-  color: var(--ink-soft);
-  margin: 0 0 20px;
-}
-
 // --- subscribe panel --------------------------------------------------------
 // Heading inside a bordered box: the document rule above it is redundant there.
 // Heading inside a bordered box. The border/padding/margin resets that fight
@@ -102,9 +95,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  margin: 18px 0 0;
-  padding-top: 16px;
-  border-top: 1px solid var(--line);
+  margin: 0;
 }
 
 .legendNote {
@@ -120,6 +111,9 @@
   color: var(--ink-faint);
   margin: 12px 0 0;
   max-width: 72ch;
+
+  // Holds only the "Copy link" result, so it takes no room until there is one.
+  &:empty { margin: 0; }
 
   code {
     @include m.mono(12px);
@@ -137,7 +131,7 @@
   border-left: 3px solid var(--accent);
   background: var(--surface);
   padding: 16px 20px;
-  margin: 0 0 34px;
+  margin: 14px 0 0;
 }
 
 .actList {

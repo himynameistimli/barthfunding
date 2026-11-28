@@ -35,19 +35,26 @@ const jsonLd = {
 >
   <div class={a.shell}>
     <Rail
-      headline={`${ENTRIES.length} dated entries`}
+      headline="Funding Calendar"
+      headlineTag="h1"
+      headlineClass={a.railTitle}
       view="calendar"
       showFilters={true}
-      headlineNote={`Across ${withDates} programs — ${verified} read off the funder's own page, ${unconfirmed} published but unconfirmed, ${projected} projected from past cycles.`}
+      headlineNote={["Every tracked deadline, letter of intent, opening date, and decision. Filter on the left and the calendar, the subscription link, and upcoming deadlines all follow.", `${ENTRIES.length} dated entries across ${withDates} programs — ${verified} read off the funder's own page, ${unconfirmed} published but unconfirmed, ${projected} projected from past cycles.`]}
     />
 
     <main class={`${a.doc} ${a.docWide} ${c.page}`}>
-      <h1>Funding deadline calendar</h1>
-
-      <p class={c.lede}>
-        Every tracked deadline, letter of intent, opening date, and decision. Filter on the
-        left and the calendar, the subscription link, and what to do next all follow.
-      </p>
+      <section class={c.addBar}>
+        <span class={c.ctrlLabel}>Subscribe to Events</span>
+        <a class={c.addBtn} id="add-google" href="#" target="_blank" rel="noopener">Google Calendar</a>
+        <a class={c.addBtn} id="add-apple" href="#">Apple Calendar</a>
+        <a class={c.addBtn} id="add-outlook" href="#" target="_blank" rel="noopener">Outlook.com</a>
+        <a class={c.addBtn} id="add-m365" href="#" target="_blank" rel="noopener">Microsoft 365</a>
+        <a class={c.addBtnAlt} id="add-download" href="#" download>Download .ics</a>
+        <button class={c.addBtnAlt} type="button" id="add-copy">Copy link</button>
+      </section>
+      {/* Empty until "Copy link" is pressed; the script writes its result here. */}
+      <p class={c.subHint} aria-live="polite" id="copy-status"></p>
 
       <section class={c.monthView} id="month-view">
         <div class={c.monthBar}>
@@ -78,33 +85,19 @@ const jsonLd = {
         <p class={c.monthEmpty} id="list-empty" hidden>No dates match this filter.</p>
       </section>
 
-      <section class={c.addBar}>
-        <span class={c.ctrlLabel}>Add these dates to</span>
-        <a class={c.addBtn} id="add-google" href="#" target="_blank" rel="noopener">Google Calendar</a>
-        <a class={c.addBtn} id="add-apple" href="#">Apple Calendar</a>
-        <a class={c.addBtn} id="add-outlook" href="#" target="_blank" rel="noopener">Outlook.com</a>
-        <a class={c.addBtn} id="add-m365" href="#" target="_blank" rel="noopener">Microsoft 365</a>
-        <a class={c.addBtnAlt} id="add-download" href="#" download>Download .ics</a>
-        <button class={c.addBtnAlt} type="button" id="add-copy">Copy link</button>
-      </section>
-      <p class={c.subHint} aria-live="polite" id="copy-status">
-        Subscribing keeps up to date on its own and brings reminders. The link follows your
-        filter, so you can subscribe to just the slice you care about.
-      </p>
-
-      <section class={c.rolling} id="rolling" hidden>
-        <h2 class={c.boxHead}>No date to track</h2>
-        <p class={c.subNote} id="rolling-note"></p>
-        <ul class={c.rollingList} id="rolling-list"></ul>
-      </section>
-
       <section class={c.actNow} id="act-now">
-        <h2 class={c.boxHead}>What to do next</h2>
+        <h2 class={c.boxHead}>Upcoming Deadlines</h2>
         <p class={c.subNote}>The soonest dates in this filter that you can still act on.</p>
         <ul class={c.actList} id="act-list"></ul>
         <p class={c.empty} id="act-empty" hidden>
           Nothing actionable in this filter. Widen it, or scroll the calendar forward.
         </p>
+      </section>
+
+      <section class={c.rolling} id="rolling" hidden>
+        <h2 class={c.boxHead}>No date to track</h2>
+        <p class={c.subNote} id="rolling-note"></p>
+        <ul class={c.rollingList} id="rolling-list"></ul>
       </section>
 
       <footer class={c.pageFoot}>

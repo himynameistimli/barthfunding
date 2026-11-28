@@ -53,10 +53,11 @@ const jsonLd = {
 >
   <div class={a.shell}>
     <Rail
+      view="research"
       headline="Author index"
       headlineNote={`${authors.length} people across ${PAPERS.length} papers. Surname first, as PubMed lists them.`}
       headlineTag="h1"
-      headlineClass={rs.railTitle}
+      headlineClass={a.railTitle}
       lastUpdated={LAST_REVIEWED_LABEL}
       footNote="Summaries are reading aids, not medical advice."
     />
@@ -87,7 +88,7 @@ const jsonLd = {
           <ul class={rs.authorList}>
             {b.authors.map(x => (
               <li class={rs.authorRow} id={`a-${x.name.replace(/[^A-Za-z0-9]/g, "-")}`}>
-                <span class={rs.authorName}>{x.name}</span>
+                <a class={rs.authorName} href={`/research/?author=${encodeURIComponent(x.name)}`} title={`Show ${x.name}'s papers in Research Briefs`}>{x.name}</a>
                 <ul class={rs.authorPapers}>
                   {x.papers.map(p => (
                     <li>

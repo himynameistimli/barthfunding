@@ -11,6 +11,11 @@
 // paper published as "remodelling" is cited that way - do not Americanize titles.
 //
 // Fields:
+//   headline   the paper's finding restated for a lay reader, shown as the entry's
+//              heading with the real `title` beneath it. Written from `summary`, so
+//              it must not claim more than the summary does: name the setting when
+//              it is not people ("in Barth mice", "in patient cells"), and say so
+//              plainly when a result was negative.
 //   published  display date. Normally the journal issue date, but an issue date can
 //              run ahead of the calendar; when it does, this is the e-publication
 //              date instead (when the paper actually appeared) and `dateNote` says so.
@@ -63,6 +68,7 @@ export const PAPERS = [
   {
     pmid: "43102443",
     title: "Temporal evolution of cardiomyopathy phenotype in Barth syndrome: serial cardiac MRI in infancy",
+    headline: "A baby's Barth heart first looked like a viral infection, then changed shape within a year",
     journal: "JACC: Case Reports",
     date: "2026 Nov 26",
     published: "November 26, 2026",
@@ -79,6 +85,7 @@ export const PAPERS = [
   {
     pmid: "43008700",
     title: "Cannabidiol abrogates the atypical enlargement of mitochondria in tafazzin-deficient B-lymphoblastoid cells",
+    headline: "CBD shrank swollen mitochondria in patient immune cells, but did not fix their inner folds",
     journal: "Biochemical and Biophysical Research Communications",
     date: "2026 Dec 10",
     published: "November 5, 2026",
@@ -97,6 +104,7 @@ export const PAPERS = [
   {
     pmid: "42834162",
     title: "Ebselen restores mitochondrial function through metabolic rewiring in Barth syndrome and related mitochondrial diseases",
+    headline: "An existing compound, ebselen, improved mitochondria in yeast, patient cells and mice",
     journal: "EMBO Molecular Medicine",
     date: "2026 Nov",
     published: "November 2026",
@@ -114,6 +122,7 @@ export const PAPERS = [
   {
     pmid: "42924728",
     title: "Report from the 2026 Barth Syndrome Foundation international scientific, medical and family conference",
+    headline: "What was covered at the 2026 Barth Syndrome Foundation conference",
     journal: "Journal of Developmental Biology",
     date: "2026 Oct 19",
     published: "October 19, 2026",
@@ -131,6 +140,7 @@ export const PAPERS = [
   {
     pmid: "42377466",
     title: "Peroxisomal catalase and plasmalogen biosynthesis protect from oxidative stress in Barth syndrome cardiomyopathy",
+    headline: "A backup defense system shields Barth mouse hearts from oxidative damage",
     journal: "Basic Research in Cardiology",
     date: "2026 Oct",
     published: "October 2026",
@@ -148,6 +158,7 @@ export const PAPERS = [
   {
     pmid: "42856204",
     title: "Targeting ALCAT1 ameliorates cardiomyopathy in Barth syndrome",
+    headline: "Blocking an enzyme called ALCAT1 improved heart disease in Barth mice",
     journal: "bioRxiv (preprint)",
     date: "2026 Sep 28",
     published: "September 28, 2026",
@@ -165,6 +176,7 @@ export const PAPERS = [
   {
     pmid: "42709272",
     title: "Successful bridge to heart transplantation in a pediatric patient with biventricular heart failure associated with Barth syndrome",
+    headline: "Heart pumps kept a baby with Barth syndrome going for over a year until transplant",
     journal: "Journal of Artificial Organs",
     date: "2026 Sep 8",
     published: "September 8, 2026",
@@ -182,6 +194,7 @@ export const PAPERS = [
   {
     pmid: "42783548",
     title: "Diaphragmatic mitochondrial myopathy in a patient-derived mouse model of Barth syndrome",
+    headline: "The breathing muscle itself is affected in Barth mice",
     journal: "Journal of Developmental Biology",
     date: "2026 Sep 3",
     published: "September 3, 2026",
@@ -199,6 +212,7 @@ export const PAPERS = [
   {
     pmid: "42448476",
     title: "Elamipretide: a mitochondria-targeting drug for Barth syndrome",
+    headline: "A commentary on elamipretide, the approved Barth syndrome drug",
     journal: "Trends in Pharmacological Sciences",
     date: "2026 Sep",
     published: "September 2026",
@@ -215,6 +229,7 @@ export const PAPERS = [
   {
     pmid: "42571938",
     title: "Barth syndrome and referral to heart transplantation: single-center experience and literature review",
+    headline: "Three children referred for heart transplant took very different paths",
     journal: "Transplantation Proceedings",
     date: "2026 Sep",
     published: "September 2026",
@@ -231,6 +246,7 @@ export const PAPERS = [
   {
     pmid: "42262871",
     title: "Omega-3 fatty acid supplementation improves skeletal muscle mitochondrial function in a model of Barth syndrome",
+    headline: "Fish-oil omega-3s improved muscle mitochondria in Barth mice, without fixing cardiolipin",
     journal: "JCI Insight",
     date: "2026 Aug 10",
     published: "August 10, 2026",
@@ -248,6 +264,7 @@ export const PAPERS = [
   {
     pmid: "42415111",
     title: "Elamipretide in pediatric Barth syndrome: from heart failure to school return",
+    headline: "A five-year-old with advanced heart failure returned to school after elamipretide",
     journal: "Orphanet Journal of Rare Diseases",
     date: "2026 Jul 7",
     published: "July 7, 2026",
@@ -265,6 +282,7 @@ export const PAPERS = [
   {
     pmid: "42359884",
     title: "AMCP market insights: managed care considerations in Barth syndrome",
+    headline: "How US insurers are thinking about Barth syndrome and elamipretide coverage",
     journal: "Journal of Managed Care & Specialty Pharmacy",
     date: "2026 Jul",
     published: "July 2026",
@@ -282,6 +300,7 @@ export const PAPERS = [
   {
     pmid: "41825300",
     title: "Generation of a TAFAZZIN human embryonic stem cell model of Barth syndrome",
+    headline: "A new human stem cell line for studying Barth syndrome in the lab",
     journal: "Stem Cell Research",
     date: "2026 Jun",
     published: "June 2026",
@@ -298,6 +317,7 @@ export const PAPERS = [
   {
     pmid: "42070974",
     title: "Survival and clinical progression in Barth syndrome: insights from the Barth Syndrome Foundation database of 502 individuals",
+    headline: "Records from 502 people show when the risk of death in Barth syndrome is highest",
     journal: "Journal of Inherited Metabolic Disease",
     date: "2026 May",
     published: "May 2026",
@@ -315,6 +335,7 @@ export const PAPERS = [
   {
     pmid: "41832308",
     title: "Letter to the editor: battle won but war lost for Barth syndrome patients",
+    headline: "A letter arguing a battle was won but the war lost for Barth patients",
     journal: "Therapeutic Innovation & Regulatory Science",
     date: "2026 May",
     published: "May 2026",
@@ -331,6 +352,7 @@ export const PAPERS = [
   {
     pmid: "41841200",
     title: "Deficient cardiolipin remodelling alters muscle fibre composition and neuromuscular connectivity in Barth syndrome",
+    headline: "Barth mice lose muscle fibers and nerve connections, not just energy",
     journal: "Journal of cachexia, sarcopenia and muscle",
     date: "2026 Apr",
     published: "April 2026",
@@ -348,6 +370,7 @@ export const PAPERS = [
   {
     pmid: "41823370",
     title: "Effects of cannabidiol on TAFAZZIN-deficient B-lymphoblastoid cells",
+    headline: "CBD partly restored growth and cardiolipin in immune cells from Barth patients",
     journal: "FASEB Journal",
     date: "2026 Mar 31",
     published: "March 31, 2026",
@@ -365,6 +388,7 @@ export const PAPERS = [
   {
     pmid: "41260682",
     title: "Elamipretide: the first cardiolipin-directed mitochondrial therapeutic for Barth syndrome approved under accelerated approval",
+    headline: "A review of elamipretide's approval, including the trial measures it missed",
     journal: "Drug Discoveries & Therapeutics",
     date: "2026 Jan 7",
     published: "January 7, 2026",
@@ -381,6 +405,7 @@ export const PAPERS = [
   {
     pmid: "41026397",
     title: "Correction to: granulopoietic dysregulation in a patient-tailored mouse model of Barth syndrome",
+    headline: "A correction to an earlier mouse study of low white cell counts",
     journal: "Stem Cell Reviews and Reports",
     date: "2026 Jan",
     published: "January 2026",
@@ -399,6 +424,7 @@ export const PAPERS = [
   {
     pmid: "41136741",
     title: "Adaptive mechanisms in pancreatic islets counteract mitochondrial dysfunction in Barth syndrome",
+    headline: "Insulin-making cells in Barth mice compensate for faulty mitochondria",
     journal: "Diabetologia",
     date: "2026 Jan",
     published: "January 2026",
@@ -416,6 +442,7 @@ export const PAPERS = [
   {
     pmid: "41778063",
     title: "Case report: deletion in the 5' untranslated region of TAFAZZIN in a boy with Barth syndrome",
+    headline: "A hidden gene deletion was missed by a boy's first genetic test",
     journal: "Frontiers in cardiovascular medicine",
     date: "2026",
     published: "2026",
@@ -433,6 +460,7 @@ export const PAPERS = [
   {
     pmid: "41345286",
     title: "Defective vascular smooth muscle cell tafazzin impairs mitochondrial function and promotes atherosclerosis",
+    headline: "Switching off tafazzin in artery wall cells sped up plaque build-up in mice",
     journal: "Nature Communications",
     date: "2025 Dec 4",
     published: "December 4, 2025",
@@ -450,6 +478,7 @@ export const PAPERS = [
   {
     pmid: "41268908",
     title: "Real-world disease burden and health care resource utilization for patients with Barth syndrome",
+    headline: "What Barth syndrome costs patients and the US health system",
     journal: "Journal of Medical Economics",
     date: "2025 Dec",
     published: "December 2025",
@@ -466,6 +495,7 @@ export const PAPERS = [
   {
     pmid: "41377346",
     title: "Letter to the editor: CRISPR-based gene editing for cardiac protection in Barth syndrome",
+    headline: "An opinion letter on using CRISPR gene editing to protect the Barth heart",
     journal: "Annals of Medicine and Surgery",
     date: "2025 Dec",
     published: "December 2025",
@@ -483,6 +513,7 @@ export const PAPERS = [
   {
     pmid: "41177130",
     title: "Barth syndrome: natural history in infants and young children",
+    headline: "How Barth syndrome unfolds from birth to age four, in 21 boys",
     journal: "Molecular Genetics and Metabolism",
     date: "2025 Dec",
     published: "December 2025",
@@ -499,6 +530,7 @@ export const PAPERS = [
   {
     pmid: "41278990",
     title: "Deficient cardiolipin remodeling alters muscle fiber composition and neuromuscular connectivity in Barth syndrome (preprint)",
+    headline: "Barth mice lose muscle fibers and nerve connections, not just energy (preprint version)",
     journal: "bioRxiv (preprint)",
     date: "2025 Nov 3",
     published: "November 3, 2025",
@@ -516,6 +548,7 @@ export const PAPERS = [
   {
     pmid: "41083823",
     title: "Integrated multi-omics mapping of mitochondrial dysfunction and substrate preference in Barth syndrome cardiac tissue",
+    headline: "Heart tissue from five Barth patients shows the disease differs from person to person",
     journal: "EMBO molecular medicine",
     date: "2025 Nov",
     published: "November 2025",
@@ -533,6 +566,7 @@ export const PAPERS = [
   {
     pmid: "40645388",
     title: "Cardiac pathology in a patient with a novel TAFAZZIN variant c.703del",
+    headline: "A newborn was given elamipretide while waiting for a heart transplant",
     journal: "Cardiovascular pathology",
     date: "2025 Nov-Dec",
     published: "November 2025",
@@ -549,6 +583,7 @@ export const PAPERS = [
   {
     pmid: "40762880",
     title: "Granulopoietic dysregulation in a patient-tailored mouse model of Barth syndrome",
+    headline: "Mice with a patient's exact mutation show the same up-and-down white cell problem",
     journal: "Stem cell reviews and reports",
     date: "2025 Oct",
     published: "October 2025",
@@ -566,6 +601,7 @@ export const PAPERS = [
   {
     pmid: "40903572",
     title: "Genetic suppression features ABHD18 as a Barth syndrome therapeutic target",
+    headline: "Switching off an enzyme called ABHD18 reduced illness and death in Barth mice",
     journal: "Nature",
     date: "2025 Sep",
     published: "September 2025",
@@ -582,6 +618,7 @@ export const PAPERS = [
   {
     pmid: "40816230",
     title: "Elamipretide in the management of Barth syndrome: current evidence and a case report",
+    headline: "A baby started on elamipretide after birth improved and was moved to inactive transplant status",
     journal: "Molecular genetics and metabolism",
     date: "2025 Sep-Oct",
     published: "September 2025",
@@ -598,6 +635,7 @@ export const PAPERS = [
   {
     pmid: "40603434",
     title: "Tafazzin-deficient zebrafish show mitochondrial and metabolic defects without myopathy",
+    headline: "Zebrafish without tafazzin show Barth chemistry but no heart or muscle disease",
     journal: "Scientific reports",
     date: "2025 Jul 2",
     published: "July 2, 2025",
@@ -615,6 +653,7 @@ export const PAPERS = [
   {
     pmid: "40626056",
     title: "Cardiac transplantation does not improve exercise tolerance, muscle mass, or substrate metabolism in Barth syndrome",
+    headline: "A heart transplant did not improve exercise capacity or muscle in Barth syndrome",
     journal: "JIMD reports",
     date: "2025 Jul",
     published: "July 2025",
@@ -632,6 +671,7 @@ export const PAPERS = [
   {
     pmid: "40542649",
     title: "Mitochonic acid 5 improves Barth syndrome myopathy in iPSC and Drosophila models",
+    headline: "An energy-boosting compound, MA-5, helped patient cells and Barth fruit flies",
     journal: "FASEB journal",
     date: "2025 Jun 30",
     published: "June 30, 2025",
@@ -649,6 +689,7 @@ export const PAPERS = [
   {
     pmid: "40331695",
     title: "Reproductive decision-making for Barth syndrome carriers: unexplored complexities",
+    headline: "How women who carry Barth syndrome make decisions about having children",
     journal: "Journal of genetic counseling",
     date: "2025 Jun",
     published: "June 2025",
@@ -666,6 +707,7 @@ export const PAPERS = [
   {
     pmid: "40555742",
     title: "Allogenic mitochondria transfer improves cardiac function in iPSC-derived cardiomyocytes from a patient with Barth syndrome",
+    headline: "Transferring healthy mitochondria into Barth heart cells improved them in a dish",
     journal: "Experimental & molecular medicine",
     date: "2025 Jun",
     published: "June 2025",
@@ -683,6 +725,7 @@ export const PAPERS = [
   {
     pmid: "40326536",
     title: "A murine model of Barth syndrome recapitulates human cardiac and skeletal muscle phenotypes",
+    headline: "A new Barth mouse that shows both heart and muscle disease and lives a normal lifespan",
     journal: "Disease models & mechanisms",
     date: "2025 May 1",
     published: "May 1, 2025",
@@ -700,6 +743,7 @@ export const PAPERS = [
   {
     pmid: "40281531",
     title: "Initial psychometric evaluation of the Barth Syndrome Symptom Assessment in a phase 2 study",
+    headline: "A first check that the Barth symptom questionnaire measures what it should",
     journal: "Orphanet Journal of Rare Diseases",
     date: "2025 Apr 25",
     published: "April 25, 2025",
@@ -717,6 +761,7 @@ export const PAPERS = [
   {
     pmid: "40313767",
     title: "Tafazzin-deficient zebrafish show mitochondrial and metabolic defects without myopathy",
+    headline: "Zebrafish without tafazzin show Barth chemistry but no heart or muscle disease (preprint version)",
     journal: "Research Square (preprint)",
     date: "2025 Apr 24",
     published: "April 24, 2025",
@@ -734,6 +779,7 @@ export const PAPERS = [
   {
     pmid: "40282425",
     title: "Barth syndrome: TAFAZZIN gene, cardiologic aspects, and mitochondrial studies — a narrative review",
+    headline: "A review of the TAFAZZIN gene and how Barth syndrome affects the heart",
     journal: "Genes",
     date: "2025 Apr 18",
     published: "April 18, 2025",
@@ -751,6 +797,7 @@ export const PAPERS = [
   {
     pmid: "39509858",
     title: "Rescue of mitochondrial dysfunction by altering extracellular matrix composition in Barth cardiac fibroblasts",
+    headline: "The scaffolding around Barth heart cells affects how well their mitochondria work",
     journal: "Biomaterials",
     date: "2025 Apr",
     published: "April 2025",
@@ -768,6 +815,7 @@ export const PAPERS = [
   {
     pmid: "40075507",
     title: "Health-related quality of life and family functioning in parents of children with Barth syndrome",
+    headline: "Parents of children with Barth syndrome report lower quality of life",
     journal: "Orphanet journal of rare diseases",
     date: "2025 Mar 12",
     published: "March 12, 2025",
@@ -785,6 +833,7 @@ export const PAPERS = [
   {
     pmid: "39979104",
     title: "Analysis of 21 cases of Barth syndrome in children",
+    headline: "Twenty-one boys with Barth syndrome in Beijing: symptoms, treatment and follow-up",
     journal: "Zhonghua er ke za zhi (Chinese journal of pediatrics)",
     date: "2025 Mar 2",
     published: "March 2, 2025",
@@ -801,6 +850,7 @@ export const PAPERS = [
   {
     pmid: "39962231",
     title: "Tafazzin regulates neutrophil maturation and inflammatory response",
+    headline: "Why neutrophil counts run low: the cells mature poorly and over-react",
     journal: "EMBO reports",
     date: "2025 Mar",
     published: "March 2025",
@@ -818,6 +868,7 @@ export const PAPERS = [
   {
     pmid: "39917770",
     title: "Expanded-access use of elamipretide in a newborn with Barth syndrome: a case report",
+    headline: "A newborn's heart function recovered after elamipretide plus standard heart medicines",
     journal: "European heart journal. Case reports",
     date: "2025 Feb",
     published: "February 2025",
@@ -835,6 +886,7 @@ export const PAPERS = [
   {
     pmid: "39757347",
     title: "Cranial, renal, and skeletal anomalies in a fetus with a pathogenic TAFAZZIN variant",
+    headline: "A fetus with a TAFAZZIN variant also had brain, kidney and skeletal anomalies",
     journal: "Prenatal diagnosis",
     date: "2025 Feb",
     published: "February 2025",
@@ -852,6 +904,7 @@ export const PAPERS = [
   {
     pmid: "39535077",
     title: "Stem cell models of TAFAZZIN deficiency reveal tissue-specific pathologies in Barth syndrome",
+    headline: "Why Barth syndrome hits the heart hard but largely spares the brain",
     journal: "Human molecular genetics",
     date: "2025 Jan 23",
     published: "January 23, 2025",
@@ -869,6 +922,7 @@ export const PAPERS = [
   {
     pmid: "40161853",
     title: "What can ATP content tell us about Barth syndrome muscle phenotypes?",
+    headline: "Is Barth syndrome really an energy shortage? The direct evidence is thin",
     journal: "Journal of Translational Genetics and Genomics",
     date: "2025",
     published: "2025",
@@ -886,6 +940,7 @@ export const PAPERS = [
   {
     pmid: "41425248",
     title: "Pharmacological increases in circulating ketones fail to alleviate cardiomyopathy in Tafazzin knockdown mice",
+    headline: "Raising ketone levels did not help the hearts of Barth mice",
     journal: "Journal of Pharmacy & Pharmaceutical Sciences",
     date: "2025",
     published: "2025",
@@ -903,6 +958,7 @@ export const PAPERS = [
   {
     pmid: "40901530",
     title: "A novel TAFAZZIN variant c.525_533del causing Barth syndrome and leading to heart transplantation",
+    headline: "A new TAFAZZIN variant in a boy who needed a heart transplant",
     journal: "Frontiers in Pediatrics",
     date: "2025",
     published: "2025",
@@ -920,6 +976,7 @@ export const PAPERS = [
   {
     pmid: "39769321",
     title: "Cell-penetrating peptide enhances tafazzin gene therapy in a mouse model of Barth syndrome",
+    headline: "A carrier tag made tafazzin gene therapy work better in mice",
     journal: "International journal of molecular sciences",
     date: "2024 Dec 18",
     published: "December 18, 2024",
@@ -937,6 +994,7 @@ export const PAPERS = [
   {
     pmid: "39281339",
     title: "ECG findings are poor predictors for adverse events and cardiac death in Barth syndrome",
+    headline: "ECG readings do not predict serious heart events in Barth syndrome",
     journal: "Progress in pediatric cardiology",
     date: "2024 Dec",
     published: "December 2024",
@@ -954,6 +1012,7 @@ export const PAPERS = [
   {
     pmid: "39728085",
     title: "The loss of tafazzin transacetylase activity is sufficient to drive testicular infertility",
+    headline: "Male mice with an inactive tafazzin enzyme are infertile; this has not been reported in patients",
     journal: "Journal of Developmental Biology",
     date: "2024 Nov 26",
     published: "November 26, 2024",
@@ -971,6 +1030,7 @@ export const PAPERS = [
   {
     pmid: "39532337",
     title: "Barth syndrome: a rare cause of cardiomyopathy in neonates",
+    headline: "A newborn with heart muscle disease and a previously unreported TAFAZZIN change",
     journal: "BMJ Case Reports",
     date: "2024 Nov 11",
     published: "November 11, 2024",
@@ -987,6 +1047,7 @@ export const PAPERS = [
   {
     pmid: "39404727",
     title: "Barth syndrome in an adult patient: an overview of the problem and case report",
+    headline: "An adult man with Barth syndrome whose heart disease changed character with age",
     journal: "Terapevticheskii Arkhiv",
     date: "2024 Sep 14",
     published: "September 14, 2024",
@@ -1003,6 +1064,7 @@ export const PAPERS = [
   {
     pmid: "39330214",
     title: "Correction: stimulating the sir2-spargel axis rescues exercise capacity in a Drosophila model",
+    headline: "A correction to an earlier fruit fly study on exercise capacity",
     journal: "Disease Models & Mechanisms",
     date: "2024 Sep 1",
     published: "September 1, 2024",
@@ -1021,6 +1083,7 @@ export const PAPERS = [
   {
     pmid: "39125771",
     title: "A patient-derived D75H point mutation in TAFAZZIN drives progressive cardiomyopathy in mice",
+    headline: "Mice with a patient's exact mutation develop heart failure gradually as they age",
     journal: "International Journal of Molecular Sciences",
     date: "2024 Jul 27",
     published: "July 27, 2024",
@@ -1038,6 +1101,7 @@ export const PAPERS = [
   {
     pmid: "38602181",
     title: "Long-term efficacy and safety of elamipretide in Barth syndrome: 168-week open-label extension of TAZPOWER",
+    headline: "Over three more years on elamipretide, walking distance kept improving",
     journal: "Genetics in medicine : official journal of the American College of Medical Genetics",
     date: "2024 Jul",
     published: "July 2024",
@@ -1054,6 +1118,7 @@ export const PAPERS = [
   {
     pmid: "38871974",
     title: "SS-31 treatment improves cardiac mitochondrial morphology and defective mitophagy in a Barth mouse model",
+    headline: "Elamipretide restored mitochondrial structure in the hearts of Barth mice",
     journal: "Scientific Reports",
     date: "2024 Jun 13",
     published: "June 13, 2024",
@@ -1072,6 +1137,7 @@ export const PAPERS = [
   {
     pmid: "38974772",
     title: "Dietary linoleic acid supplementation fails to rescue established cardiomyopathy in Barth syndrome",
+    headline: "Linoleic acid supplements did not reverse established heart disease in Barth mice",
     journal: "Journal of Molecular and Cellular Cardiology Plus",
     date: "2024 Jun",
     published: "June 2024",
@@ -1089,6 +1155,7 @@ export const PAPERS = [
   {
     pmid: "38769106",
     title: "Upregulation of the AMPK-FOXO1-PDK4 pathway reduces pyruvate dehydrogenase activity in tafazzin-deficient cells",
+    headline: "Why Barth cells struggle to burn sugar: a chain of signals switches a key enzyme off",
     journal: "Scientific Reports",
     date: "2024 May 20",
     published: "May 20, 2024",
@@ -1106,6 +1173,7 @@ export const PAPERS = [
   {
     pmid: "38746168",
     title: "Stem cell models of TAFAZZIN deficiency reveal tissue-specific pathologies in Barth syndrome",
+    headline: "Why Barth syndrome hits the heart hard but largely spares the brain (preprint version)",
     journal: "bioRxiv : the preprint server for biology",
     date: "2024 Apr 29",
     published: "April 29, 2024",
@@ -1123,6 +1191,7 @@ export const PAPERS = [
   {
     pmid: "38301889",
     title: "Decreased pyruvate dehydrogenase activity in tafazzin-deficient cells is caused by dysregulation of PDP1",
+    headline: "Mature cardiolipin is needed to switch a sugar-burning enzyme back on",
     journal: "Journal of Biological Chemistry",
     date: "2024 Mar",
     published: "March 2024",
@@ -1140,6 +1209,7 @@ export const PAPERS = [
   {
     pmid: "38352304",
     title: "Upregulation of the AMPK-FOXO1-PDK4 pathway reduces pyruvate dehydrogenase activity in tafazzin-deficient cells",
+    headline: "Why Barth cells struggle to burn sugar (preprint version)",
     journal: "bioRxiv : the preprint server for biology",
     date: "2024 Feb 4",
     published: "February 4, 2024",
@@ -1157,6 +1227,7 @@ export const PAPERS = [
   {
     pmid: "37935981",
     title: "Tafazzin mediates tamoxifen resistance by regulating phospholipid composition in ER-positive breast cancer",
+    headline: "Not about Barth syndrome: tafazzin and tamoxifen resistance in breast cancer cells",
     journal: "Cancer gene therapy",
     date: "2024 Jan",
     published: "January 2024",
@@ -1173,6 +1244,7 @@ export const PAPERS = [
   {
     pmid: "39086433",
     title: "Tafazzin deficiency causes substantial remodeling in the lipidome of a mouse model of Barth syndrome cardiomyopathy",
+    headline: "Barth mouse hearts differ in many fats, not only cardiolipin, even before they fail",
     journal: "Frontiers in molecular medicine",
     date: "2024",
     published: "2024",
@@ -1190,6 +1262,7 @@ export const PAPERS = [
   {
     pmid: "39372601",
     title: "Reduced protein kinase C delta complex in mitochondria and elevated creatine uptake in Barth syndrome B lymphoblasts",
+    headline: "Barth immune cells are missing an energy-control assembly and take up more creatine",
     journal: "Journal of translational genetics and genomics",
     date: "2024",
     published: "2024",
@@ -1207,6 +1280,7 @@ export const PAPERS = [
   {
     pmid: "39669625",
     title: "Expanded-access use of elamipretide in a critically ill patient with Barth syndrome",
+    headline: "Elamipretide given to a critically ill patient with Barth syndrome",
     journal: "Genetics in medicine open",
     date: "2024",
     published: "2024",
@@ -1224,6 +1298,7 @@ export const PAPERS = [
   {
     pmid: "39309604",
     title: "Case report: a Chinese child with Barth syndrome caused by a novel TAFAZZIN mutation",
+    headline: "A newborn in China with a metabolic crisis and a previously unreported TAFAZZIN change",
     journal: "Frontiers in cardiovascular medicine",
     date: "2024",
     published: "2024",
@@ -1241,6 +1316,7 @@ export const PAPERS = [
   {
     pmid: "37721533",
     title: "Cardiolipin deficiency destabilizes the mitochondrial magnesium channel MRS2 in Barth syndrome",
+    headline: "Barth mitochondria run low on magnesium because its entry channel breaks down",
     journal: "Human molecular genetics",
     date: "2023 Dec 1",
     published: "December 1, 2023",
@@ -1257,6 +1333,7 @@ export const PAPERS = [
   {
     pmid: "37996701",
     title: "Anomalous peroxidase activity of cytochrome c as the primary pathogenic target in Barth syndrome",
+    headline: "A proposal that an abnormal protein and fat complex starts the damage in Barth syndrome",
     journal: "Nature metabolism",
     date: "2023 Dec",
     published: "December 2023",
@@ -1274,6 +1351,7 @@ export const PAPERS = [
   {
     pmid: "37549445",
     title: "FGF21 and GDF15 are elevated in Barth syndrome and correlate with important clinical measures",
+    headline: "Two blood proteins are raised in Barth syndrome and track with heart strain",
     journal: "Molecular genetics and metabolism",
     date: "2023 Nov",
     published: "November 2023",
@@ -1290,6 +1368,7 @@ export const PAPERS = [
   {
     pmid: "37759637",
     title: "Phenotypic characterization of female carrier mice heterozygous for tafazzin deletion",
+    headline: "Female carrier mice show small changes as they age",
     journal: "Biology",
     date: "2023 Sep 14",
     published: "September 14, 2023",
@@ -1307,6 +1386,7 @@ export const PAPERS = [
   {
     pmid: "37511352",
     title: "Single cell transcriptomic analysis in a mouse model of Barth syndrome reveals cell-specific alterations",
+    headline: "Which heart cell types are most disturbed in Barth mice",
     journal: "International journal of molecular sciences",
     date: "2023 Jul 18",
     published: "July 18, 2023",
@@ -1324,6 +1404,7 @@ export const PAPERS = [
   {
     pmid: "37186429",
     title: "A case of infantile Barth syndrome with severe heart failure: importance of splicing variants in TAZ",
+    headline: "A gene change that looked minor turned out to be far more damaging",
     journal: "Molecular genetics & genomic medicine",
     date: "2023 Jul",
     published: "July 2023",
@@ -1341,6 +1422,7 @@ export const PAPERS = [
   {
     pmid: "36917259",
     title: "Genetic modifiers modulate phenotypic expression of tafazzin deficiency in a mouse model of Barth syndrome",
+    headline: "Other genes can soften or worsen Barth syndrome in mice with the same fault",
     journal: "Human molecular genetics",
     date: "2023 Jun 5",
     published: "June 5, 2023",
@@ -1358,6 +1440,7 @@ export const PAPERS = [
   {
     pmid: "37237543",
     title: "Reduced CXCL1 mRNA expression in Pseudomonas aeruginosa-treated Barth syndrome B lymphoblasts",
+    headline: "Barth immune cells send a much weaker signal calling neutrophils to an infection",
     journal: "Biology",
     date: "2023 May 16",
     published: "May 16, 2023",
@@ -1375,6 +1458,7 @@ export const PAPERS = [
   {
     pmid: "37041653",
     title: "Identifying responders to elamipretide in Barth syndrome using hierarchical clustering of time series data",
+    headline: "Wearable-device data may identify who responds to elamipretide",
     journal: "Orphanet journal of rare diseases",
     date: "2023 Apr 11",
     published: "April 11, 2023",
@@ -1392,6 +1476,7 @@ export const PAPERS = [
   {
     pmid: "37325898",
     title: "Temporal evolution of the heart failure phenotype in Barth syndrome and treatment with elamipretide",
+    headline: "A review of how the Barth heart changes with age, and where elamipretide fits",
     journal: "Future cardiology",
     date: "2023 Mar",
     published: "March 2023",
@@ -1408,6 +1493,7 @@ export const PAPERS = [
   {
     pmid: "36184828",
     title: "Myelodysplastic syndrome in a patient with Barth syndrome (3-methylglutaconic aciduria type II)",
+    headline: "A patient with Barth syndrome who also had a bone marrow disorder",
     journal: "Pediatric blood & cancer",
     date: "2023 Mar",
     published: "March 2023",
@@ -1424,6 +1510,7 @@ export const PAPERS = [
   {
     pmid: "36831174",
     title: "Phenotypic characterization of male tafazzin-knockout mice at 3, 6, and 12 months of age",
+    headline: "How mice without tafazzin fare at 3, 6 and 12 months",
     journal: "Biomedicines",
     date: "2023 Feb 20",
     published: "February 20, 2023",
@@ -1441,6 +1528,7 @@ export const PAPERS = [
   {
     pmid: "36628843",
     title: "Tafazzin and DNASE1L1 transcripts and X chromosome sequencing to evaluate TAZ mosaicism in a Barth syndrome family",
+    headline: "Testing whether a family's TAZ variant differs from tissue to tissue",
     journal: "Mutation research",
     date: "2023 Jan-Jun",
     published: "January 2023",
@@ -1457,6 +1545,7 @@ export const PAPERS = [
   {
     pmid: "38187035",
     title: "Impact of raising children with Barth syndrome on parental quality of life: the PedsQL Family Impact Module",
+    headline: "A questionnaire that measures the burden on parents of children with Barth syndrome",
     journal: "Occupational therapy international",
     date: "2023",
     published: "2023",
@@ -1474,6 +1563,7 @@ export const PAPERS = [
   {
     pmid: "37654687",
     title: "Case report: variability in clinical features as a potential pitfall for diagnosing Barth syndrome",
+    headline: "Two cousins, one mutation: one diagnosed as a baby, the other at 33",
     journal: "Frontiers in pediatrics",
     date: "2023",
     published: "2023",
@@ -1491,6 +1581,7 @@ export const PAPERS = [
   {
     pmid: "37756350",
     title: "A panel of Drosophila TAFAZZIN mutants in distinct genetic backgrounds as a resource for therapeutic testing",
+    headline: "The same treatment helped some Barth fruit flies and not others, depending on their genetics",
     journal: "PloS one",
     date: "2023",
     published: "2023",
@@ -1508,6 +1599,7 @@ export const PAPERS = [
   {
     pmid: "36547445",
     title: "Barth syndrome: psychosocial impact and quality of life assessment",
+    headline: "Patients and caregivers can disagree about how quality of life is changing",
     journal: "Journal of cardiovascular development and disease",
     date: "2022 Dec 9",
     published: "December 9, 2022",
@@ -1525,6 +1617,7 @@ export const PAPERS = [
   {
     pmid: "36129532",
     title: "Tafazzin deficiency blunts activation of mouse B lymphocytes",
+    headline: "Antibody-making immune cells respond weakly in Barth mice",
     journal: "Cell and tissue research",
     date: "2022 Dec",
     published: "December 2022",
@@ -1541,6 +1634,7 @@ export const PAPERS = [
   {
     pmid: "36400945",
     title: "Beneficial effects of SS-31 peptide on cardiac mitochondrial dysfunction in tafazzin knockdown mice",
+    headline: "Elamipretide improved heart mitochondria in Barth mice without changing the cardiolipin marker",
     journal: "Scientific reports",
     date: "2022 Nov 18",
     published: "November 18, 2022",
@@ -1558,6 +1652,7 @@ export const PAPERS = [
   {
     pmid: "36107830",
     title: "Stimulating the sir2-spargel axis rescues exercise capacity and mitochondrial respiration in a Drosophila model of Barth syndrome",
+    headline: "A vitamin B3 form restored exercise capacity in Barth fruit flies",
     journal: "Disease models & mechanisms",
     date: "2022 Oct 1",
     published: "October 1, 2022",
@@ -1575,6 +1670,7 @@ export const PAPERS = [
   {
     pmid: "36056411",
     title: "Natural history comparison study to assess the efficacy of elamipretide in Barth syndrome",
+    headline: "People on elamipretide walked further than matched untreated patients",
     journal: "Orphanet journal of rare diseases",
     date: "2022 Sep 2",
     published: "September 2, 2022",
@@ -1592,6 +1688,7 @@ export const PAPERS = [
   {
     pmid: "34985382",
     title: "Restoration of mitophagy ameliorates cardiomyopathy in Barth syndrome",
+    headline: "Restoring the recycling of worn-out mitochondria eased heart disease in Barth mice",
     journal: "Autophagy",
     date: "2022 Sep",
     published: "September 2022",
@@ -1609,6 +1706,7 @@ export const PAPERS = [
   {
     pmid: "34623544",
     title: "Elamipretide for Barth syndrome cardiomyopathy: gradual rebuilding of a failed power grid",
+    headline: "A review of how elamipretide may gradually rebuild the failing Barth heart",
     journal: "Heart failure reviews",
     date: "2022 Sep",
     published: "September 2022",
@@ -1626,6 +1724,7 @@ export const PAPERS = [
   {
     pmid: "35816277",
     title: "Tafazzin deficiency in mouse mesenchymal stem cells reprograms activated B cells toward immunosuppressive states",
+    headline: "Support cells lacking tafazzin dampen antibody-making cells in mice",
     journal: "FASEB journal",
     date: "2022 Aug",
     published: "August 2022",
@@ -1643,6 +1742,7 @@ export const PAPERS = [
   {
     pmid: "35238957",
     title: "Longitudinal study of cardiac risk factors predicting outcome in Barth syndrome",
+    headline: "Fifteen years of heart tracking: about a quarter went on to cardiac death or transplant",
     journal: "Pediatric cardiology",
     date: "2022 Aug",
     published: "August 2022",
@@ -1660,6 +1760,7 @@ export const PAPERS = [
   {
     pmid: "35732368",
     title: "Hypogammaglobulinaemia and B cell lymphopaenia in Barth syndrome",
+    headline: "A baby with Barth syndrome who also had low antibodies and low B cells",
     journal: "BMJ case reports",
     date: "2022 Jun 22",
     published: "June 22, 2022",
@@ -1677,6 +1778,7 @@ export const PAPERS = [
   {
     pmid: "35676289",
     title: "N-oleoylethanolamide treatment of tafazzin-deficient lymphoblasts improves cell growth and mitochondrial morphology",
+    headline: "A natural fat signal partly restored growth in Barth patient cells without fixing cardiolipin",
     journal: "Scientific reports",
     date: "2022 Jun 8",
     published: "June 8, 2022",
@@ -1694,6 +1796,7 @@ export const PAPERS = [
   {
     pmid: "34979560",
     title: "A new mouse model of Barth syndrome neutropenia links TAFAZZIN loss to ER stress-induced cell death",
+    headline: "Neutrophils in Barth mice developed normally, a null result on the obvious explanation",
     journal: "Blood advances",
     date: "2022 Apr 26",
     published: "April 26, 2022",
@@ -1711,6 +1814,7 @@ export const PAPERS = [
   {
     pmid: "35418665",
     title: "Impaired surface marker expression in EBV-transformed lymphoblasts from Barth syndrome patients",
+    headline: "A caution: lab-grown immune cell lines may not reflect real immune behavior in Barth syndrome",
     journal: "Scientific reports",
     date: "2022 Apr 13",
     published: "April 13, 2022",
@@ -1728,6 +1832,7 @@ export const PAPERS = [
   {
     pmid: "35456462",
     title: "Barth syndrome cardiomyopathy: an update",
+    headline: "A review of four decades of work on the Barth heart",
     journal: "Genes",
     date: "2022 Apr 8",
     published: "April 8, 2022",
@@ -1745,6 +1850,7 @@ export const PAPERS = [
   {
     pmid: "35404345",
     title: "Fingerprinting cardiolipin in leukocytes by mass spectrometry for rapid diagnosis of Barth syndrome",
+    headline: "A two-hour test for diagnosing Barth syndrome from 1 mL of blood",
     journal: "Journal of visualized experiments : JoVE",
     date: "2022 Mar 23",
     published: "March 23, 2022",
@@ -1761,6 +1867,7 @@ export const PAPERS = [
   {
     pmid: "35281665",
     title: "Extended recovery of cardiac function after severe infantile cardiomyopathy presentation of Barth syndrome",
+    headline: "Five boys with severe infant heart failure recovered and stayed well on standard treatment",
     journal: "JIMD reports",
     date: "2022 Mar",
     published: "March 2022",
@@ -1778,6 +1885,7 @@ export const PAPERS = [
   {
     pmid: "34494107",
     title: "MCU-complex-mediated mitochondrial calcium signaling is impaired in Barth syndrome",
+    headline: "Calcium signaling into mitochondria is impaired in Barth syndrome",
     journal: "Human molecular genetics",
     date: "2022 Feb 3",
     published: "February 3, 2022",
@@ -1795,6 +1903,7 @@ export const PAPERS = [
   {
     pmid: "35104856",
     title: "Fine-tuning 3-methylglutaconic aciduria cutoffs for a patient with infantile-onset Barth syndrome",
+    headline: "Adjusting the lab cutoffs for a urine marker in one infant with Barth syndrome",
     journal: "Clinical chemistry",
     date: "2022 Feb 1",
     published: "February 1, 2022",
@@ -1811,6 +1920,7 @@ export const PAPERS = [
   {
     pmid: "34494285",
     title: "The lipid environment modulates cardiolipin and phospholipid make-up in normal and tafazzin-deficient cells",
+    headline: "The fats around a cell change what the Barth cardiolipin fingerprint looks like",
     journal: "Journal of inherited metabolic disease",
     date: "2022 Jan",
     published: "January 2022",
@@ -1827,6 +1937,7 @@ export const PAPERS = [
   {
     pmid: "37180415",
     title: "Quality of life in Barth syndrome",
+    headline: "Quality of life in Barth syndrome suffers most at school and in physical activity",
     journal: "Therapeutic advances in rare disease",
     date: "2022 Jan-Dec",
     published: "January 2022",
@@ -1844,6 +1955,7 @@ export const PAPERS = [
   {
     pmid: "34423473",
     title: "Mechano-energetic aspects of Barth syndrome",
+    headline: "A review of how cardiolipin shortage disrupts the heart's energy supply",
     journal: "Journal of inherited metabolic disease",
     date: "2022 Jan",
     published: "January 2022",
@@ -1860,6 +1972,7 @@ export const PAPERS = [
   {
     pmid: "34821394",
     title: "Long-chain fatty acid oxidation and complex I deficiencies distinguish Barth syndrome from idiopathic pediatric cardiomyopathy",
+    headline: "What sets Barth heart tissue apart from other childhood cardiomyopathy",
     journal: "Journal of inherited metabolic disease",
     date: "2022 Jan",
     published: "January 2022",
@@ -1876,6 +1989,7 @@ export const PAPERS = [
   {
     pmid: "34655242",
     title: "Interplay between cardiolipin and plasmalogens in Barth syndrome",
+    headline: "A review linking cardiolipin to a second family of fats, plasmalogens",
     journal: "Journal of inherited metabolic disease",
     date: "2022 Jan",
     published: "January 2022",
@@ -1892,6 +2006,7 @@ export const PAPERS = [
   {
     pmid: "34713454",
     title: "Current and future treatment approaches for Barth syndrome",
+    headline: "A review of how Barth syndrome was treated as of 2022, and what was in development",
     journal: "Journal of inherited metabolic disease",
     date: "2022 Jan",
     published: "January 2022",
@@ -1908,6 +2023,7 @@ export const PAPERS = [
   {
     pmid: "34355402",
     title: "Clinical presentation and natural history of Barth syndrome: an overview",
+    headline: "An overview of how Barth syndrome presents and changes over time",
     journal: "Journal of inherited metabolic disease",
     date: "2022 Jan",
     published: "January 2022",
@@ -1924,6 +2040,7 @@ export const PAPERS = [
   {
     pmid: "34626131",
     title: "Cardiolipin function in yeast and the lessons learned for Barth syndrome",
+    headline: "What baker's yeast has taught researchers about cardiolipin and Barth syndrome",
     journal: "Journal of inherited metabolic disease",
     date: "2022 Jan",
     published: "January 2022",
@@ -1941,6 +2058,7 @@ export const PAPERS = [
   {
     pmid: "34864056",
     title: "Blocking phosphatidylglycerol degradation in cardiolipin-remodeling-defective yeast gives a new Barth syndrome model",
+    headline: "A new yeast model that more closely resembles human Barth cells",
     journal: "The Journal of biological chemistry",
     date: "2022 Jan",
     published: "January 2022",
@@ -1958,6 +2076,7 @@ export const PAPERS = [
   {
     pmid: "34382226",
     title: "An improved blood spot test for diagnosing Barth syndrome using the MLCL/CL ratio",
+    headline: "An improved blood spot test gives a firmer Barth diagnosis faster",
     journal: "Journal of inherited metabolic disease",
     date: "2022 Jan",
     published: "January 2022",
@@ -1975,6 +2094,7 @@ export const PAPERS = [
   {
     pmid: "34611930",
     title: "A simple mechanistic explanation for Barth syndrome and cardiolipin remodeling",
+    headline: "One idea to explain Barth syndrome: cardiolipin relieves crowding in the mitochondrial membrane",
     journal: "Journal of inherited metabolic disease",
     date: "2022 Jan",
     published: "January 2022",
@@ -1991,6 +2111,7 @@ export const PAPERS = [
   {
     pmid: "36211560",
     title: "Stimulating heart pyruvate dehydrogenase fails to relieve cardiac abnormalities in a Barth syndrome mouse model",
+    headline: "Pushing the heart to burn more sugar did not help Barth mice",
     journal: "Frontiers in cardiovascular medicine",
     date: "2022",
     published: "2022",
@@ -2008,6 +2129,7 @@ export const PAPERS = [
   {
     pmid: "36440345",
     title: "Prenatal case report of Barth syndrome caused by a novel TAFAZZIN mutation",
+    headline: "A fetus with heart problems and a previously unreported TAFAZZIN change",
     journal: "Frontiers in pediatrics",
     date: "2022",
     published: "2022",
@@ -2025,6 +2147,7 @@ export const PAPERS = [
   {
     pmid: "36035919",
     title: "Myocardial disturbances of intermediary metabolism in Barth syndrome",
+    headline: "A review of how the Barth heart handles each of its fuels",
     journal: "Frontiers in cardiovascular medicine",
     date: "2022",
     published: "2022",
@@ -2042,6 +2165,7 @@ export const PAPERS = [
   {
     pmid: "35693555",
     title: "Cardiolipin remodeling, lipid oxidation and Barth syndrome: current knowledge",
+    headline: "A review of why cardiolipin is both useful and vulnerable to damage",
     journal: "Frontiers in molecular biosciences",
     date: "2022",
     published: "2022",

@@ -216,6 +216,24 @@
   text-wrap: balance;
 }
 
+// The heading is a lay restatement, so tighten it to the paper's real title,
+// which sits directly beneath in a quieter voice.
+.entryTitle:has(+ .origTitle) { margin-bottom: 3px; }
+
+.origTitle {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  margin: 0 0 8px;
+  max-width: none;
+}
+
+.origLabel {
+  @include m.label(9px, .12em);
+  color: var(--ink-faint);
+  margin-right: 4px;
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;
@@ -282,15 +300,6 @@
   line-height: 1.6;
   color: var(--ink-faint);
   max-width: none;
-}
-
-// The rail carries this page's title, so the 44px figure treatment that suits a
-// count is too heavy for words. Sized down and allowed to wrap.
-.railTitle {
-  font-size: 27px;
-  line-height: 1.12;
-  letter-spacing: -.02em;
-  text-wrap: balance;
 }
 
 // Publication date, led with so it is scannable down the column.
@@ -459,4 +468,59 @@
   @include m.mono(11px);
   color: var(--ink-faint);
   white-space: nowrap;
+}
+
+// ─── author filter in the rail ──────────────────────────────────────────────
+
+// The type-ahead over every author. Smaller than the rail's main search so the
+// two do not read as the same control.
+.authorFind {
+  width: 100%;
+  font-family: inherit;
+  font-size: 13px;
+  padding: 7px 10px;
+  margin: 2px 0 4px;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--ink);
+  outline: none;
+
+  &:focus {
+    border-color: var(--accent);
+    box-shadow: inset 0 0 0 1px var(--accent);
+  }
+}
+
+.authorAll {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--ink-faint);
+
+  &:hover { color: var(--accent); }
+}
+
+// One line under a facet heading saying what the facet means.
+.facetNote {
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--ink-faint);
+  margin: 0 0 6px;
+}
+
+// The lab head named on an entry: reads as part of the citation, acts as a filter.
+.labBtn {
+  @include m.bare-button;
+  @include m.focus-ring;
+  font: inherit;
+  font-weight: 700;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+
+  &:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
 }

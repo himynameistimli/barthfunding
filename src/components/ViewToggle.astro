@@ -1,20 +1,19 @@
 ---
-// Switch between the two views of the same dataset. `view` is "index" | "calendar".
+// The site's section nav, listed under the brand in the rail.
+// `view` is "index" | "calendar" | "research" | undefined; undefined on pages
+// that belong to none of them, where every row is a plain link.
 import s from "../styles/app.module.scss";
 
 const { view } = Astro.props;
 
 const VIEWS = [
-  { key: "index", href: "/", label: "Index" },
-  { key: "calendar", href: "/calendar/", label: "Calendar" }
+  { key: "index", href: "/", label: "List" },
+  { key: "calendar", href: "/calendar/", label: "Calendar" },
+  { key: "research", href: "/research/", label: "Research Briefs" }
 ];
 ---
-<div class={s.viewToggle} role="group" aria-label="View">
+<nav class={s.viewNav} aria-label="Sections">
   {VIEWS.map(v => (
-    v.key === view ? (
-      <span class={`${s.viewOpt} ${s.viewOptOn}`} aria-current="page">{v.label}</span>
-    ) : (
-      <a class={s.viewOpt} href={v.href}>{v.label}</a>
-    )
+    <a class={s.viewOpt} href={v.href} aria-current={v.key === view ? "page" : undefined}>{v.label}</a>
   ))}
-</div>
+</nav>

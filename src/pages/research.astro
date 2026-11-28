@@ -24,6 +24,28 @@ const years = [...new Set(PAPERS.map(p => p.year))].sort((x, y) => y - x);
 const yearFacets = years.map(y => ({ year: y, n: PAPERS.filter(p => p.year === y).length }));
 const byYear = years.map(y => ({ year: y, papers: PAPERS.filter(p => p.year === y) }));
 
+// Lab-head facet. The head of the lab is conventionally listed last, not first,
+// so the byline ("Gur et al.") hides them. Take the last-listed author as the
+// lab head and offer everyone who holds that position on two or more papers.
+const labOf = p => (p.authorList || []).at(-1) || "";
+const labCounts = new Map();
+for (const p of PAPERS) {
+  const lab = labOf(p);
+  if (lab) labCounts.set(lab, (labCounts.get(lab) || 0) + 1);
+}
+const labFacets = [...labCounts.entries()]
+  .map(([name, n]) => ({ name, n }))
+  .filter(x => x.n >= 2)
+  .sort((x, y) => y.n - x.n || x.name.localeCompare(y.name));
+
+// Author facet. Several hundred people are credited, far too many to list, so
+// the rail offers a type-ahead over every name, in any position on the paper.
+const authorCounts = new Map();
+for (const p of PAPERS) {
+  for (const name of p.authorList || []) authorCounts.set(name, (authorCounts.get(name) || 0) + 1);
+}
+const authorNames = [...authorCounts.keys()].sort((x, y) => x.localeCompare(y, "en", { sensitivity: "base" }));
+
 const span = `${Math.min(...years)}-${Math.max(...years)}`;
 const SUBTITLE = "Every peer-reviewed paper and preprint on Barth syndrome and tafazzin since 2022, in plain English, with the stage of evidence stated plainly.";
 
@@ -60,10 +82,11 @@ const jsonLd = [
 >
   <div class={a.shell}>
     <Rail
-      headline="Research index"
+      view="research"
+      headline="Research Briefs"
       headlineNote={SUBTITLE}
       headlineTag="h1"
-      headlineClass={rs.railTitle}
+      headlineClass={a.railTitle}
       lastUpdated={LAST_REVIEWED_LABEL}
       footNote="Summaries are reading aids, not medical advice."
       searchPlaceholder="Search titles and summaries…"
@@ -98,6 +121,25 @@ const jsonLd = [
             ))}
           </div>
         </div>
+        <div>
+          <div class={a.railHead}>Lab head</div>
+          <p class={rs.facetNote}>The last-listed author, who by convention runs the lab.</p>
+          <div class={a.railList} id="lab-filters">
+            <button class={a.railBtn} type="button" data-lab="" aria-pressed="true">All labs <span class={a.n}>{PAPERS.length}</span></button>
+            {labFacets.map(x => (
+              <button class={a.railBtn} type="button" data-lab={x.name} aria-pressed="false">{x.name} <span class={a.n}>{x.n}</span></button>
+            ))}
+          </div>
+        </div>
+        <div>
+          <div class={a.railHead}>Author</div>
+          <p class={rs.facetNote}>Anyone credited, in any position.</p>
+          <input type="search" id="author-q" class={rs.authorFind} list="author-names" placeholder="Type a name…" aria-label="Filter by author" autocomplete="off" />
+          <datalist id="author-names">
+            {authorNames.map(n => <option value={n} />)}
+          </datalist>
+          <a class={rs.authorAll} href="/research/authors/">All {authorNames.length} authors, A to Z</a>
+        </div>
       </Fragment>
     </Rail>
 
@@ -110,18 +152,23 @@ const jsonLd = [
         <section class={rs.yearGroup} data-year-group={String(g.year)}>
           <h2 class={rs.yearHead}>{g.year} <span class={rs.yearCount}>{g.papers.length} {g.papers.length === 1 ? "paper" : "papers"}</span></h2>
           {g.papers.map(p => (
-            <article class={rs.entry} data-lane={p.lane} data-tier={String(p.tier)} data-year={String(p.year)} id={`p${p.pmid}`}>
+            <article class={rs.entry} data-lane={p.lane} data-tier={String(p.tier)} data-year={String(p.year)} data-authors={(p.authorList || []).join("|")} data-lab={labOf(p)} id={`p${p.pmid}`}>
               <p class={rs.published}>
                 {p.published}
                 {p.dateNote && <span class={rs.dateNote}>{p.dateNote}</span>}
               </p>
-              <h3 class={rs.entryTitle}>{p.title}</h3>
+              <h3 class={rs.entryTitle}>{p.headline || p.title}</h3>
+              {p.headline && <p class={rs.origTitle}><span class={rs.origLabel}>Published as</span> {p.title}</p>}
               <p class={rs.meta}>
                 <span class={`${rs.tagStage} ${TIER_CLS[p.tier]}`} title={`Evidence rung: ${TIER_LABEL[p.tier]}`}>{p.stage}</span>
                 <span class={rs.tagLane}>{p.lane}</span>
               </p>
               <p class={rs.cite}>
-                <span class={rs.authors}>{p.authors}</span> &middot; {p.journal} &middot;{" "}
+                <span class={rs.authors} title={(p.authorList || []).join(", ")}>{p.authors}</span>
+                {(p.authorList || []).length > 1 && (
+                  <Fragment> &middot; lab head <button class={rs.labBtn} type="button" data-set-lab={labOf(p)} title={`Last-listed author. Show every paper from ${labOf(p)}'s lab`}>{labOf(p)}</button></Fragment>
+                )}
+                {" "}&middot; {p.journal} &middot;{" "}
                 <a href={`https://pubmed.ncbi.nlm.nih.gov/${p.pmid}/`} target="_blank" rel="noopener">PMID {p.pmid}</a>
                 {p.doi && <Fragment> &middot; <a href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener">doi</a></Fragment>}
                 {p.pmc && <Fragment> &middot; <a class={rs.ft} href={`https://pmc.ncbi.nlm.nih.gov/articles/${p.pmc}/`} target="_blank" rel="noopener">free full text</a></Fragment>}
@@ -171,16 +218,31 @@ const jsonLd = [
 
   // Searchable text, built once. Entry text is static, so this never goes stale.
   const haystack = new Map(entries.map(el => [el, (el.textContent || "").toLowerCase()]));
-  const state: Record<string, string> = { tier: "", lane: "", year: "" };
+  const state: Record<string, string> = { tier: "", lane: "", year: "", lab: "" };
+
+  // Author filter. The box holds the whole state: a full name from the list
+  // matches that person exactly, anything else matches any name containing it,
+  // so "vernon" finds both "Vernon HJ" and "Vernon H".
+  const authorQ = document.getElementById("author-q") as HTMLInputElement | null;
+  const labBox = document.getElementById("lab-filters");
+  const authorsOf = new Map(
+    entries.map(el => [el, (el.dataset.authors || "").toLowerCase().split("|").filter(Boolean)])
+  );
+  const knownAuthors = new Set(Array.from(authorsOf.values()).flat());
 
   function apply() {
     const term = (q?.value || "").trim().toLowerCase();
+    const who = (authorQ?.value || "").trim().toLowerCase();
+    const exact = knownAuthors.has(who);
     let shown = 0;
     for (const el of entries) {
+      const names = authorsOf.get(el) || [];
       const ok =
+        (!who || (exact ? names.includes(who) : names.some(n => n.includes(who)))) &&
         (!state.tier || el.dataset.tier === state.tier) &&
         (!state.lane || el.dataset.lane === state.lane) &&
         (!state.year || el.dataset.year === state.year) &&
+        (!state.lab || el.dataset.lab === state.lab) &&
         (!term || (haystack.get(el) || "").includes(term));
       el.hidden = !ok;
       if (ok) shown++;
@@ -194,6 +256,39 @@ const jsonLd = [
         shown === entries.length ? `${entries.length} papers` : `${shown} of ${entries.length} papers`;
     }
     if (empty) empty.hidden = shown !== 0;
+
+    syncLab();
+    // Keep both in the address so a filtered list can be linked to.
+    const url = new URL(location.href);
+    if (who) url.searchParams.set("author", authorQ!.value.trim());
+    else url.searchParams.delete("author");
+    if (state.lab) url.searchParams.set("lab", state.lab);
+    else url.searchParams.delete("lab");
+    history.replaceState(null, "", url);
+  }
+
+  // The rail lists only the labs with two or more papers, but a lab can be
+  // picked from any entry. One picked that way gets a row of its own so the
+  // rail always shows what is filtering the list.
+  function syncLab() {
+    if (!labBox) return;
+    let listed = false;
+    labBox.querySelectorAll<HTMLElement>("button").forEach(b => {
+      if (b.id === "lab-picked") return;
+      const on = (b.dataset.lab || "") === state.lab;
+      if (on && state.lab) listed = true;
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    let picked = document.getElementById("lab-picked");
+    if (!state.lab || listed) { picked?.remove(); return; }
+    if (!picked) {
+      picked = labBox.querySelector("button")!.cloneNode(false) as HTMLElement;
+      picked.id = "lab-picked";
+      labBox.querySelector("button")!.after(picked);
+    }
+    picked.dataset.lab = state.lab;
+    picked.textContent = state.lab;
+    picked.setAttribute("aria-pressed", "true");
   }
 
   function bind(id: string, key: string) {
@@ -214,5 +309,24 @@ const jsonLd = [
   bind("lane-filters", "lane");
   bind("year-filters", "year");
   q?.addEventListener("input", apply);
+  authorQ?.addEventListener("input", apply);
+  labBox?.addEventListener("click", e => {
+    const b = (e.target as HTMLElement).closest("button") as HTMLElement | null;
+    if (!b) return;
+    state.lab = b.dataset.lab || "";
+    apply();
+  });
+  // The lab head named on an entry filters the list to that lab.
+  document.getElementById("rlist")?.addEventListener("click", e => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>("[data-set-lab]");
+    if (!b) return;
+    state.lab = b.dataset.setLab || "";
+    apply();
+    window.scrollTo({ top: 0 });
+  });
+  // /research/?author=Name (as the author index links here) and ?lab=Name.
+  const params = new URLSearchParams(location.search);
+  if (params.get("author") && authorQ) authorQ.value = params.get("author")!;
+  state.lab = params.get("lab") || "";
   apply();
 </script>

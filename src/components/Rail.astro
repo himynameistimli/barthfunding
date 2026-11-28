@@ -4,11 +4,11 @@ import ViewToggle from "./ViewToggle.astro";
 import { LAST_UPDATED } from "../data/programs.mjs";
 
 // headlineNote defaults to the index's award-total explainer; other pages that
-// set a headline should pass their own.
+// set a headline should pass their own. An array renders one paragraph each.
 // A page may supply its own facet groups through the `filters` slot; without it
 // the funding index's five groups render and its own script fills them.
-// `view` is "index" | "calendar" | undefined — undefined on pages that are
-// neither, where the toggle renders as two plain links.
+// `view` is "index" | "calendar" | "research" | undefined — undefined on pages
+// in none of those sections, where the nav renders as plain links.
 // `lastUpdated` / `footNote` default to the funding index's own stamp; pages
 // whose content is maintained on a different cycle (the research index) pass
 // their own so the rail doesn't contradict the page.
@@ -43,7 +43,7 @@ const showSubscribe = showFilters && view === "index";
     {headline && (
       <>
         <Headline class={`${s.headline} ${headlineClass}`.trim()}>{headline}</Headline>
-        {headlineNote && <p class={s.headlineNote}>{headlineNote}</p>}
+        {[headlineNote].flat().filter(Boolean).map(n => <p class={s.headlineNote}>{n}</p>)}
       </>
     )}
   </div>

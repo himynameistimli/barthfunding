@@ -54,6 +54,16 @@
   font-variant-numeric: tabular-nums;
 }
 
+// Where the rail carries a page's title rather than a figure, the 44px
+// treatment that suits a count is too heavy for words. Sized down and allowed
+// to wrap.
+.railTitle {
+  font-size: 27px;
+  line-height: 1.12;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+
 .headlineNote {
   font-size: 12px;
   color: var(--ink-faint);

@@ -1,44 +1,29 @@
-// Index ⇄ calendar view switch, sitting under the brand in the rail. Two views
-// over one dataset, so it reads as a segmented control rather than two links.
-// Labels are short because the brand directly above already says
-// "Research Funding Index".
+// Section nav under the brand in the rail: one row per section, set like the
+// facet lists below it so the rail reads as a single column of lists.
 @use "tokens" as t;
 @use "mixins" as m;
 
-.viewToggle {
-  display: inline-flex;
-  border: 1px solid var(--ink);
-  background: var(--surface);
-  margin-top: 12px;
+.viewNav {
+  display: flex;
+  flex-direction: column;
+  border-top: 2px solid var(--ink);
+  margin-top: 14px;
 }
 
 .viewOpt {
-  @include m.label(9px, .1em);
-  @include m.focus-ring(-2px);
+  @include m.focus-ring;
   display: block;
-  padding: 5px 10px;
-  color: var(--ink-soft);
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 13px;
+  color: var(--ink);
   text-decoration: none;
-  border: none;
-  border-right: 1px solid var(--ink);
-  white-space: nowrap;
 
-  &:last-child { border-right: none; }
+  &:hover { color: var(--accent); }
 
-  &:hover {
-    background: var(--hover);
+  // The section you are in.
+  &[aria-current="page"] {
+    font-weight: 700;
     color: var(--accent);
-  }
-}
-
-// aria-current marks the view you are already on, so it is not a link to press.
-.viewOptOn {
-  background: var(--ink);
-  color: var(--surface);
-  cursor: default;
-
-  &:hover {
-    background: var(--ink);
-    color: var(--surface);
   }
 }
