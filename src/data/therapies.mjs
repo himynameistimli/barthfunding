@@ -109,7 +109,7 @@ export const THERAPIES = [
     taz02: {
       note: "Source: conference presentation, 2026 Barth Syndrome Foundation International Scientific, Medical & Family Conference (July 19–26, 2026, Bonita Springs, FL). Not peer-reviewed.",
       rows: [
-        ["Capsid", "AAV9", "A myotropic capsid designated C4"],
+        ["Capsid", "AAV9", "MyoAAV4E, an engineered myotropic capsid (labelled C4 in the conference slides)"],
         ["Transgene", "TAZ, full length", "TAZΔ5 — the predominant human isoform — codon-optimized (PCTZO)"],
         ["Promoter", "Desmin / CAG", "Pr1, a strong striated-muscle-specific promoter"],
         ["Genome", "Single-stranded", "Self-complementary (scITR), with an HBB2 intron — faster, stronger onset"],
@@ -119,7 +119,7 @@ export const THERAPIES = [
       results: "Tested in the cardiac-and-skeletal-muscle knockout (mKO) mouse Pu's lab published in 2025. Safety: maximum tolerated dose 3 × 10¹³ vg/kg against a minimum effective dose of 3 × 10¹² — a roughly ten-fold therapeutic window; histology across heart, quadriceps, liver, kidney, lung, spleen, brain, spinal cord and gut was normal-to-mild, and serum markers (troponin, CK, ALT, AST, BUN, creatinine, glucose) were mostly unchanged. Efficacy: normalized mitochondrial morphology in heart and quadriceps, and corrected the cardiolipin profile in skeletal muscle. Cardiolipin data credited to Seul Kee Byeon.",
       nextSteps: "As stated on the slide: a pre-IND meeting with the FDA, and large-animal toxicity testing. That is the standard runway into a first-in-human trial."
     },
-    takeaway: "The furthest-along root-cause program. The long-standing bottleneck was the capsid, addressed in-house with C4 rather than by licensing an outside capsid. The TAZ-02 dose and safety figures come from a conference presentation rather than peer review and may shift. A pre-IND meeting opens the regulatory process; large-animal toxicity testing alone typically runs a year or more before a first patient is dosed."
+    takeaway: "The furthest-along root-cause program. The long-standing bottleneck was the capsid, resolved by screening six capsids against each other and selecting MyoAAV4E, the engineered capsid from the Broad and Harvard, which outperformed AAV9 by roughly three-fold in heart and skeletal muscle. The TAZ-02 dose and safety figures come from a conference presentation rather than peer review and may shift. A pre-IND meeting opens the regulatory process; large-animal toxicity testing alone typically runs a year or more before a first patient is dosed."
   },
   {
     slug: "gene-correction-base-editing",
@@ -161,8 +161,8 @@ export const DELIVERY = [
   {
     name: "AAV capsid",
     carries: "A gene (e.g. TAZ)",
-    relevance: "Natural AAV9 works but under-doses muscle. Engineered muscle-tropic capsids aim far more vector at heart and skeletal muscle and detarget liver: POLARIS-101 / AAV-SLB101 (Solid Biosciences), MyoAAV (Sharif Tabebordbar & Amy Wagers, Broad/Harvard), AAVMYO (Dirk Grimm, Heidelberg). Pu's lab went its own way — TAZ-02 uses an in-house myotropic capsid called C4, not a licensed one.",
-    stage: "C4 characterized in Barth mice; POLARIS-101 clinical for other targets"
+    relevance: "Natural AAV9 works but under-doses muscle. Engineered muscle-tropic capsids aim far more vector at heart and skeletal muscle and detarget liver: POLARIS-101 / AAV-SLB101 (Solid Biosciences), MyoAAV (Sharif Tabebordbar & Amy Wagers, Broad/Harvard), AAVMYO (Dirk Grimm, Heidelberg). TAZ-02 uses MyoAAV4E from that same MyoAAV family, selected over AAV9, AAV2i8, AAV.rh10, MyoAAV-2A and MyoAAV-4A in a barcoded screen. The capsid is licensed rather than in-house: Andelyn Biosciences, the intended manufacturer, holds Broad Institute licensing covering production of MyoAAV-family vectors including MyoAAV4E.",
+    stage: "MyoAAV4E selected and characterized in Barth mice; POLARIS-101 clinical for other targets"
   },
   {
     name: "LNP (lipid nanoparticle)",
