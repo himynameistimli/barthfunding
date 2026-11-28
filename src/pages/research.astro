@@ -26,7 +26,8 @@ const byYear = years.map(y => ({ year: y, papers: PAPERS.filter(p => p.year === 
 
 // Lab-head facet. The head of the lab is conventionally listed last, not first,
 // so the byline ("Gur et al.") hides them. Take the last-listed author as the
-// lab head and offer everyone who holds that position on two or more papers.
+// lab head and offer everyone who holds that position on four or more papers;
+// any other lab can still be picked from its own entry.
 const labOf = p => (p.authorList || []).at(-1) || "";
 const labCounts = new Map();
 for (const p of PAPERS) {
@@ -35,7 +36,7 @@ for (const p of PAPERS) {
 }
 const labFacets = [...labCounts.entries()]
   .map(([name, n]) => ({ name, n }))
-  .filter(x => x.n >= 2)
+  .filter(x => x.n >= 4)
   .sort((x, y) => y.n - x.n || x.name.localeCompare(y.name));
 
 // Author facet. Several hundred people are credited, far too many to list, so
@@ -47,7 +48,7 @@ for (const p of PAPERS) {
 const authorNames = [...authorCounts.keys()].sort((x, y) => x.localeCompare(y, "en", { sensitivity: "base" }));
 
 const span = `${Math.min(...years)}-${Math.max(...years)}`;
-const SUBTITLE = "Every peer-reviewed paper and preprint on Barth syndrome and tafazzin since 2022, in plain English, with the stage of evidence stated plainly.";
+const SUBTITLE = "Every peer-reviewed paper and preprint on Barth syndrome and tafazzin since 2000, in plain English, with the stage of evidence stated plainly.";
 
 const jsonLd = [
   {
@@ -65,7 +66,7 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Dataset",
-    name: "Barth syndrome and tafazzin literature, 2022 onward",
+    name: "Barth syndrome and tafazzin literature, 2000 onward",
     description:
       "Plain-English summaries of peer-reviewed papers and preprints on Barth syndrome and tafazzin, each labeled with the stage of evidence it rests on.",
     url: `${SITE_URL}/research/`,
@@ -77,7 +78,7 @@ const jsonLd = [
 ---
 <Base
   title="Barth syndrome research index"
-  description="Every paper on Barth syndrome and tafazzin since 2022, summarized in plain English, with the stage of evidence stated plainly: cells, animals, people, or approved."
+  description="Every paper on Barth syndrome and tafazzin since 2000, summarized in plain English, with the stage of evidence stated plainly: cells, animals, people, or approved."
   jsonLd={jsonLd}
 >
   <div class={a.shell}>
@@ -200,7 +201,7 @@ const jsonLd = [
       This is an educational reading aid, <strong>not medical advice</strong>. Summaries are written from each paper's published abstract and state only what that abstract claims; where a study found that something <em>did not</em> work, that is recorded too, because null results shape the field as much as positive ones. Preclinical results in cells, flies, and mice do not reliably predict what helps a patient. Any decision about care belongs with a metabolic specialist and cardiologist who know the specific mutation, weight, and clinical picture.
     </div>
 
-    <p class={rs.srcNote}>Compiled {LAST_REVIEWED_LABEL} from a PubMed sweep for &ldquo;Barth syndrome&rdquo; and &ldquo;tafazzin&rdquo;, publication dates 2022 onward. Studies of the unrelated gene also abbreviated <em>TAZ</em> (<em>WWTR1</em>, a cancer-pathway gene) are excluded. Spot something missing or out of date? <a href="/suggest-update/">Suggest an update</a>.</p>
+    <p class={rs.srcNote}>Compiled {LAST_REVIEWED_LABEL} from a PubMed sweep for &ldquo;Barth syndrome&rdquo; and &ldquo;tafazzin&rdquo;, publication dates 2000 onward. Studies of the unrelated gene also abbreviated <em>TAZ</em> (<em>WWTR1</em>, a cancer-pathway gene) are excluded. Spot something missing or out of date? <a href="/suggest-update/">Suggest an update</a>.</p>
     </main>
   </div>
 </Base>
@@ -267,7 +268,7 @@ const jsonLd = [
     history.replaceState(null, "", url);
   }
 
-  // The rail lists only the labs with two or more papers, but a lab can be
+  // The rail lists only the labs with four or more papers, but a lab can be
   // picked from any entry. One picked that way gets a row of its own so the
   // rail always shows what is filtering the list.
   function syncLab() {
