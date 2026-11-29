@@ -236,6 +236,11 @@ function linked(p) {
 
     <main class={`${a.doc} ${rs.page}`}>
 
+    <div class={rs.activeFilter} id="active-filter" hidden>
+      <p id="active-filter-text"></p>
+      <button class={rs.clear} type="button" id="active-filter-clear">Show all papers</button>
+    </div>
+
     <div id="rlist">
       {byYear.map(g => (
         <section class={rs.yearGroup} data-year-group={String(g.year)}>
@@ -251,7 +256,10 @@ function linked(p) {
                 <span class={`${rs.tagStage} ${TIER_CLS[p.tier]}`} title={`Evidence rung: ${TIER_LABEL[p.tier]}`}>{p.stage}</span>
                 <span class={rs.tagLane}>{p.lane}</span>
               </p>
-              <h3 class={rs.entryTitle}><a class={rs.permalink} href={articleUrl(p)} target="_blank" rel="noopener" title={p.pmc ? "Read the article (free full text)" : liveDoi(p) ? "Go to the article" : "Go to the PubMed record"}>{p.headline || p.title}</a></h3>
+              <div class={rs.titleRow}>
+                <h3 class={rs.entryTitle}><a class={rs.permalink} href={articleUrl(p)} target="_blank" rel="noopener" title={p.pmc ? "Read the article (free full text)" : liveDoi(p) ? "Go to the article" : "Go to the PubMed record"}>{p.headline || p.title}</a></h3>
+                <a class={rs.permaBtn} href={`#p${p.pmid}`} data-permalink title="Copy a link to this brief" aria-label="Copy a link to this brief">Link</a>
+              </div>
               {p.headline && <p class={rs.origTitle}><span class={rs.origLabel}>Published as</span> <a class={rs.origLink} href={articleUrl(p)} target="_blank" rel="noopener" title={p.pmc ? "Read the article (free full text)" : "Go to the article"}>{p.title}</a></p>}
               <p class={rs.cite}>
                 <span class={rs.authors} title={(p.authorList || []).join(", ")}>{p.authors}</span>
@@ -366,7 +374,18 @@ function linked(p) {
   );
   const knownAuthors = new Set(Array.from(authorsOf.values()).flat());
 
+  const banner = document.getElementById("active-filter");
+  const bannerText = document.getElementById("active-filter-text");
+  document.getElementById("active-filter-clear")?.addEventListener("click", () => {
+    state.lab = "";
+    if (authorQ) authorQ.value = "";
+    pushNext = true;
+    apply();
+  });
+
   function apply() {
+    // Read before the list changes: narrowing it can pull the page to the top.
+    const scrolledTo = window.scrollY;
     const term = (q?.value || "").trim().toLowerCase();
     const who = (authorQ?.value || "").trim().toLowerCase();
     const exact = knownAuthors.has(who);
@@ -395,14 +414,48 @@ function linked(p) {
     if (empty) empty.hidden = shown !== 0;
 
     syncLab();
+    // Say plainly when the list is narrowed to one lab or author: the rail's
+    // own controls for these sit below the fold.
+    if (banner && bannerText) {
+      const paperWord = shown === 1 ? "paper" : "papers";
+      if (state.lab) {
+        const row = Array.from(document.querySelectorAll<HTMLElement>("#lab-all-rows [data-set-lab]")).find(b => b.dataset.setLab === state.lab)?.closest("tr");
+        const place = row?.children[1]?.textContent?.trim();
+        bannerText.textContent = `${shown} ${paperWord} from the lab of ${state.lab}` + (place && place !== "Not recorded" ? `, ${place}` : "");
+      } else if (who) {
+        bannerText.textContent = `${shown} ${paperWord} with ${authorQ!.value.trim()} as an author`;
+      }
+      banner.hidden = !(state.lab || who);
+    }
     // Keep both in the address so a filtered list can be linked to.
     const url = new URL(location.href);
     if (who) url.searchParams.set("author", authorQ!.value.trim());
     else url.searchParams.delete("author");
     if (state.lab) url.searchParams.set("lab", state.lab);
     else url.searchParams.delete("lab");
-    history.replaceState(null, "", url);
+    // Picking a lab is a step the Back button should undo, so it gets its own
+    // history entry; the entry being left remembers where the page was scrolled.
+    if (pushNext && url.href !== location.href) {
+      history.replaceState({ y: scrolledTo }, "", location.href);
+      history.pushState({ y: 0 }, "", url);
+    } else {
+      history.replaceState(history.state, "", url);
+    }
+    pushNext = false;
   }
+
+  let pushNext = false;
+  window.addEventListener("popstate", e => {
+    const back = new URLSearchParams(location.search);
+    state.lab = back.get("lab") || "";
+    if (authorQ) authorQ.value = back.get("author") || "";
+    apply();
+    // After the list has been laid out again, and after the browser's own
+    // attempt to restore the scroll position.
+    const y = (e.state && e.state.y) || 0;
+    requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo({ top: y })));
+  });
+  history.scrollRestoration = "manual";
 
   // The rail lists only the labs with four or more papers, but a lab can be
   // picked from any entry. One picked that way gets a row of its own so the
@@ -467,6 +520,7 @@ function linked(p) {
     const b = (e.target as HTMLElement).closest("button") as HTMLElement | null;
     if (!b) return;
     state.lab = b.dataset.lab || "";
+    pushNext = true;
     apply();
   });
   // The full list of lab heads opens in a dialog; picking one filters the list.
@@ -481,6 +535,7 @@ function linked(p) {
     if (!b) return;
     state.lab = b.dataset.setLab || "";
     labDialog.close();
+    pushNext = true;
     apply();
     window.scrollTo({ top: 0 });
   });
@@ -493,6 +548,7 @@ function linked(p) {
     const b = (e.target as HTMLElement).closest<HTMLElement>("[data-set-lab]");
     if (!b) return;
     state.lab = b.dataset.setLab || "";
+    pushNext = true;
     apply();
     window.scrollTo({ top: 0 });
   });
@@ -558,6 +614,17 @@ function linked(p) {
   document.addEventListener("click", e => { const t = termOf(e); if (t) showTip(t); else hideTip(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") hideTip(); });
   window.addEventListener("scroll", hideTip, { passive: true });
+
+  // The Link button beside a title copies that brief's address.
+  rlist?.addEventListener("click", e => {
+    const b = (e.target as HTMLElement).closest<HTMLAnchorElement>("[data-permalink]");
+    if (!b) return;
+    const url = new URL(b.getAttribute("href") || "", location.href).href;
+    navigator.clipboard?.writeText(url).then(() => {
+      b.textContent = "Copied";
+      setTimeout(() => { b.textContent = "Link"; }, 1500);
+    }).catch(() => {});
+  });
 
   window.addEventListener("hashchange", reveal);
   reveal();

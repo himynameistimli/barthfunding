@@ -177,6 +177,26 @@
 
 // ─── the list ───────────────────────────────────────────────────────────────
 
+// Shown above the list when it is narrowed to one lab or one author.
+.activeFilter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 16px;
+  margin: 0 0 12px;
+  padding: 10px 16px;
+  border: 1px solid var(--ink);
+  background: var(--accent-soft);
+
+  p {
+    margin: 0;
+    max-width: none;
+    font-size: 15px;
+    font-weight: 600;
+  }
+}
+
 .yearGroup {
   // Each year is its own section so the heading can hide with its entries.
 }
@@ -237,6 +257,30 @@
   padding: 2px 7px;
 }
 
+// Title on the left, the brief's permalink button at the far right.
+.titleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+
+  .entryTitle { flex: 1 1 auto; min-width: 0; }
+}
+
+.permaBtn {
+  flex: none;
+  @include m.label(10px, .1em);
+  @include m.focus-ring;
+  margin-top: 2px;
+  padding: 3px 7px;
+  border: 1px solid var(--line);
+  color: var(--ink-faint);
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:hover { border-color: var(--accent); color: var(--accent); }
+}
+
 .entryTitle {
   font-size: 17px;
   font-weight: 700;
@@ -248,7 +292,7 @@
 
 // The heading is a lay restatement, so tighten it to the paper's real title,
 // which sits directly beneath in a quieter voice.
-.entryTitle:has(+ .origTitle) { margin-bottom: 3px; }
+.titleRow:has(+ .origTitle) .entryTitle { margin-bottom: 3px; }
 
 // The headline leads to the article and the date is the brief's permalink.
 // Both read as text, not links, until hovered.
