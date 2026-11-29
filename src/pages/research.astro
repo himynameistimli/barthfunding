@@ -128,7 +128,7 @@ function linked(p) {
   description="Every paper on Barth syndrome and tafazzin since 1983, summarized in plain English, with the stage of evidence stated plainly: cells, animals, people, or approved."
   jsonLd={jsonLd}
 >
-  <div class={a.shell}>
+  <div class={`${a.shell} ${a.roomy}`}>
     <Rail
       view="research"
       headline="Research Briefs"
@@ -208,16 +208,16 @@ function linked(p) {
           <h2 class={rs.yearHead}>{g.year} <span class={rs.yearCount}>{g.papers.length} {g.papers.length === 1 ? "paper" : "papers"}</span></h2>
           {g.papers.map(p => (
             <article class={rs.entry} data-lane={p.lane} data-tier={String(p.tier)} data-year={String(p.year)} data-authors={(p.authorList || []).join("|")} data-lab={labOf(p)} id={`p${p.pmid}`}>
-              <p class={rs.published}>
-                <a class={rs.permalink} href={`#p${p.pmid}`} title="Link to this brief">{p.published}</a>
-                {p.dateNote && <span class={rs.dateNote}>{p.dateNote}</span>}
-              </p>
-              <h3 class={rs.entryTitle}><a class={rs.permalink} href={articleUrl(p)} target="_blank" rel="noopener" title={p.pmc ? "Read the article (free full text)" : liveDoi(p) ? "Go to the article" : "Go to the PubMed record"}>{p.headline || p.title}</a></h3>
-              {p.headline && <p class={rs.origTitle}><span class={rs.origLabel}>Published as</span> <a class={rs.origLink} href={articleUrl(p)} target="_blank" rel="noopener" title={p.pmc ? "Read the article (free full text)" : "Go to the article"}>{p.title}</a></p>}
-              <p class={rs.meta}>
+              <p class={rs.dateRow}>
+                <span class={rs.published}>
+                  <a class={rs.permalink} href={`#p${p.pmid}`} title="Link to this brief">{p.published}</a>
+                  {p.dateNote && <span class={rs.dateNote}>{p.dateNote}</span>}
+                </span>
                 <span class={`${rs.tagStage} ${TIER_CLS[p.tier]}`} title={`Evidence rung: ${TIER_LABEL[p.tier]}`}>{p.stage}</span>
                 <span class={rs.tagLane}>{p.lane}</span>
               </p>
+              <h3 class={rs.entryTitle}><a class={rs.permalink} href={articleUrl(p)} target="_blank" rel="noopener" title={p.pmc ? "Read the article (free full text)" : liveDoi(p) ? "Go to the article" : "Go to the PubMed record"}>{p.headline || p.title}</a></h3>
+              {p.headline && <p class={rs.origTitle}><span class={rs.origLabel}>Published as</span> <a class={rs.origLink} href={articleUrl(p)} target="_blank" rel="noopener" title={p.pmc ? "Read the article (free full text)" : "Go to the article"}>{p.title}</a></p>}
               <p class={rs.cite}>
                 <span class={rs.authors} title={(p.authorList || []).join(", ")}>{p.authors}</span>
                 {(p.authorList || []).length > 1 && (

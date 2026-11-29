@@ -280,3 +280,20 @@
   border: none;
   color: inherit;
 }
+
+// A shell modifier for pages that set their type one step larger (the research
+// pages). Every rail size goes up by 1px; other pages are untouched.
+.roomy {
+  .brandA, .brandB { font-size: 12px; }
+  .headlineNote { font-size: 13px; }
+  .search { font-size: 15px; }
+  .count { font-size: 12px; }
+  .railHead { font-size: 11px; }
+  .railBtn { font-size: 14px; }
+  .n { font-size: 12px; }
+  .railFoot { font-size: 12px; }
+  .railSubHead, .railFootLink { font-size: 10px; }
+  .railSubN { font-size: 11px; }
+  .filtersToggle { font-size: 14px; }
+  .filtersClose { font-size: 13px; }
+}
