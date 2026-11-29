@@ -110,6 +110,8 @@
   @include m.focus-ring;
 
   &:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  // The button's own display would otherwise override the hidden attribute.
+  &[hidden] { display: none; }
 }
 
 .filterRow {
@@ -188,6 +190,9 @@
   padding: 10px 16px;
   border: 1px solid var(--ink);
   background: var(--accent-soft);
+
+  // display: flex above would otherwise override the hidden attribute.
+  &[hidden] { display: none; }
 
   p {
     margin: 0;
