@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import Rail from "../components/Rail.astro";
 import { PAPERS, LANES, TIERS, LAST_REVIEWED, LAST_REVIEWED_LABEL } from "../data/research.mjs";
 import LAB_AFFILIATIONS from "../data/lab-affiliations.json";
+import DEAD_DOIS from "../data/dead-dois.json";
 import { SITE_URL } from "../data/site.mjs";
 import a from "../styles/app.module.scss";
 import rs from "../styles/research.module.scss";
@@ -95,9 +96,12 @@ const jsonLd = [
 // { pmid, phrase } pairs; each phrase occurs once in the summary.
 // Where a brief's title leads: the free full text when there is one, otherwise
 // the publisher's page, otherwise the PubMed record.
+// A few DOIs lead to a missing page (a paper posted days ago, a DOI never
+// registered). Those are listed by hand and are not linked.
+const liveDoi = p => p.doi && !(p.pmid in DEAD_DOIS);
 const articleUrl = p =>
   p.pmc ? `https://pmc.ncbi.nlm.nih.gov/articles/${p.pmc}/`
-  : p.doi ? `https://doi.org/${p.doi}`
+  : liveDoi(p) ? `https://doi.org/${p.doi}`
   : `https://pubmed.ncbi.nlm.nih.gov/${p.pmid}/`;
 const BY_PMID = new Map(PAPERS.map(p => [p.pmid, p]));
 function linked(p) {
@@ -208,8 +212,8 @@ function linked(p) {
                 <a class={rs.permalink} href={`#p${p.pmid}`} title="Link to this brief">{p.published}</a>
                 {p.dateNote && <span class={rs.dateNote}>{p.dateNote}</span>}
               </p>
-              <h3 class={rs.entryTitle}><a class={rs.permalink} href={articleUrl(p)} target="_blank" rel="noopener" title={p.pmc ? "Read the article (free full text)" : "Go to the article"}>{p.headline || p.title}</a></h3>
-              {p.headline && <p class={rs.origTitle}><span class={rs.origLabel}>Published as</span> {p.title}</p>}
+              <h3 class={rs.entryTitle}><a class={rs.permalink} href={articleUrl(p)} target="_blank" rel="noopener" title={p.pmc ? "Read the article (free full text)" : liveDoi(p) ? "Go to the article" : "Go to the PubMed record"}>{p.headline || p.title}</a></h3>
+              {p.headline && <p class={rs.origTitle}><span class={rs.origLabel}>Published as</span> <a class={rs.origLink} href={articleUrl(p)} target="_blank" rel="noopener" title={p.pmc ? "Read the article (free full text)" : "Go to the article"}>{p.title}</a></p>}
               <p class={rs.meta}>
                 <span class={`${rs.tagStage} ${TIER_CLS[p.tier]}`} title={`Evidence rung: ${TIER_LABEL[p.tier]}`}>{p.stage}</span>
                 <span class={rs.tagLane}>{p.lane}</span>
@@ -221,7 +225,7 @@ function linked(p) {
                 )}
                 {" "}&middot; {p.journal} &middot;{" "}
                 <a href={`https://pubmed.ncbi.nlm.nih.gov/${p.pmid}/`} target="_blank" rel="noopener">PMID {p.pmid}</a>
-                {p.doi && <Fragment> &middot; <a href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener">doi</a></Fragment>}
+                {liveDoi(p) && <Fragment> &middot; <a href={`https://doi.org/${p.doi}`} target="_blank" rel="noopener">doi</a></Fragment>}
                 {p.pmc && <Fragment> &middot; <a class={rs.ft} href={`https://pmc.ncbi.nlm.nih.gov/articles/${p.pmc}/`} target="_blank" rel="noopener">free full text</a></Fragment>}
               </p>
               <p class={rs.summary}>
