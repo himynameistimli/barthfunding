@@ -48,7 +48,7 @@ for (const p of PAPERS) {
 const authorNames = [...authorCounts.keys()].sort((x, y) => x.localeCompare(y, "en", { sensitivity: "base" }));
 
 const span = `${Math.min(...years)}-${Math.max(...years)}`;
-const SUBTITLE = "Every peer-reviewed paper and preprint on Barth syndrome and tafazzin since 2000, in plain English, with the stage of evidence stated plainly.";
+const SUBTITLE = "Every peer-reviewed paper and preprint on Barth syndrome and tafazzin since 1983, in plain English, with the stage of evidence stated plainly.";
 
 const jsonLd = [
   {
@@ -66,7 +66,7 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "Dataset",
-    name: "Barth syndrome and tafazzin literature, 2000 onward",
+    name: "Barth syndrome and tafazzin literature, 1983 onward",
     description:
       "Plain-English summaries of peer-reviewed papers and preprints on Barth syndrome and tafazzin, each labeled with the stage of evidence it rests on.",
     url: `${SITE_URL}/research/`,
@@ -101,7 +101,7 @@ function linked(p) {
 ---
 <Base
   title="Barth syndrome research index"
-  description="Every paper on Barth syndrome and tafazzin since 2000, summarized in plain English, with the stage of evidence stated plainly: cells, animals, people, or approved."
+  description="Every paper on Barth syndrome and tafazzin since 1983, summarized in plain English, with the stage of evidence stated plainly: cells, animals, people, or approved."
   jsonLd={jsonLd}
 >
   <div class={a.shell}>
@@ -215,7 +215,7 @@ function linked(p) {
       This is an educational reading aid, <strong>not medical advice</strong>. Summaries are written from each paper's published abstract and state only what that abstract claims; where a study found that something <em>did not</em> work, that is recorded too, because null results shape the field as much as positive ones. Preclinical results in cells, flies, and mice do not reliably predict what helps a patient. Any decision about care belongs with a metabolic specialist and cardiologist who know the specific mutation, weight, and clinical picture.
     </div>
 
-    <p class={rs.srcNote}>Compiled {LAST_REVIEWED_LABEL} from a PubMed sweep for &ldquo;Barth syndrome&rdquo; and &ldquo;tafazzin&rdquo;, publication dates 2000 onward. Studies of the unrelated gene also abbreviated <em>TAZ</em> (<em>WWTR1</em>, a cancer-pathway gene) are excluded. Spot something missing or out of date? <a href="/suggest-update/">Suggest an update</a>.</p>
+    <p class={rs.srcNote}>Compiled {LAST_REVIEWED_LABEL} from a PubMed sweep for &ldquo;Barth syndrome&rdquo; and &ldquo;tafazzin&rdquo;, publication dates 1983 onward. Studies of the unrelated gene also abbreviated <em>TAZ</em> (<em>WWTR1</em>, a cancer-pathway gene) are excluded. Spot something missing or out of date? <a href="/suggest-update/">Suggest an update</a>.</p>
     </main>
   </div>
 </Base>

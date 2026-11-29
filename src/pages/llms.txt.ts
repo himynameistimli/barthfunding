@@ -22,7 +22,7 @@ export function GET() {
 - [Deadline calendar](${SITE_URL}/calendar/): every dated deadline, opening, and decision in chronological order, split by audience, with subscribable iCalendar feeds
 - [What is Barth syndrome](${SITE_URL}/what-is-barth-syndrome/): the disease, how it presents, and how it is diagnosed
 - [Therapy progress](${SITE_URL}/therapies/): every current and emerging BTHS therapy by mechanism, effect on the cardiolipin defect, delivery route, and development stage
-- [Research index](${SITE_URL}/research/): plain-English summaries of every peer-reviewed paper and preprint on Barth syndrome or tafazzin since 2000, each labeled with the stage of evidence it rests on (cells, animals, people, approved)
+- [Research index](${SITE_URL}/research/): plain-English summaries of every peer-reviewed paper and preprint on Barth syndrome or tafazzin since 1983, each labeled with the stage of evidence it rests on (cells, animals, people, approved)
 - [Suggest an update](${SITE_URL}/suggest-update/): how to report corrections or missing programs
 
 Each program has a permanent page at ${SITE_URL}/grants/<slug>/ with award details,
