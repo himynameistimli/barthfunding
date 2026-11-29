@@ -17,3 +17,6 @@ npm-debug.log*
 .env
 .env.*
 !.env.example
+
+# Downloaded open-access papers (local reference copies, not part of the site)
+papers/

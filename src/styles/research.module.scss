@@ -220,7 +220,8 @@
 // which sits directly beneath in a quieter voice.
 .entryTitle:has(+ .origTitle) { margin-bottom: 3px; }
 
-// The headline is the brief's permalink. It reads as a heading, not a link.
+// The headline leads to the article and the date is the brief's permalink.
+// Both read as text, not links, until hovered.
 .permalink {
   color: inherit;
   text-decoration: none;
