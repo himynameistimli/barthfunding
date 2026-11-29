@@ -629,11 +629,103 @@
   margin: 0 0 6px;
 }
 
-// Separates labs publishing now from those that have stopped.
-.labDivider {
-  @include m.label(9.5px, .1em);
-  color: var(--faint);
-  padding: 10px 0 4px;
+// Opens the dialog listing every lab head.
+.labAllBtn {
+  @include m.bare-button;
+  @include m.focus-ring;
+  margin-top: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  color: var(--ink-faint);
+  border-bottom: 1px solid var(--line);
+  cursor: pointer;
+
+  &:hover { color: var(--accent); border-bottom-color: var(--accent); }
+}
+
+.labDialog {
+  width: min(760px, calc(100vw - 32px));
+  max-height: min(84vh, 900px);
+  padding: 18px 20px 16px;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+
+  &[open] { display: flex; flex-direction: column; }
+  &::backdrop { background: rgba(0, 0, 0, .45); }
+
+  h2 {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    text-transform: none;
+    margin: 0;
+    border: 0;
+    padding: 0;
+  }
+}
+
+.labDialogHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.labTableWrap {
+  overflow-y: auto;
+  min-height: 0;
+  margin-top: 8px;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+
+.labTable {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  line-height: 1.4;
+
+  th {
+    @include m.label(10px, .1em);
+    color: var(--ink-faint);
+    text-align: left;
+    padding: 7px 10px 6px 0;
+    position: sticky;
+    top: 0;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+  }
+
+  td {
+    padding: 6px 10px 6px 0;
+    border-bottom: 1px solid var(--line-soft);
+    vertical-align: baseline;
+    color: var(--ink-soft);
+  }
+
+  th:first-child { width: 30%; }
+  th:last-child { width: 64px; }
+  th:last-child, td:last-child { padding-right: 4px; }
+  td { overflow-wrap: anywhere; }
+  td button { text-align: left; }
+}
+
+.labNum {
+  text-align: right !important;
+  font-variant-numeric: tabular-nums;
+}
+
+.labAffGuess { font-style: italic; }
+
+.labDialogNote {
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--ink-faint);
+  margin: 10px 0 0;
+  max-width: none;
 }
 
 // The lab head named on an entry: reads as part of the citation, acts as a filter.

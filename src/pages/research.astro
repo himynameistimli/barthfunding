@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import Rail from "../components/Rail.astro";
 import { PAPERS, LANES, TIERS, LAST_REVIEWED, LAST_REVIEWED_LABEL } from "../data/research.mjs";
+import LAB_AFFILIATIONS from "../data/lab-affiliations.json";
 import { SITE_URL } from "../data/site.mjs";
 import a from "../styles/app.module.scss";
 import rs from "../styles/research.module.scss";
@@ -45,7 +46,12 @@ const labAll = [...labCounts.entries()]
   .filter(x => x.n >= 4 || x.recent >= 2)
   .sort((x, y) => y.recent - x.recent || y.n - x.n || x.name.localeCompare(y.name));
 const labActive = labAll.filter(x => x.recent > 0);
-const labEarlier = labAll.filter(x => x.recent === 0);
+// Every lab head, A to Z, with where they work, for the "all labs" dialog.
+const labEveryone = [...labCounts.entries()]
+  // Committees and study groups are sometimes listed last; they are not people.
+  .filter(([name]) => name.split(" ").length <= 4)
+  .map(([name, n]) => ({ name, n, aff: LAB_AFFILIATIONS[name] }))
+  .sort((x, y) => x.name.localeCompare(y.name));
 
 // Author facet. Several hundred people are credited, far too many to list, so
 // the rail offers a type-ahead over every name, in any position on the paper.
@@ -160,17 +166,15 @@ function linked(p) {
         </div>
         <div>
           <div class={a.railHead}>Lab head</div>
-          <p class={rs.facetNote}>The last-listed author, who by convention runs the lab. Labs publishing now come first; the count is papers since {RECENT_FROM} / all papers.</p>
+          <p class={rs.facetNote}>The last-listed author, who by convention runs the lab. These are the labs publishing since {RECENT_FROM}.</p>
           <div class={a.railList} id="lab-filters">
             <button class={a.railBtn} type="button" data-lab="" aria-pressed="true">All labs <span class={a.n}>{PAPERS.length}</span></button>
             {labActive.map(x => (
-              <button class={a.railBtn} type="button" data-lab={x.name} aria-pressed="false" title={`${x.recent} of ${x.n} papers since ${RECENT_FROM}`}>{x.name} <span class={a.n}>{x.recent} / {x.n}</span></button>
+              <button class={a.railBtn} type="button" data-lab={x.name} aria-pressed="false" title={`${x.recent} of ${x.n} papers since ${RECENT_FROM}`}>{x.name} <span class={a.n}>{x.n}</span></button>
             ))}
-            {labEarlier.length > 0 && <div class={rs.labDivider}>No papers since {RECENT_FROM - 1}</div>}
-            {labEarlier.map(x => (
-              <button class={a.railBtn} type="button" data-lab={x.name} aria-pressed="false">{x.name} <span class={a.n}>{x.n}</span></button>
-            ))}
+
           </div>
+          <button class={rs.labAllBtn} type="button" id="lab-all-open">Show all {labEveryone.length} labs</button>
         </div>
         <div>
           <div class={a.railHead}>Author</div>
@@ -236,6 +240,35 @@ function linked(p) {
     </main>
   </div>
 </Base>
+
+<dialog class={rs.labDialog} id="lab-dialog" aria-labelledby="lab-dialog-title">
+  <div class={rs.labDialogHead}>
+    <h2 id="lab-dialog-title">All {labEveryone.length} lab heads</h2>
+    <button class={rs.clear} type="button" id="lab-all-close">Close</button>
+  </div>
+  <input type="search" id="lab-all-q" class={rs.authorFind} placeholder="Filter by name or institution…" aria-label="Filter lab heads" autocomplete="off" />
+  <div class={rs.labTableWrap}>
+    <table class={rs.labTable}>
+      <thead>
+        <tr><th scope="col">Lab head</th><th scope="col">University or hospital</th><th scope="col" class={rs.labNum}>Papers</th></tr>
+      </thead>
+      <tbody id="lab-all-rows">
+        {labEveryone.map(x => (
+          <tr data-find={`${x.name} ${x.aff?.institution || ""}`.toLowerCase()}>
+            <td><button class={rs.labBtn} type="button" data-set-lab={x.name}>{x.name}</button></td>
+            <td class={x.aff?.via === "first author" ? rs.labAffGuess : undefined} title={x.aff?.full}>{x.aff?.institution || "Not recorded"}</td>
+            <td class={rs.labNum}>{x.n}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class={rs.labDialogNote}>
+    Affiliations are from PubMed, taken from each lab head's most recent paper in this index, so they may be out of date.
+    PubMed recorded only the first author's affiliation before about 2014; where that is all there is, it is shown in italics and is usually, not always, the same institution.
+    Names are as PubMed prints them, so one person can appear under two sets of initials.
+  </p>
+</dialog>
 
 <script>
   // Filtering runs over the server-rendered entries rather than a second copy of
@@ -386,6 +419,25 @@ function linked(p) {
     if (!b) return;
     state.lab = b.dataset.lab || "";
     apply();
+  });
+  // The full list of lab heads opens in a dialog; picking one filters the list.
+  const labDialog = document.getElementById("lab-dialog") as HTMLDialogElement | null;
+  const labAllQ = document.getElementById("lab-all-q") as HTMLInputElement | null;
+  const labRows = Array.from(document.querySelectorAll<HTMLElement>("#lab-all-rows tr"));
+  document.getElementById("lab-all-open")?.addEventListener("click", () => labDialog?.showModal());
+  document.getElementById("lab-all-close")?.addEventListener("click", () => labDialog?.close());
+  labDialog?.addEventListener("click", e => {
+    if (e.target === labDialog) labDialog.close(); // a click on the backdrop
+    const b = (e.target as HTMLElement).closest<HTMLElement>("[data-set-lab]");
+    if (!b) return;
+    state.lab = b.dataset.setLab || "";
+    labDialog.close();
+    apply();
+    window.scrollTo({ top: 0 });
+  });
+  labAllQ?.addEventListener("input", () => {
+    const t = labAllQ.value.trim().toLowerCase();
+    for (const r of labRows) r.hidden = !!t && !(r.dataset.find || "").includes(t);
   });
   // The lab head named on an entry filters the list to that lab.
   document.getElementById("rlist")?.addEventListener("click", e => {
