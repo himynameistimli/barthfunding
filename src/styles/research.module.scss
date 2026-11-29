@@ -197,14 +197,44 @@
   margin: 28px 0 2px;
 }
 
+// Year headings are kept for screen readers and document structure but not
+// shown: every brief carries its own date.
+.yearHeadHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
 .yearCount {
   @include m.label(11px);
   color: var(--faint);
 }
 
+// Every brief has the same side padding and a transparent frame, so the newest
+// one can be boxed without its text stepping out of line with the rest.
 .entry {
-  padding: 18px 0;
-  border-bottom: 1px solid var(--line-soft);
+  padding: 18px 16px;
+  border: 1px solid transparent;
+  border-bottom-color: var(--line-soft);
+}
+
+.entryNewest {
+  border-color: var(--ink);
+  background: var(--surface);
+  margin-bottom: 10px;
+}
+
+.newestLabel {
+  @include m.label(10px, .12em);
+  background: var(--ink);
+  color: var(--surface);
+  padding: 2px 7px;
 }
 
 .entryTitle {
@@ -238,7 +268,7 @@
     position: absolute;
     top: 18px;
     bottom: 18px;
-    left: -10px;
+    left: 5px;
     width: 3px;
     background: var(--accent);
   }
@@ -377,16 +407,17 @@
 .notes {
   font-size: 14.5px;
   line-height: 1.6;
-  color: var(--ink-soft);
+  // The caveat is set in a quiet brown: distinct from the summary, not louder.
+  color: #6B5847;
   margin-top: 9px;
   padding-left: 11px;
-  border-left: 2px solid var(--line);
+  border-left: 2px solid #D9CCBD;
   max-width: none;
 }
 
 .notesLabel {
   @include m.label(10.5px, .1em);
-  color: var(--faint);
+  color: #9A8571;
   display: block;
   margin-bottom: 2px;
 }

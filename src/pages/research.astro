@@ -235,16 +235,15 @@ function linked(p) {
     </Rail>
 
     <main class={`${a.doc} ${rs.page}`}>
-    <p class={a.crumb}><a href="/">&#8592; Funding index</a> &middot; <a href="/therapies/">Therapy progress</a> &middot; <a href="/research/authors/">Author index</a></p>
-
 
     <div id="rlist">
       {byYear.map(g => (
         <section class={rs.yearGroup} data-year-group={String(g.year)}>
-          <h2 class={rs.yearHead}>{g.year} <span class={rs.yearCount}>{g.papers.length} {g.papers.length === 1 ? "paper" : "papers"}</span></h2>
+          <h2 class={rs.yearHeadHidden}>{g.year} <span class={rs.yearCount}>{g.papers.length} {g.papers.length === 1 ? "paper" : "papers"}</span></h2>
           {g.papers.map(p => (
-            <article class={rs.entry} data-lane={p.lane} data-tier={String(p.tier)} data-year={String(p.year)} data-authors={(p.authorList || []).join("|")} data-lab={labOf(p)} id={`p${p.pmid}`}>
+            <article class={p.pmid === PAPERS[0].pmid ? `${rs.entry} ${rs.entryNewest}` : rs.entry} data-lane={p.lane} data-tier={String(p.tier)} data-year={String(p.year)} data-authors={(p.authorList || []).join("|")} data-lab={labOf(p)} id={`p${p.pmid}`}>
               <p class={rs.dateRow}>
+                {p.pmid === PAPERS[0].pmid && <span class={rs.newestLabel}>Newest</span>}
                 <span class={rs.published}>
                   <a class={rs.permalink} href={`#p${p.pmid}`} title="Link to this brief">{p.published}</a>
                   {p.dateNote && <span class={rs.dateNote}>{p.dateNote}</span>}
