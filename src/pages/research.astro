@@ -21,7 +21,8 @@ const laneFacets = LANES
 
 // Years descending (PAPERS is already sorted newest first).
 const years = [...new Set(PAPERS.map(p => p.year))].sort((x, y) => y - x);
-const yearFacets = years.map(y => ({ year: y, n: PAPERS.filter(p => p.year === y).length }));
+const minYear = Math.min(...years);
+const maxYear = Math.max(...years);
 const byYear = years.map(y => ({ year: y, papers: PAPERS.filter(p => p.year === y) }));
 
 // Lab-head facet. The head of the lab is conventionally listed last, not first,
@@ -129,11 +130,16 @@ function linked(p) {
         </div>
         <div>
           <div class={a.railHead}>Year</div>
-          <div class={a.railList} id="year-filters">
-            <button class={a.railBtn} type="button" data-year="" aria-pressed="true">All years <span class={a.n}>{PAPERS.length}</span></button>
-            {yearFacets.map(y => (
-              <button class={a.railBtn} type="button" data-year={String(y.year)} aria-pressed="false">{y.year} <span class={a.n}>{y.n}</span></button>
-            ))}
+          <div class={rs.yearRange} id="year-range">
+            <div class={rs.yearReadout}>
+              <output id="year-out" for="year-from year-to">{minYear} to {maxYear}</output>
+              <button class={rs.clear} type="button" id="year-reset" hidden>All years</button>
+            </div>
+            <div class={rs.yearTrack}>
+              <input type="range" id="year-from" min={minYear} max={maxYear} step="1" value={minYear} aria-label="From year" />
+              <input type="range" id="year-to" min={minYear} max={maxYear} step="1" value={maxYear} aria-label="To year" />
+            </div>
+            <div class={rs.yearEnds}><span>{minYear}</span><span>{maxYear}</span></div>
           </div>
         </div>
         <div>
@@ -233,7 +239,29 @@ function linked(p) {
 
   // Searchable text, built once. Entry text is static, so this never goes stale.
   const haystack = new Map(entries.map(el => [el, (el.textContent || "").toLowerCase()]));
-  const state: Record<string, string> = { tier: "", lane: "", year: "", lab: "" };
+  const state: Record<string, string> = { tier: "", lane: "", lab: "" };
+
+  // Year is a range: two thumbs on one track, from and to.
+  const yearFrom = document.getElementById("year-from") as HTMLInputElement | null;
+  const yearTo = document.getElementById("year-to") as HTMLInputElement | null;
+  const yearOut = document.getElementById("year-out");
+  const yearReset = document.getElementById("year-reset");
+  const yearTrack = yearFrom?.parentElement;
+  const Y0 = Number(yearFrom?.min || 0);
+  const Y1 = Number(yearFrom?.max || 9999);
+  let yFrom = Y0;
+  let yTo = Y1;
+  function syncYear() {
+    if (yearFrom) yearFrom.value = String(yFrom);
+    if (yearTo) yearTo.value = String(yTo);
+    if (yearOut) yearOut.textContent = yFrom === yTo ? String(yFrom) : `${yFrom} to ${yTo}`;
+    if (yearReset) yearReset.hidden = yFrom === Y0 && yTo === Y1;
+    const pct = (y: number) => `${((y - Y0) / Math.max(1, Y1 - Y0)) * 100}%`;
+    yearTrack?.style.setProperty("--lo", pct(yFrom));
+    yearTrack?.style.setProperty("--hi", pct(yTo));
+    // When both thumbs sit at the top end, the lower one must stay reachable.
+    if (yearFrom) yearFrom.style.zIndex = yFrom > (Y0 + Y1) / 2 ? "2" : "";
+  }
 
   // Author filter. The box holds the whole state: a full name from the list
   // matches that person exactly, anything else matches any name containing it,
@@ -252,11 +280,12 @@ function linked(p) {
     let shown = 0;
     for (const el of entries) {
       const names = authorsOf.get(el) || [];
+      const yr = Number(el.dataset.year);
       const ok =
         (!who || (exact ? names.includes(who) : names.some(n => n.includes(who)))) &&
         (!state.tier || el.dataset.tier === state.tier) &&
         (!state.lane || el.dataset.lane === state.lane) &&
-        (!state.year || el.dataset.year === state.year) &&
+        (yr >= yFrom && yr <= yTo) &&
         (!state.lab || el.dataset.lab === state.lab) &&
         (!term || (haystack.get(el) || "").includes(term));
       el.hidden = !ok;
@@ -322,7 +351,23 @@ function linked(p) {
 
   bind("tier-filters", "tier");
   bind("lane-filters", "lane");
-  bind("year-filters", "year");
+  yearFrom?.addEventListener("input", () => {
+    yFrom = Math.min(Number(yearFrom.value), yTo);
+    syncYear();
+    apply();
+  });
+  yearTo?.addEventListener("input", () => {
+    yTo = Math.max(Number(yearTo.value), yFrom);
+    syncYear();
+    apply();
+  });
+  yearReset?.addEventListener("click", () => {
+    yFrom = Y0;
+    yTo = Y1;
+    syncYear();
+    apply();
+  });
+  syncYear();
   q?.addEventListener("input", apply);
   authorQ?.addEventListener("input", apply);
   labBox?.addEventListener("click", e => {
@@ -354,7 +399,10 @@ function linked(p) {
       for (const key of Object.keys(state)) state[key] = "";
       if (q) q.value = "";
       if (authorQ) authorQ.value = "";
-      for (const [id, key] of [["tier-filters", "tier"], ["lane-filters", "lane"], ["year-filters", "year"]]) {
+      yFrom = Y0;
+      yTo = Y1;
+      syncYear();
+      for (const [id, key] of [["tier-filters", "tier"], ["lane-filters", "lane"]]) {
         document.querySelectorAll<HTMLElement>(`#${id} button`).forEach(b => {
           b.setAttribute("aria-pressed", (b.dataset[key] || "") === "" ? "true" : "false");
         });

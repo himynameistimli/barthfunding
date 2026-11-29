@@ -493,6 +493,103 @@
   white-space: nowrap;
 }
 
+// ─── year range in the rail ─────────────────────────────────────────────────
+// Two native range inputs laid over one track. The inputs themselves ignore the
+// pointer so both thumbs stay reachable; only the thumbs take it.
+
+.yearReadout {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  @include m.mono(13px);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.yearTrack {
+  --lo: 0%;
+  --hi: 100%;
+  position: relative;
+  height: 24px;
+  margin: 4px 7px 0;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: -7px;
+    right: -7px;
+    top: 11px;
+    height: 2px;
+    background: var(--line);
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: var(--lo);
+    width: calc(var(--hi) - var(--lo));
+    top: 11px;
+    height: 2px;
+    background: var(--ink);
+  }
+
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    position: absolute;
+    left: -7px;
+    width: calc(100% + 14px);
+    top: 0;
+    height: 24px;
+    margin: 0;
+    padding: 0;
+    background: none;
+    pointer-events: none;
+    z-index: 1;
+
+    &::-webkit-slider-runnable-track { background: none; height: 24px; }
+    &::-moz-range-track { background: none; height: 24px; }
+
+    &::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      pointer-events: auto;
+      width: 14px;
+      height: 14px;
+      margin-top: 5px;
+      border: 2px solid var(--ink);
+      border-radius: 50%;
+      background: var(--surface);
+      cursor: grab;
+    }
+
+    &::-moz-range-thumb {
+      pointer-events: auto;
+      box-sizing: border-box;
+      width: 14px;
+      height: 14px;
+      border: 2px solid var(--ink);
+      border-radius: 50%;
+      background: var(--surface);
+      cursor: grab;
+    }
+
+    &:hover::-webkit-slider-thumb,
+    &:focus-visible::-webkit-slider-thumb { border-color: var(--accent); }
+    &:hover::-moz-range-thumb,
+    &:focus-visible::-moz-range-thumb { border-color: var(--accent); }
+    &:focus { outline: none; }
+  }
+}
+
+.yearEnds {
+  display: flex;
+  justify-content: space-between;
+  @include m.mono(11px);
+  color: var(--faint);
+}
+
 // ─── author filter in the rail ──────────────────────────────────────────────
 
 // The type-ahead over every author. Smaller than the rail's main search so the
