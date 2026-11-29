@@ -27,18 +27,25 @@ const byYear = years.map(y => ({ year: y, papers: PAPERS.filter(p => p.year === 
 
 // Lab-head facet. The head of the lab is conventionally listed last, not first,
 // so the byline ("Gur et al.") hides them. Take the last-listed author as the
-// lab head and offer everyone who holds that position on four or more papers;
-// any other lab can still be picked from its own entry.
+// lab head. Labs publishing now come first, ordered by their papers in the last
+// three years; labs with four or more papers but none recent follow. Any other
+// lab can still be picked from its own entry.
 const labOf = p => (p.authorList || []).at(-1) || "";
+const RECENT_FROM = maxYear - 2;
 const labCounts = new Map();
+const labRecent = new Map();
 for (const p of PAPERS) {
   const lab = labOf(p);
-  if (lab) labCounts.set(lab, (labCounts.get(lab) || 0) + 1);
+  if (!lab) continue;
+  labCounts.set(lab, (labCounts.get(lab) || 0) + 1);
+  if (p.year >= RECENT_FROM) labRecent.set(lab, (labRecent.get(lab) || 0) + 1);
 }
-const labFacets = [...labCounts.entries()]
-  .map(([name, n]) => ({ name, n }))
-  .filter(x => x.n >= 4)
-  .sort((x, y) => y.n - x.n || x.name.localeCompare(y.name));
+const labAll = [...labCounts.entries()]
+  .map(([name, n]) => ({ name, n, recent: labRecent.get(name) || 0 }))
+  .filter(x => x.n >= 4 || x.recent >= 2)
+  .sort((x, y) => y.recent - x.recent || y.n - x.n || x.name.localeCompare(y.name));
+const labActive = labAll.filter(x => x.recent > 0);
+const labEarlier = labAll.filter(x => x.recent === 0);
 
 // Author facet. Several hundred people are credited, far too many to list, so
 // the rail offers a type-ahead over every name, in any position on the paper.
@@ -153,10 +160,14 @@ function linked(p) {
         </div>
         <div>
           <div class={a.railHead}>Lab head</div>
-          <p class={rs.facetNote}>The last-listed author, who by convention runs the lab.</p>
+          <p class={rs.facetNote}>The last-listed author, who by convention runs the lab. Labs publishing now come first; the count is papers since {RECENT_FROM} / all papers.</p>
           <div class={a.railList} id="lab-filters">
             <button class={a.railBtn} type="button" data-lab="" aria-pressed="true">All labs <span class={a.n}>{PAPERS.length}</span></button>
-            {labFacets.map(x => (
+            {labActive.map(x => (
+              <button class={a.railBtn} type="button" data-lab={x.name} aria-pressed="false" title={`${x.recent} of ${x.n} papers since ${RECENT_FROM}`}>{x.name} <span class={a.n}>{x.recent} / {x.n}</span></button>
+            ))}
+            {labEarlier.length > 0 && <div class={rs.labDivider}>No papers since {RECENT_FROM - 1}</div>}
+            {labEarlier.map(x => (
               <button class={a.railBtn} type="button" data-lab={x.name} aria-pressed="false">{x.name} <span class={a.n}>{x.n}</span></button>
             ))}
           </div>

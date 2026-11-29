@@ -629,6 +629,13 @@
   margin: 0 0 6px;
 }
 
+// Separates labs publishing now from those that have stopped.
+.labDivider {
+  @include m.label(9.5px, .1em);
+  color: var(--faint);
+  padding: 10px 0 4px;
+}
+
 // The lab head named on an entry: reads as part of the citation, acts as a filter.
 .labBtn {
   @include m.bare-button;

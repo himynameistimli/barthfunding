@@ -144,7 +144,9 @@ funding data from the research page, where it means nothing.
 
 ## Keeping it current
 
-A weekly scheduled task sweeps PubMed and appends new entries. Useful facts for whoever
+A weekly scheduled task (`bsf-research-index-update`, Mondays) sweeps PubMed and adds new
+entries, following `docs/research-briefs-guide.md`. Papers screened out are recorded in
+`docs/research-excluded.json` so they are not re-screened. Useful facts for whoever
 runs it by hand instead:
 
 - PubMed E-utilities is reachable and reliable:
