@@ -4,6 +4,7 @@ import Rail from "../components/Rail.astro";
 import { PAPERS, LANES, TIERS, LAST_REVIEWED, LAST_REVIEWED_LABEL } from "../data/research.mjs";
 import LAB_AFFILIATIONS from "../data/lab-affiliations.json";
 import DEAD_DOIS from "../data/dead-dois.json";
+import { GLOSSARY } from "../data/glossary.mjs";
 import { SITE_URL } from "../data/site.mjs";
 import a from "../styles/app.module.scss";
 import rs from "../styles/research.module.scss";
@@ -94,6 +95,41 @@ const jsonLd = [
 // A summary that names an earlier study links to it: to that paper's brief when
 // it is in this index, otherwise to its PubMed record. `xref` holds one or more
 // { pmid, phrase } pairs; each phrase occurs once in the summary.
+// Glossary terms. The first use of each term in a summary is marked so the page
+// can show its definition on hover; later uses are left alone to keep the text
+// calm. Spellings written in capitals (ATP, TAZ) must match in capitals.
+const TERM_BY_SPELLING = new Map();
+for (const g of GLOSSARY) for (const m of g.match) {
+  const caps = /^[^a-z]*[A-Z][^a-z]*$/.test(m);
+  const seen = TERM_BY_SPELLING.get(m.toLowerCase());
+  // A term listed both ways (tafazzin, TAFAZZIN) matches in any case.
+  TERM_BY_SPELLING.set(m.toLowerCase(), { key: g.key, exact: caps && !(seen && !seen.exact) ? m : null });
+}
+const escapeRe = t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const TERM_RE = new RegExp(
+  "(?<![A-Za-z0-9-])(" + [...TERM_BY_SPELLING.keys()].sort((x, y) => y.length - x.length).map(escapeRe).join("|") + ")(?![A-Za-z0-9])",
+  "gi"
+);
+function withTerms(parts) {
+  const used = new Set();
+  return parts.flatMap(part => {
+    if (typeof part !== "string") return [part];
+    const out = [];
+    let last = 0;
+    for (const m of part.matchAll(TERM_RE)) {
+      const t = TERM_BY_SPELLING.get(m[0].toLowerCase());
+      if (!t || used.has(t.key) || (t.exact && t.exact !== m[0])) continue;
+      used.add(t.key);
+      if (m.index > last) out.push(part.slice(last, m.index));
+      out.push({ term: t.key, text: m[0] });
+      last = m.index + m[0].length;
+    }
+    out.push(part.slice(last));
+    return out.filter(x => x !== "");
+  });
+}
+const GLOSSARY_DEFS = Object.fromEntries(GLOSSARY.map(g => [g.key, g.def]));
+
 // Where a brief's title leads: the free full text when there is one, otherwise
 // the publisher's page, otherwise the PubMed record.
 // A few DOIs lead to a missing page (a paper posted days ago, a DOI never
@@ -229,8 +265,9 @@ function linked(p) {
                 {p.pmc && <Fragment> &middot; <a class={rs.ft} href={`https://pmc.ncbi.nlm.nih.gov/articles/${p.pmc}/`} target="_blank" rel="noopener">free full text</a></Fragment>}
               </p>
               <p class={rs.summary}>
-                {linked(p).map(part => typeof part === "string"
+                {withTerms(linked(p)).map(part => typeof part === "string"
                   ? part
+                  : part.term ? <span class={rs.term} data-term={part.term} tabindex="0">{part.text}</span>
                   : <a class={rs.xref} href={part.href} target={part.external ? "_blank" : undefined} rel={part.external ? "noopener" : undefined} title={part.title}>{part.text}</a>)}
               </p>
               <aside class={rs.notes}><span class={rs.notesLabel}>Notes</span>{p.notes}</aside>
@@ -250,6 +287,9 @@ function linked(p) {
     </main>
   </div>
 </Base>
+
+<div class={rs.termTip} id="term-tip" role="tooltip" hidden></div>
+<script type="application/json" id="glossary-data" set:html={JSON.stringify(GLOSSARY_DEFS)}></script>
 
 <dialog class={rs.labDialog} id="lab-dialog" aria-labelledby="lab-dialog-title">
   <div class={rs.labDialogHead}>
@@ -484,6 +524,42 @@ function linked(p) {
     }
     el.scrollIntoView();
   }
+  // Glossary: show a term's definition on hover, keyboard focus or tap.
+  const tip = document.getElementById("term-tip");
+  const defs: Record<string, string> = JSON.parse(document.getElementById("glossary-data")?.textContent || "{}");
+  let tipFor: HTMLElement | null = null;
+  function showTip(el: HTMLElement) {
+    const def = defs[el.dataset.term || ""];
+    if (!tip || !def) return;
+    tipFor = el;
+    tip.textContent = def;
+    tip.hidden = false;
+    el.setAttribute("aria-describedby", "term-tip");
+    const r = el.getBoundingClientRect();
+    const w = tip.offsetWidth;
+    const h = tip.offsetHeight;
+    const x = Math.max(8, Math.min(r.left, window.innerWidth - w - 8));
+    // Below the term, or above it when there is no room below.
+    const y = r.bottom + 6 + h > window.innerHeight ? r.top - h - 6 : r.bottom + 6;
+    tip.style.left = `${x}px`;
+    tip.style.top = `${Math.max(8, y)}px`;
+  }
+  function hideTip() {
+    if (!tip || !tipFor) return;
+    tipFor.removeAttribute("aria-describedby");
+    tipFor = null;
+    tip.hidden = true;
+  }
+  const termOf = (e: Event) => (e.target as HTMLElement).closest?.<HTMLElement>("[data-term]") || null;
+  const rlist = document.getElementById("rlist");
+  rlist?.addEventListener("mouseover", e => { const t = termOf(e); if (t) showTip(t); });
+  rlist?.addEventListener("mouseout", e => { if (termOf(e)) hideTip(); });
+  rlist?.addEventListener("focusin", e => { const t = termOf(e); if (t) showTip(t); });
+  rlist?.addEventListener("focusout", hideTip);
+  document.addEventListener("click", e => { const t = termOf(e); if (t) showTip(t); else hideTip(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") hideTip(); });
+  window.addEventListener("scroll", hideTip, { passive: true });
+
   window.addEventListener("hashchange", reveal);
   reveal();
 </script>

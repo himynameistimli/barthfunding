@@ -397,6 +397,33 @@
   color: var(--ink);
 }
 
+// A technical term with a definition: dotted underline, definition on hover.
+.term {
+  text-decoration: underline dotted var(--ink-faint);
+  text-underline-offset: 3px;
+  cursor: help;
+
+  &:hover, &:focus-visible {
+    text-decoration-color: var(--accent);
+    outline: none;
+    background: var(--accent-soft);
+  }
+}
+
+.termTip {
+  position: fixed;
+  z-index: 20;
+  max-width: min(340px, calc(100vw - 16px));
+  padding: 9px 12px;
+  border: 1px solid var(--ink);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.5;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .12);
+  pointer-events: none;
+}
+
 // A summary that refers back to another paper in this index links to it.
 .xref {
   border-bottom: 1px solid var(--line);
